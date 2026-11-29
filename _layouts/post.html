@@ -3,8 +3,8 @@ layout: default
 ---
 <article class="post">
 <h1>{{ page.title }}</h1>
-<p class="meta">{{ page.date | date: "%d/%m/%Y" }}</p>
+<p class="meta">{{ page.date | date: "%d/%m/%Y" }} · {{ page.categories | join: ", " }}</p>
 {{ content }}
 <hr>
-<p><a href="{{ '/posts.html' | relative_url }}">Ve danh sach bai viet</a></p>
+<p><a href="{{ '/posts.html' | relative_url }}">← Về danh sách bài viết</a></p>
 </article>
