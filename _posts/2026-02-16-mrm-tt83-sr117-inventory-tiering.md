@@ -8,7 +8,7 @@ categories:
   - TT83
 ---
 
-*Bài 7/7. Bài tổng hợp để phỏng vấn tuyến 2 (MRM) và tuyến 3 (kiểm toán). Chuẩn Fed SR 11-7 mà TT 83/2025 copy theo.*
+
 
 ## 1. Model Risk là gì?
 
