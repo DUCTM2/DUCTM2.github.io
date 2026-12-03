@@ -6,9 +6,13 @@ description: "So sánh công bằng, chống leakage, Train/Test/OOT."
 categories:
   - AI/ML
   - XGBoost
+topic: ml
+stage: "Phát triển"
+redirect_from:
+  - "/ai/ml/xgboost/2026/01/26/xgboost-vs-logistic-tin-dung.html"
 ---
 
-*Bài 4/7. Bài quan trọng nhất khi phỏng vấn Head of Modelling 100tr+.*
+*Khi nào học máy thực sự đáng đánh đổi độ phức tạp và khả năng giải trình so với Logistic.*
 
 ## 1. Thiết kế so sánh công bằng
 
@@ -18,7 +22,7 @@ Mọi so sánh XGBoost vs Logistic phải cùng:
 - Cùng tập Train/Test/OOT. OOT là 6 tháng gần nhất, không được trộn.
 - Cùng metric: Gini/AUC đo phân biệt + calibration (Brier, O/E) đo chuẩn xác. XGBoost hay thắng Gini nhưng thua calibration nếu không hiệu chỉnh.
 
-Kết quả điển hình của tôi trên KHCN: XGBoost hơn Logistic 1–3% Gini, nhưng sau hiệu chỉnh Platt/Isotonic thì chênh lệch lợi nhuận chỉ còn ~0.2%. Có đáng đánh đổi độ phức tạp và khó giải trình không? Tùy khẩu vị rủi ro ngân hàng.
+Kết quả minh họa điển hình trên KHCN: XGBoost hơn Logistic 1–3% Gini, nhưng sau hiệu chỉnh Platt/Isotonic thì chênh lệch lợi nhuận chỉ còn ~0.2%. Có đáng đánh đổi độ phức tạp và khó giải trình không? Tùy khẩu vị rủi ro ngân hàng.
 
 ## 2. Chống leakage – câu hỏi loại ứng viên
 
@@ -36,7 +40,7 @@ Cách chống: chốt thời điểm quan sát (as-of date) cho mọi nguồn, p
 - **Dùng XGBoost/LightGBM:** Dữ liệu lớn, nhiều tương tác phi tuyến (bureau + hành vi thẻ + device), cần tăng 1–2% Gini ở phân khúc rủi ro cao, có MLOps giám sát drift.
 - **AutoML:** Dùng để tìm baseline nhanh, không dùng blind. Phải review pipeline nó sinh ra.
 
-Baseline của tôi: Logistic WOE làm chuẩn phê duyệt, XGBoost làm challenger chạy song song (Bài 6). Khi challenger thắng ổn định 6 tháng OOT + calibration đạt thì mới đề xuất thay.
+Cách tiếp cận đề xuất: Logistic WOE làm chuẩn phê duyệt, XGBoost làm challenger chạy song song (Bài 6). Khi challenger thắng ổn định 6 tháng OOT + calibration đạt thì mới đề xuất thay.
 
 ## 4. Code khung
 
@@ -52,5 +56,3 @@ for name, model in [('logit', LogisticRegression(max_iter=1000)), ('xgb', XGBCla
     p = model.predict_proba(X_oot)[:,1]
     print(name, 'AUC:', round(roc_auc_score(y_oot, p),4), 'Brier:', round(brier_score_loss(y_oot, p),4))
 ```
-
-Bài tiếp theo: Hiệu chỉnh PD, thứ quyết định vốn và dự phòng.

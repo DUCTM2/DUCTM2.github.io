@@ -1,10 +1,40 @@
 ---
 layout: default
 ---
-<article class="post">
+{%- assign series = site.posts | sort: "date" -%}
+{%- for s in series -%}{%- if s.url == page.url -%}{%- assign idx = forloop.index -%}{%- endif -%}{%- endfor -%}
+{%- assign t = site.data.topics | where: "id", page.topic | first -%}
+{%- assign words = content | strip_html | number_of_words -%}
+{%- assign mins = words | divided_by: 220 | plus: 1 -%}
+<section class="post-head">
+<div class="wrap post-head-in"><div>
+<nav class="crumb"><a href="{{ '/' | relative_url }}">Trang chủ</a> / <a href="{{ '/topics/' | relative_url }}#{{ page.topic }}">{{ t.name | default: "Chủ đề" }}</a></nav>
+<p class="eyebrow">Bài {{ idx }}/{{ series.size }}{% if page.stage %} · {{ page.stage }}{% endif %}</p>
 <h1>{{ page.title }}</h1>
-<p class="meta">{{ page.date | date: "%d/%m/%Y" }} · {{ page.categories | join: ", " }}</p>
+<p class="lead">{{ page.description }}</p>
+<p class="post-meta">{{ page.date | date: "%d/%m/%Y" }} · {{ mins }} phút đọc{% for c in page.categories %} <span class="tag">{{ c }}</span>{% endfor %}</p>
+</div></div>
+</section>
+<div class="wrap post-grid">
+<article class="post-body" id="post-body">
 {{ content }}
-<hr>
-<p><a href="{{ '/posts.html' | relative_url }}">← Về danh sách bài viết</a></p>
+<div class="post-foot">
+<p class="author-line">Biên soạn: <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a> · Chuyên gia mô hình rủi ro tín dụng. Số liệu trong bài là minh họa.</p>
+</div>
+<nav class="pager">
+{%- if page.previous -%}<a class="prev" href="{{ page.previous.url | relative_url }}"><small>← Bài trước</small>{{ page.previous.title }}</a>{%- else -%}<span></span>{%- endif -%}
+{%- if page.next -%}<a class="next" href="{{ page.next.url | relative_url }}"><small>Bài tiếp →</small>{{ page.next.title }}</a>{%- endif -%}
+</nav>
 </article>
+<aside class="toc-wrap">
+<div class="toc" id="toc"><p class="toc-title">Trong bài này</p></div>
+<div class="side-box">
+<p class="toc-title">Chuỗi bài</p>
+<ol class="series">
+{%- for s in series -%}
+<li{% if s.url == page.url %} class="cur"{% endif %}><a href="{{ s.url | relative_url }}">{{ s.title }}</a></li>
+{%- endfor -%}
+</ol>
+</div>
+</aside>
+</div>

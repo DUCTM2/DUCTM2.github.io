@@ -3,28 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title }} | {{ site.title }}</title>
+{% seo %}
+{% feed_meta %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-<header class="hero">
-  <div class="hero-inner">
-    <div class="avatar">TMD</div>
-    <div>
-      <h1>Trinh Minh Duc</h1>
-      <p class="tagline">Credit Risk Model Lifecycle Expert · Scorecard · EWS · Validation · MRM</p>
-      <p class="sub">Development → Deployment → Validation → Monitoring → Governance</p>
-      <p class="links">
-        <a href="{{ '/' | relative_url }}">Home</a> ·
-        <a href="{{ '/about.html' | relative_url }}">About</a> ·
-        <a href="{{ '/posts.html' | relative_url }}">Bài viết</a> ·
-        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a> ·
-        <a href="mailto:Trinhminhduc.risk@gmail.com">Email</a>
-      </p>
-    </div>
-  </div>
+<header class="topbar">
+<div class="wrap topbar-in">
+<a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">CR</span><span class="brand-text">Credit Risk<b>Modelling Notes</b></span></a>
+<input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở menu">
+<label for="nav-toggle" class="nav-btn"><span></span><span></span><span></span></label>
+<nav class="nav">
+{%- assign p = page.url -%}
+<a href="{{ '/' | relative_url }}" {% if p == '/' %}class="on"{% endif %}>Trang chủ</a>
+<a href="{{ '/topics/' | relative_url }}" {% if p == '/topics/' %}class="on"{% endif %}>Chủ đề</a>
+<a href="{{ '/posts/' | relative_url }}" {% if p == '/posts/' or page.layout == 'post' %}class="on"{% endif %}>Bài viết</a>
+<a href="{{ '/glossary/' | relative_url }}" {% if p == '/glossary/' %}class="on"{% endif %}>Thuật ngữ</a>
+<a href="{{ '/checklist/' | relative_url }}" {% if p == '/checklist/' %}class="on"{% endif %}>Checklist kiểm định</a>
+<a href="{{ '/about/' | relative_url }}" class="nav-muted{% if p == '/about/' %} on{% endif %}">Tác giả</a>
+</nav>
+</div>
 </header>
-<main class="container">{{ content }}</main>
-<footer><p>© 2026 Trinh Minh Duc · Credit Risk Modelling & Validation · Built with Jekyll + GitHub Pages</p></footer>
+{{ content }}
+<footer class="footer">
+<div class="wrap footer-in">
+<div>
+<p class="footer-brand">Credit Risk Modelling Notes</p>
+<p>{{ site.tagline }}. Nội dung mang tính chia sẻ chuyên môn; số liệu là minh họa, không đại diện cho bất kỳ tổ chức nào.</p>
+</div>
+<div class="footer-links">
+<a href="{{ '/topics/' | relative_url }}">Chủ đề</a>
+<a href="{{ '/glossary/' | relative_url }}">Thuật ngữ</a>
+<a href="{{ '/checklist/' | relative_url }}">Checklist</a>
+<a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+</div>
+</div>
+<div class="wrap footer-bottom">© {{ 'now' | date: '%Y' }} · Biên soạn bởi <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a></div>
+</footer>
+<script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>
 </html>

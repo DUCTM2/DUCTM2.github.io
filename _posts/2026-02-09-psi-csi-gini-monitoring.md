@@ -5,9 +5,13 @@ date: 2026-02-09 09:00:00 +0700
 description: "Monitoring hàng tháng, champion-challenger, cổng kiểm định."
 categories:
   - Monitoring
+topic: validation
+stage: "Giám sát"
+redirect_from:
+  - "/monitoring/2026/02/09/psi-csi-gini-monitoring.html"
 ---
 
-*Bài 6/7. Đây là việc tôi làm hàng tháng 8 năm ở SeABank: theo dõi 95% danh mục, báo cáo CRO.*
+*Khung giám sát hàng tháng cho danh mục mô hình và cách ra quyết định khi mô hình suy giảm.*
 
 ## 1. Ngưỡng PSI/CSI thực tế
 
@@ -15,16 +19,16 @@ categories:
 - **CSI (ổn định từng biến):** PSI cho từng biến đầu vào. CSI vỡ mà PSI còn ổn nghĩa là biến bù trừ nhau, vẫn phải điều tra.
 - **Gini/KS theo cohort:** Theo dõi từng vintage giải ngân. Gini toàn hàng giữ mà Gini vintage mới tụt là chính sách mới có vấn đề, không phải model cũ hỏng.
 
-Tôi chạy 4 số hàng tháng: Gini, PSI, O/E, override rate. Chỉ cần 1 trang A4 cho CRO, không cần 50 trang.
+4 chỉ số cốt lõi hàng tháng: Gini, PSI, O/E, override rate. Chỉ cần 1 trang A4 cho CRO, không cần 50 trang.
 
-## 2. Quy trình champion-challenger của tôi
+## 2. Quy trình champion-challenger
 
 - **Champion:** Model đang chạy trên LOS, ra quyết định thật.
 - **Challenger:** 1–2 model mới (ví dụ XGBoost hiệu chỉnh) chạy ngầm (shadow), không ảnh hưởng phê duyệt.
 - Mỗi tháng so Gini + calibration + lợi nhuận giả định trên cùng hồ sơ mới.
 - Challenger thắng ổn định 6 tháng OOT mới đề xuất thay. Thay phải qua kiểm định độc lập, phê duyệt lại cut-off.
 
-Cách này giúp tôi 2 lần từ chối đề xuất thay model vội của vendor: challenger thắng Test nhưng thua OOT.
+Cách này giúp tránh thay mô hình vội: challenger thắng Test nhưng thua OOT là tín hiệu không được thay.
 
 ## 3. Template báo cáo 1 trang cho CRO
 
@@ -36,5 +40,3 @@ Cách này giúp tôi 2 lần từ chối đề xuất thay model vội của ve
 5. Override rate và ngoại lệ chờ xử lý
 6. Đề xuất: theo dõi / recalibrate / retrain / rebuild + thời hạn
 ```
-
-Bài cuối: Khung MRM theo TT83 và SR 11-7, bài kiểm toán LPBank sẽ hỏi.

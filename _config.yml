@@ -1,14 +1,27 @@
-remote_theme: pages-themes/minimal@v0.2.0
+title: Credit Risk Modelling Notes
+tagline: Kiến thức thực hành về mô hình rủi ro tín dụng ngân hàng
+description: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định và quản trị rủi ro mô hình (MRM) theo TT 83/2025 và SR 11-7 — viết cho người làm mô hình, kiểm định và kiểm toán tại ngân hàng Việt Nam.
+lang: vi
+url: "https://ductm2.github.io"
+baseurl: ""
+author:
+  name: Trịnh Minh Đức
+  email: Trinhminhduc.risk@gmail.com
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+permalink: /bai-viet/:title/
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
-title: Trinh Minh Duc — Credit Risk Model Lifecycle Expert
-description: Scorecard · EWS · Validation · MRM | Logistic & AI/ML in Banking
-author: Trinh Minh Duc
-url: ""
-baseurl: ""
-markdown: kramdown
-theme: null
+  - jekyll-redirect-from
+  - jekyll-sitemap
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
 defaults:
   - scope:
       path: ""

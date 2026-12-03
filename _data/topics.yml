@@ -1,0 +1,20 @@
+- id: lifecycle
+  num: "01"
+  name: Vòng đời & Quản trị mô hình
+  desc: Tám bước vòng đời, mô hình 3 tuyến bảo vệ, Model Inventory, phân cấp Tier theo TT 83/2025 và SR 11-7.
+- id: scorecard
+  num: "02"
+  name: Scorecard & Logistic
+  desc: Định nghĩa bad, WOE/IV, quy đổi điểm, chọn cut-off theo approval, bad rate và lợi nhuận.
+- id: parameters
+  num: "03"
+  name: PD/LGD/EAD & IFRS 9
+  desc: Tham số rủi ro cho vốn Basel và dự phòng ECL, khác biệt PD quy định và PD IFRS 9, backtest.
+- id: ml
+  num: "04"
+  name: AI/ML trong tín dụng
+  desc: XGBoost/LightGBM so với Logistic, thiết kế so sánh công bằng, chống leakage, giải trình.
+- id: validation
+  num: "05"
+  name: Kiểm định & Giám sát
+  desc: Calibration (Brier, O/E), PSI/CSI/Gini, champion-challenger, khi nào recalibrate, retrain, rebuild.

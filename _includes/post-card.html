@@ -1,0 +1,6 @@
+{%- assign t = site.data.topics | where: "id", include.post.topic | first -%}
+<article class="pcard">
+<div class="pcard-meta"><span class="chip">{{ t.name | default: "Bài viết" }}</span><span>{{ include.post.date | date: "%d/%m/%Y" }}</span></div>
+<h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h3>
+<p>{{ include.post.description }}</p>
+</article>

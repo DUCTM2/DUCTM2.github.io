@@ -6,9 +6,13 @@ description: "Calibration quyết định vốn và dự phòng, không phải G
 categories:
   - Calibration
   - Validation
+topic: validation
+stage: "Kiểm định"
+redirect_from:
+  - "/calibration/validation/2026/02/02/calibration-pd-brier-oe.html"
 ---
 
-*Bài 5/7. Gini cao mà calibration sai thì vốn sai, dự phòng sai. Kiểm toán chỉ nhìn chỗ này.*
+*Gini cao mà calibration sai thì vốn sai, dự phòng sai — đây là điểm kiểm toán và kiểm định soi kỹ nhất.*
 
 ## 1. Vì sao Gini cao vẫn sai vốn?
 
@@ -32,6 +36,4 @@ Hiệu chỉnh: Platt scaling (Logistic trên output) cho sai lệch đơn đi�
 - **Retrain:** Gini tụt nhẹ, phân phối thay đổi (PSI 0.1–0.25). Giữ khung biến, ước lượng lại trên dữ liệu mới. 1–2 tháng.
 - **Rebuild:** Gini tụt mạnh, PSI > 0.25, chính sách/sản phẩm đổi căn bản. Làm lại từ định nghĩa. 3–6 tháng.
 
-Nguyên tắc tôi áp: recalibrate được thì không retrain, retrain được thì không rebuild. Mỗi lần đổi phải qua cổng kiểm định champion-challenger (Bài 6).
-
-Bài tiếp theo: Giám sát PSI/CSI/Gini hàng tháng.
+Nguyên tắc: recalibrate được thì không retrain, retrain được thì không rebuild. Mỗi lần đổi phải qua cổng kiểm định champion-challenger (Bài 6).

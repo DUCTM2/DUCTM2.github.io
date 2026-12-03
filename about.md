@@ -1,17 +1,33 @@
 ---
 layout: default
-title: About — Trinh Minh Duc
+title: Về tác giả
+description: Trịnh Minh Đức — chuyên gia mô hình rủi ro tín dụng, gần 20 năm trong ngân hàng.
+permalink: /about/
+redirect_from:
+  - "/about.html"
 ---
-<div class="card">
-<h2>About</h2>
-<p><b>Trịnh Minh Đức</b> — Giám đốc Mô hình Rủi ro Tín dụng (2018–2026, SeABank), Chuyên gia mô hình (2013–2017, VPBank), Phê duyệt tín dụng (2005–2012, Vietinbank).</p>
-<ul>
-<li>Quản trị vòng đời A-Score/B-Score/EWS KHCN/KHDN, Gini 55–70%, giám sát 95% danh mục hàng tháng</li>
-<li>Chủ trì datamart Khối QTRR cùng IT, tích hợp chấm điểm tự động lên LOS/Core T24</li>
-<li>Quản lý vendor Deloitte (KHCN) &amp; Raffles VN (KHDN, gồm mô hình học máy)</li>
-<li>Validation: Train/Test/OOT, IV/PSI/CSI, AUC/Gini/KS, calibration Brier/O-E, cut-off theo lợi nhuận, champion-challenger</li>
-<li>Khung: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7, MRM 3 tuyến</li>
-<li>Thạc sĩ KT Phát triển (NEU &amp; The Hague), Cử nhân HV Ngân hàng, Data Science 2025 (AI/ML/Deep Learning)</li>
+<section class="page-head"><div class="wrap narrow"><p class="eyebrow">Tác giả</p><h1>Trịnh Minh Đức</h1><p class="lead">Chuyên gia mô hình rủi ro tín dụng · Gần 20 năm trong ngân hàng, hơn 12 năm chuyên sâu về mô hình.</p></div></section>
+<div class="wrap narrow page-body about">
+<h2>Kinh nghiệm</h2>
+<ul class="timeline">
+<li><b>2018 – 2026</b><span>Giám đốc Phòng Mô hình Rủi ro Tín dụng — SeABank</span></li>
+<li><b>2013 – 2017</b><span>Chuyên gia Mô hình Rủi ro Tín dụng — VPBank</span></li>
+<li><b>2005 – 2012</b><span>Phê duyệt tín dụng — VietinBank</span></li>
 </ul>
-<p>CV bản LPBank/MRM: đính kèm file <code>CV_TrinhMinhDuc_LPBank_KiemToanVienCaoCap_MoHinh.md</code> trong workspace.</p>
+<h2>Lĩnh vực chuyên môn</h2>
+<ul>
+<li>Quản lý vòng đời mô hình A-Score, B-Score, EWS cho khách hàng cá nhân và doanh nghiệp: phát triển, kiểm định, triển khai, giám sát.</li>
+<li>Xây dựng datamart rủi ro cùng khối Công nghệ; tích hợp chấm điểm lên hệ thống khởi tạo khoản vay (LOS).</li>
+<li>Quản lý dự án với đơn vị tư vấn (Deloitte – KHCN; Raffles Việt Nam – KHDN, có cấu phần mô hình học máy).</li>
+<li>Khung tham chiếu: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7.</li>
+<li>Công cụ: SQL (thành thạo), Python, R.</li>
+</ul>
+<h2>Học vấn</h2>
+<ul>
+<li>Thạc sĩ Kinh tế Phát triển — Chương trình Việt Nam – Hà Lan (NEU &amp; The Hague)</li>
+<li>Cử nhân — Học viện Ngân hàng</li>
+</ul>
+<h2>Về trang này</h2>
+<p>Credit Risk Modelling Notes là nơi hệ thống hóa kiến thức thực hành về mô hình rủi ro tín dụng tại ngân hàng Việt Nam. Nội dung là quan điểm cá nhân, số liệu mang tính minh họa và không đại diện cho bất kỳ tổ chức nào.</p>
+<p class="contact"><a class="btn btn-primary" href="mailto:Trinhminhduc.risk@gmail.com">Trinhminhduc.risk@gmail.com</a> <span class="muted">Hà Nội</span></p>
 </div>

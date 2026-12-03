@@ -6,9 +6,13 @@ description: "12 trường Inventory, phân cấp, 7 mục báo cáo kiểm đ�
 categories:
   - MRM
   - TT83
+topic: lifecycle
+stage: "Quản trị"
+redirect_from:
+  - "/mrm/tt83/2026/02/16/mrm-tt83-sr117-inventory-tiering.html"
 ---
 
-
+*Năm trụ cột quản trị rủi ro mô hình theo SR 11-7 và cách áp dụng vào Model Inventory, phân cấp Tier và báo cáo kiểm định theo TT 83/2025.*
 
 ## 1. Model Risk là gì?
 
@@ -16,7 +20,7 @@ Rủi ro mô hình = thiệt hại vì model sai hoặc dùng sai. Không chỉ 
 
 SR 11-7 yêu cầu 5 trụ: Governance, Inventory & Tiering, Phát triển & Tài liệu, Kiểm định độc lập, Giám sát & Kiểm toán. Thiếu 1 trụ là không đạt.
 
-Nguyên tắc vàng: **Owner ≠ Developer ≠ Validator.** Tôi 8 năm vừa build vừa monitor ở SeABank là vi phạm nguyên tắc này theo chuẩn mới, đó là lý do phải tách Phòng Kiểm định và Khối Kiểm toán mô hình.
+Nguyên tắc vàng: **Owner ≠ Developer ≠ Validator.** Đơn vị phát triển mô hình không nên tự kiểm định mô hình của chính mình: kiểm định phải do bộ phận độc lập thực hiện, và kiểm toán nội bộ đánh giá cả hai tuyến.
 
 ## 2. 12 trường Model Inventory
 
@@ -32,7 +36,7 @@ Mỗi model 1 hồ sơ:
 8. Kết quả kiểm định gần nhất: Pass/Conditional/Fail + hạn
 9. Finding mở + hạn khắc phục + ngoại lệ
 10. Thay đổi gần nhất
-11. Vendor: Deloitte/Raffles VN, hợp đồng, bàn giao
+11. Vendor: tên đơn vị, hợp đồng, phạm vi bàn giao
 12. Trạng thái: Development/In-use/Restricted/Retired
 
 Với 100–200 model toàn hàng, thường chỉ 20–30 Tier 1 (PD/LGD/EAD, IFRS 9, scorecard phê duyệt).
@@ -57,8 +61,6 @@ Chấm 3 trục Materiality (ảnh hưởng vốn/dự phòng) + Complexity (Log
 
 Kiểm toán gọi đây là 5Cs: Condition – Criteria – Cause – Consequence – Corrective action.
 
-## 5. Lộ trình của tôi
+## 5. Kết nối ba tuyến
 
-Từ tuyến 1/2 sang tuyến 3 không phải bỏ nghề mà là nâng lên: dùng 8 năm build + vendor + datamart để kiểm toán 200 model toàn hàng theo TT83. Đó cũng là toàn bộ tinh thần chuỗi 7 bài này.
-
-*Cảm ơn bạn đã đọc. Liên hệ: Trinhminhduc.risk@gmail.com | https://ductm2.github.io*
+Tuyến 1 xây và dùng mô hình, tuyến 2 thách thức độc lập, tuyến 3 kiểm tra cả hai. Hiểu trọn vòng đời — dữ liệu, phương pháp, triển khai, giám sát — là nền tảng để mỗi tuyến làm đúng vai trò của mình.

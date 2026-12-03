@@ -1,0 +1,41 @@
+- {term: "PD", en: "Probability of Default", grp: "Tham số rủi ro", def: "Xác suất khách hàng vỡ nợ trong một khoảng thời gian xác định, thường 12 tháng."}
+- {term: "LGD", en: "Loss Given Default", grp: "Tham số rủi ro", def: "Tỷ lệ tổn thất trên dư nợ khi khách hàng vỡ nợ, sau khi tính thu hồi và tài sản bảo đảm."}
+- {term: "EAD", en: "Exposure at Default", grp: "Tham số rủi ro", def: "Dư nợ tại thời điểm vỡ nợ, gồm cả phần hạn mức chưa sử dụng được quy đổi qua CCF."}
+- {term: "CCF", en: "Credit Conversion Factor", grp: "Tham số rủi ro", def: "Hệ số quy đổi phần hạn mức chưa sử dụng thành dư nợ dự kiến khi vỡ nợ."}
+- {term: "EL", en: "Expected Loss", grp: "Tham số rủi ro", def: "Tổn thất kỳ vọng = PD × LGD × EAD; nền tảng cho định giá, vốn và dự phòng."}
+- {term: "Downturn LGD", en: "Downturn LGD", grp: "Tham số rủi ro", def: "LGD ước lượng trong điều kiện kinh tế suy thoái, dùng cho vốn theo Basel IRB."}
+- {term: "ECL", en: "Expected Credit Loss", grp: "IFRS 9", def: "Tổn thất tín dụng kỳ vọng theo IFRS 9, có tính yếu tố dự báo kinh tế vĩ mô (forward-looking)."}
+- {term: "Stage 1/2/3", en: "IFRS 9 Staging", grp: "IFRS 9", def: "Phân nhóm khoản vay: Stage 1 ECL 12 tháng; Stage 2 (tăng rủi ro đáng kể) và Stage 3 (suy giảm giá trị) ECL toàn thời hạn."}
+- {term: "SICR", en: "Significant Increase in Credit Risk", grp: "IFRS 9", def: "Tiêu chí xác định rủi ro tín dụng tăng đáng kể so với lúc ghi nhận ban đầu, căn cứ chuyển sang Stage 2."}
+- {term: "PIT / TTC", en: "Point-in-Time / Through-the-Cycle", grp: "IFRS 9", def: "PD PIT phản ánh điều kiện hiện tại (hợp IFRS 9); PD TTC bình quân qua chu kỳ (hợp vốn Basel)."}
+- {term: "A-Score", en: "Application Scorecard", grp: "Scorecard", def: "Mô hình chấm điểm hồ sơ vay mới tại thời điểm đề nghị cấp tín dụng."}
+- {term: "B-Score", en: "Behavioral Scorecard", grp: "Scorecard", def: "Mô hình chấm điểm theo hành vi trả nợ của khách hàng hiện hữu, dùng cho quản lý hạn mức, bán chéo."}
+- {term: "EWS", en: "Early Warning System", grp: "Scorecard", def: "Hệ thống cảnh báo sớm nhận diện khách hàng có dấu hiệu suy giảm trước khi quá hạn."}
+- {term: "WOE", en: "Weight of Evidence", grp: "Scorecard", def: "ln(%Good / %Bad) của từng nhóm biến; chuẩn hóa biến về thang đo tuyến tính với log-odds."}
+- {term: "IV", en: "Information Value", grp: "Scorecard", def: "Σ(%Good − %Bad) × WOE; đo sức mạnh phân biệt của một biến."}
+- {term: "Cut-off", en: "Cut-off Score", grp: "Scorecard", def: "Ngưỡng điểm quyết định duyệt/từ chối, chọn theo cân bằng tỷ lệ duyệt, bad rate và lợi nhuận."}
+- {term: "Reject inference", en: "Reject Inference", grp: "Scorecard", def: "Kỹ thuật ước lượng hành vi của hồ sơ bị từ chối để giảm thiên lệch mẫu khi xây A-Score."}
+- {term: "Override", en: "Override", grp: "Scorecard", def: "Quyết định tín dụng đi ngược kết quả mô hình; tỷ lệ override cần được giám sát."}
+- {term: "Observation / Performance window", en: "Cửa sổ quan sát / hiệu năng", grp: "Phát triển", def: "Giai đoạn lấy đặc trưng đầu vào và giai đoạn sau đó dùng để đo kết quả bad/good."}
+- {term: "OOT", en: "Out-of-Time sample", grp: "Phát triển", def: "Mẫu kiểm tra ở giai đoạn thời gian sau mẫu phát triển, đánh giá độ ổn định thực tế."}
+- {term: "Leakage", en: "Data Leakage", grp: "Phát triển", def: "Biến đầu vào chứa thông tin chỉ có sau thời điểm quyết định, làm hiệu năng ảo cao."}
+- {term: "Vintage", en: "Vintage Analysis", grp: "Phát triển", def: "Theo dõi tỷ lệ nợ xấu theo từng đợt giải ngân qua thời gian."}
+- {term: "Roll rate", en: "Roll Rate", grp: "Phát triển", def: "Tỷ lệ khoản vay chuyển từ nhóm quá hạn này sang nhóm quá hạn nặng hơn; hỗ trợ định nghĩa bad."}
+- {term: "SHAP", en: "SHapley Additive exPlanations", grp: "AI/ML", def: "Phương pháp giải thích đóng góp của từng biến vào dự báo của mô hình học máy."}
+- {term: "Gradient boosting", en: "XGBoost / LightGBM", grp: "AI/ML", def: "Họ thuật toán cây quyết định tăng cường, thường phân biệt tốt hơn Logistic nhưng khó giải trình hơn."}
+- {term: "Gini", en: "Gini coefficient / Accuracy Ratio", grp: "Kiểm định", def: "Đo khả năng xếp hạng rủi ro; Gini = 2 × AUC − 1."}
+- {term: "AUC", en: "Area Under ROC Curve", grp: "Kiểm định", def: "Xác suất mô hình xếp một khách bad rủi ro hơn một khách good chọn ngẫu nhiên."}
+- {term: "KS", en: "Kolmogorov–Smirnov", grp: "Kiểm định", def: "Khoảng cách lớn nhất giữa phân phối tích lũy điểm của nhóm good và bad."}
+- {term: "PSI", en: "Population Stability Index", grp: "Giám sát", def: "Đo dịch chuyển phân phối điểm so với mẫu phát triển: < 0.1 ổn định, 0.1–0.25 cảnh báo, > 0.25 dịch chuyển lớn."}
+- {term: "CSI", en: "Characteristic Stability Index", grp: "Giám sát", def: "PSI tính cho từng biến đầu vào, giúp xác định biến gây dịch chuyển."}
+- {term: "Calibration", en: "Calibration", grp: "Kiểm định", def: "Mức độ PD dự báo khớp với tỷ lệ vỡ nợ thực tế."}
+- {term: "Brier score", en: "Brier Score", grp: "Kiểm định", def: "Trung bình bình phương sai số giữa PD dự báo và kết quả thực (0/1); càng nhỏ càng tốt."}
+- {term: "O/E", en: "Observed / Expected", grp: "Kiểm định", def: "Tỷ lệ số vỡ nợ thực tế trên số vỡ nợ dự báo; xấp xỉ 1 là chuẩn."}
+- {term: "Backtest", en: "Backtesting", grp: "Kiểm định", def: "So sánh dự báo của mô hình với kết quả thực tế trong quá khứ (binomial, Jeffreys, traffic light)."}
+- {term: "Champion–challenger", en: "Champion–Challenger", grp: "Giám sát", def: "Chạy song song mô hình đang dùng và mô hình thay thế, chỉ thay khi challenger thắng ổn định."}
+- {term: "Recalibrate / Retrain / Rebuild", en: "Model remediation", grp: "Giám sát", def: "Ba mức xử lý khi mô hình suy giảm: chỉnh ánh xạ PD; ước lượng lại hệ số; xây lại từ đầu."}
+- {term: "MRM", en: "Model Risk Management", grp: "Quản trị", def: "Khung quản trị rủi ro phát sinh do mô hình sai hoặc bị sử dụng sai."}
+- {term: "Model Inventory", en: "Model Inventory", grp: "Quản trị", def: "Danh mục tập trung toàn bộ mô hình với thông tin chủ sở hữu, Tier, trạng thái kiểm định."}
+- {term: "Tiering", en: "Model Tiering", grp: "Quản trị", def: "Phân cấp mô hình theo mức trọng yếu, độ phức tạp và độ bất định để quyết định cường độ kiểm định."}
+- {term: "3 tuyến bảo vệ", en: "Three Lines of Defence", grp: "Quản trị", def: "Tuyến 1 sở hữu và vận hành; tuyến 2 quản lý rủi ro, kiểm định độc lập; tuyến 3 kiểm toán nội bộ."}
+- {term: "SR 11-7", en: "Fed Supervisory Guidance on Model Risk", grp: "Quản trị", def: "Hướng dẫn của Fed/OCC (2011) về quản trị rủi ro mô hình, chuẩn tham chiếu quốc tế."}
