@@ -38,4 +38,16 @@
 - {term: "Model Inventory", en: "Model Inventory", grp: "Quản trị", def: "Danh mục tập trung toàn bộ mô hình với thông tin chủ sở hữu, Tier, trạng thái kiểm định."}
 - {term: "Tiering", en: "Model Tiering", grp: "Quản trị", def: "Phân cấp mô hình theo mức trọng yếu, độ phức tạp và độ bất định để quyết định cường độ kiểm định."}
 - {term: "3 tuyến bảo vệ", en: "Three Lines of Defence", grp: "Quản trị", def: "Tuyến 1 sở hữu và vận hành; tuyến 2 quản lý rủi ro, kiểm định độc lập; tuyến 3 kiểm toán nội bộ."}
-- {term: "SR 11-7", en: "Fed Supervisory Guidance on Model Risk", grp: "Quản trị", def: "Hướng dẫn của Fed/OCC (2011) về quản trị rủi ro mô hình, chuẩn tham chiếu quốc tế."}
+- {term: "SR 11-7", en: "Fed Supervisory Guidance on Model Risk", grp: "Quản trị", def: "Hướng dẫn của Fed/OCC (2011) về quản trị rủi ro mô hình; từ 04/2026 được thay thế bởi SR 26-2."}
+- {term: "SR 26-2", en: "Revised Guidance on Model Risk Management", grp: "Quản trị", def: "Hướng dẫn của Fed/OCC/FDIC (04/2026) thay thế SR 11-7, nhấn mạnh tiếp cận theo mức trọng yếu và quy mô."}
+- {term: "Hồ sơ mô hình", en: "Model Documentation / Model File", grp: "Quản trị", def: "Bộ tài liệu của một mô hình: phát triển, phê duyệt, triển khai, kiểm định, thay đổi; TT 83 yêu cầu lập cả cho mô hình đã ngừng sử dụng."}
+- {term: "ICAAP", en: "Internal Capital Adequacy Assessment Process", grp: "Vốn & ICAAP", def: "Quy trình ngân hàng tự đánh giá mức đủ vốn cho 3–5 năm tới, gồm cả kịch bản bất lợi; quy định tại Mục 9 TT 83/2025."}
+- {term: "Rủi ro trọng yếu", en: "Material Risks", grp: "Vốn & ICAAP", def: "Tối thiểu rủi ro tín dụng, thị trường, hoạt động, thanh khoản, tập trung, lãi suất sổ ngân hàng và rủi ro khác theo quy định nội bộ."}
+- {term: "Vốn kinh tế (CE)", en: "Economic Capital", grp: "Vốn & ICAAP", def: "Vốn cần để bù đắp rủi ro trọng yếu và giữ CAR trong kịch bản bất lợi: CE = RWA*E × CAR mục tiêu + ΔRWA_B × CAR quy định."}
+- {term: "Vốn mục tiêu", en: "Target Capital", grp: "Vốn & ICAAP", def: "C_Target = Max(vốn đáp ứng CAR quy định, vốn kinh tế); so với vốn tự có dự kiến để xác định thừa/thiếu vốn."}
+- {term: "Vốn tự có dự kiến (CA)", en: "Projected Own Funds", grp: "Vốn & ICAAP", def: "Vốn tự có dự phóng theo kế hoạch kinh doanh 3–5 năm, tính theo quy định của NHNN."}
+- {term: "CAR mục tiêu", en: "Target Capital Adequacy Ratio", grp: "Vốn & ICAAP", def: "Tỷ lệ an toàn vốn ngân hàng tự đặt trong khẩu vị rủi ro, thường cao hơn mức tối thiểu theo quy định."}
+- {term: "Khẩu vị rủi ro", en: "Risk Appetite", grp: "Vốn & ICAAP", def: "Mức rủi ro ngân hàng chấp nhận, theo TT 83 gồm tối thiểu CAR mục tiêu, ROE, RAROC và chỉ tiêu định tính khác."}
+- {term: "RAROC", en: "Risk-Adjusted Return on Capital", grp: "Vốn & ICAAP", def: "Theo TT 83: lợi nhuận trước thuế chia cho vốn kinh tế; là chỉ tiêu thu nhập trong khẩu vị rủi ro."}
+- {term: "Kế hoạch vốn", en: "Capital Plan", grp: "Vốn & ICAAP", def: "Phương án tăng vốn, chính sách cổ tức, phân bổ vốn mục tiêu theo rủi ro trọng yếu và mức cảnh báo sớm; HĐQT phê duyệt."}
+- {term: "Stress test ngược", en: "Reverse Stress Testing", grp: "Vốn & ICAAP", def: "Xuất phát từ kết quả bất lợi nghiêm trọng (ví dụ vi phạm CAR tối thiểu) để tìm sự kiện, yếu tố dẫn tới kết quả đó."}

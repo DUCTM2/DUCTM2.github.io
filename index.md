@@ -9,7 +9,7 @@ description: Kiến thức thực hành về mô hình rủi ro tín dụng ngâ
 <div class="hero-text">
 <p class="eyebrow light">Kiến thức thực hành · Ngân hàng Việt Nam</p>
 <h1>Mô hình rủi ro tín dụng,<br>từ dữ liệu đến quản trị.</h1>
-<p class="hero-lead">Ghi chép chuyên sâu về toàn bộ vòng đời mô hình: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định độc lập và quản trị rủi ro mô hình theo TT 83/2025 và SR 11-7.</p>
+<p class="hero-lead">Ghi chép chuyên sâu về toàn bộ vòng đời mô hình: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định độc lập, quản trị rủi ro mô hình và ICAAP theo TT 83/2025 và thông lệ quốc tế.</p>
 <div class="cta">
 <a class="btn btn-primary" href="{{ series.first.url | relative_url }}">Bắt đầu từ bài 1</a>
 <a class="btn btn-ghost" href="{{ '/checklist/' | relative_url }}">Checklist kiểm định</a>
@@ -92,7 +92,7 @@ description: Kiến thức thực hành về mô hình rủi ro tín dụng ngâ
 <h2>Dùng ngay trong công việc</h2>
 <a class="tool" href="{{ '/checklist/' | relative_url }}"><b>Checklist kiểm định mô hình</b><span>7 nhóm kiểm tra từ dữ liệu đến quản trị, dùng cho tuyến 2 và tuyến 3.</span></a>
 <a class="tool" href="{{ '/glossary/' | relative_url }}"><b>Từ điển thuật ngữ Việt – Anh</b><span>PD, LGD, PSI, WOE, SICR, champion-challenger… định nghĩa ngắn, dễ tra.</span></a>
-<a class="tool" href="{{ '/topics/' | relative_url }}"><b>Tra theo chủ đề</b><span>Gom bài theo mảng: Scorecard, IFRS 9, AI/ML, Kiểm định, MRM.</span></a>
+<a class="tool" href="{{ '/topics/' | relative_url }}"><b>Tra theo chủ đề</b><span>Gom bài theo mảng: Scorecard, IFRS 9, AI/ML, Kiểm định, MRM, ICAAP.</span></a>
 </div>
 </div>
 </section>
