@@ -1,6 +1,8 @@
-{%- assign t = site.data.topics | where: "id", include.post.topic | first -%}
+{%- assign _p = include.post -%}
+{%- assign _words = _p.content | strip_html | number_of_words -%}
+{%- assign _mins = _words | divided_by: 220 | plus: 1 -%}
 <article class="pcard">
-<div class="pcard-meta"><span class="chip">{{ t.name | default: "Bài viết" }}</span><span>{{ include.post.date | date: "%d/%m/%Y" }}</span></div>
-<h3><a href="{{ include.post.url | relative_url }}">{{ include.post.title }}</a></h3>
-<p>{{ include.post.description }}</p>
+<div class="pcard-meta">{% include line-badges.html lines=_p.lines %}<span>{{ _p.date | date: "%d/%m/%Y" }} · {{ _mins }} phút đọc</span></div>
+<h3><a href="{{ _p.url | relative_url }}">{{ _p.title }}</a></h3>
+<p>{{ _p.description }}</p>
 </article>

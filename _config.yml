@@ -1,6 +1,8 @@
-title: Credit Risk Modelling Notes
-tagline: Kiến thức thực hành về mô hình rủi ro tín dụng ngân hàng
-description: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định và quản trị rủi ro mô hình (MRM) theo TT 83/2025 và SR 11-7 — viết cho người làm mô hình, kiểm định và kiểm toán tại ngân hàng Việt Nam.
+title: Banking Models — Across 3 Lines
+brand_top: Banking Models
+brand_bottom: Across 3 Lines
+tagline: Ghi chép thực chiến về xây dựng, giám sát và kiểm định mô hình ngân hàng xuyên suốt 3 tuyến phòng thủ
+description: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định, quản trị rủi ro mô hình và ICAAP theo TT 83/2025 — nhìn từ góc độ phát triển (tuyến 1), kiểm định (tuyến 2) và kiểm toán (tuyến 3) tại ngân hàng Việt Nam.
 lang: vi
 url: "https://ductm2.github.io"
 baseurl: ""

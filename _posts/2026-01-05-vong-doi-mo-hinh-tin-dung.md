@@ -6,6 +6,7 @@ description: "Tổng quan 8 bước vòng đời, vai trò tuyến 1/2/3 theo TT
 categories:
   - Vòng đời mô hình
   - MRM
+lines: [1, 2, 3]
 topic: lifecycle
 stage: "Tổng quan"
 redirect_from:
@@ -50,6 +51,15 @@ Bài này đúc kết 8 bước vòng đời từ góc nhìn thực hành của 
 **Bước 7 – Sử dụng & Giám sát:** Theo dõi Gini/KS/PSI/CSI, calibration, override rate hàng tháng. Xem Bài 6.
 
 **Bước 8 – Thay đổi/Ngừng:** Recalibrate, retrain, rebuild hay retire. Phải qua cổng kiểm định lại (champion-challenger), không tự ý thay.
+
+> Trước khi gửi kiểm định, tự chạy lại toàn bộ code từ dữ liệu gốc trên một môi trường sạch và lưu phiên bản dữ liệu, code, tham số. Nếu chính nhóm phát triển không tái lập được kết quả, tuyến 2 cũng sẽ không làm được.
+{: .callout .l1}
+
+> Kiểm định không dừng ở Gini. Ưu tiên thách thức định nghĩa default, rủi ro leakage, calibration và việc logic chấm điểm trên LOS có khớp với bản được phê duyệt hay không.
+{: .callout .l2}
+
+> Có bằng chứng nào cho thấy mô hình đang chạy trên hệ thống chính là phiên bản đã được kiểm định và phê duyệt? Ai phê duyệt override, và tỷ lệ override có được báo cáo định kỳ không?
+{: .callout .l3}
 
 ## 3. Bài học thực tế
 

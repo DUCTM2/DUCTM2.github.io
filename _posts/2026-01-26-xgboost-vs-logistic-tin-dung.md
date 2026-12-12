@@ -6,6 +6,7 @@ description: "So sánh công bằng, chống leakage, Train/Test/OOT."
 categories:
   - AI/ML
   - XGBoost
+lines: [1]
 topic: ml
 stage: "Phát triển"
 redirect_from:

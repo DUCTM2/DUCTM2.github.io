@@ -1,0 +1,38 @@
+- name: "Dữ liệu"
+  items:
+    - "Nguồn dữ liệu (CIC, datamart, core, bureau) được mô tả và đối soát với số liệu kế toán."
+    - "Định nghĩa default/bad thống nhất với quy định và chính sách nội bộ (ví dụ 90+ DPD)."
+    - "Cửa sổ quan sát và hiệu năng rõ ràng; không có biến dùng thông tin sau thời điểm quyết định (leakage)."
+    - "Tỷ lệ thiếu, ngoại lai và quy tắc xử lý được ghi nhận; mẫu bao gồm ít nhất một giai đoạn kinh tế kém."
+- name: "Phương pháp"
+  items:
+    - "Lý do chọn phương pháp (Logistic, XGBoost…) được giải trình so với phương án thay thế."
+    - "Chọn biến có kiểm tra IV, ổn định (CSI), tương quan/đa cộng tuyến và ý nghĩa kinh tế."
+    - "Chia mẫu Train / Test / OOT đúng thời gian; siêu tham số không được tinh chỉnh trên OOT."
+    - "Kết quả tái thực hiện độc lập (SQL/Python) khớp với tài liệu phát triển."
+- name: "Hiệu năng phân biệt"
+  items:
+    - "Gini/AUC, KS trên Train, Test, OOT; mức suy giảm OOT trong ngưỡng chấp nhận."
+    - "Hiệu năng được đánh giá theo phân khúc (sản phẩm, kênh, ngành), không chỉ toàn danh mục."
+    - "Rank-ordering bad rate theo nhóm điểm đơn điệu."
+- name: "Calibration & Backtest"
+  items:
+    - "O/E, Brier score, biểu đồ reliability theo nhóm điểm và phân khúc."
+    - "Kiểm định thống kê (binomial, Jeffreys, traffic light) cho từng nhóm hạng."
+    - "Phân biệt rõ PD cho vốn (TTC) và PD cho IFRS 9 (PIT, forward-looking)."
+- name: "Triển khai"
+  items:
+    - "Logic chấm điểm trên LOS/core khớp với mô hình được phê duyệt (test song song batch và real-time)."
+    - "Cut-off, quy tắc chính sách và thẩm quyền override được cấu hình đúng, có kiểm soát thay đổi."
+    - "Phân quyền truy cập, log và lưu vết phiên bản mô hình đầy đủ."
+- name: "Giám sát"
+  items:
+    - "Báo cáo định kỳ: Gini, PSI/CSI, O/E, override rate, với ngưỡng cảnh báo và người chịu trách nhiệm."
+    - "Quy tắc kích hoạt recalibrate / retrain / rebuild được ban hành."
+    - "Challenger chỉ thay champion khi thắng ổn định trên OOT và đạt calibration."
+- name: "Quản trị"
+  items:
+    - "Mô hình có trong Inventory với đủ thông tin: chủ sở hữu, developer, validator, Tier, trạng thái."
+    - "Tách bạch Owner ≠ Developer ≠ Validator; báo cáo kiểm định có kết luận Approve / Conditional / Reject."
+    - "Finding có kế hoạch khắc phục, hạn và đầu mối (Condition – Criteria – Cause – Consequence – Corrective action)."
+    - "Mô hình của vendor có due-diligence và bàn giao đủ để tái thực hiện độc lập."

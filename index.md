@@ -1,105 +1,95 @@
 ---
 layout: default
-title: Credit Risk Modelling Notes
-description: Kiến thức thực hành về mô hình rủi ro tín dụng ngân hàng — Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định và quản trị rủi ro mô hình.
+title: Banking Models — Across 3 Lines
+description: Ghi chép thực chiến về xây dựng, giám sát và kiểm định mô hình ngân hàng xuyên suốt 3 tuyến phòng thủ — Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, MRM và ICAAP theo TT 83/2025.
 ---
 {%- assign series = site.posts | sort: "date" -%}
+{%- assign ck_items = 0 -%}{%- for g in site.data.checklist -%}{%- assign ck_items = ck_items | plus: g.items.size -%}{%- endfor -%}
 <section class="hero">
-<div class="wrap hero-in">
-<div class="hero-text">
-<p class="eyebrow light">Kiến thức thực hành · Ngân hàng Việt Nam</p>
-<h1>Mô hình rủi ro tín dụng,<br>từ dữ liệu đến quản trị.</h1>
-<p class="hero-lead">Ghi chép chuyên sâu về toàn bộ vòng đời mô hình: Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, kiểm định độc lập, quản trị rủi ro mô hình và ICAAP theo TT 83/2025 và thông lệ quốc tế.</p>
-<div class="cta">
-<a class="btn btn-primary" href="{{ series.first.url | relative_url }}">Bắt đầu từ bài 1</a>
-<a class="btn btn-ghost" href="{{ '/checklist/' | relative_url }}">Checklist kiểm định</a>
-</div>
-</div>
-<div class="hero-panel">
-<p class="panel-title">Tra cứu nhanh</p>
-<table class="quick">
-<tr><td>PSI</td><td>&lt; 0.10 ổn định · 0.10–0.25 cảnh báo · &gt; 0.25 vỡ</td></tr>
-<tr><td>IV</td><td>&lt; 0.02 loại · 0.02–0.1 yếu · 0.1–0.3 trung bình · &gt; 0.3 mạnh</td></tr>
-<tr><td>Gini</td><td>= 2 × AUC − 1</td></tr>
-<tr><td>O/E</td><td>≈ 1 là chuẩn; lệch ngoài khoảng tin cậy → hiệu chỉnh</td></tr>
-<tr><td>EL</td><td>= PD × LGD × EAD</td></tr>
-</table>
-<a class="panel-link" href="{{ '/glossary/' | relative_url }}">Xem đầy đủ thuật ngữ →</a>
-</div>
-</div>
-<div class="wrap stats">
-<div><b>{{ site.posts.size }}</b><span>bài chuyên sâu</span></div>
-<div><b>{{ site.data.topics.size }}</b><span>chủ đề</span></div>
-<div><b>{{ site.data.glossary.size }}</b><span>thuật ngữ</span></div>
-<div><b>7</b><span>nhóm checklist kiểm định</span></div>
-</div>
-</section>
-
-<section class="sec">
 <div class="wrap">
-<div class="sec-head"><p class="eyebrow">Bản đồ kiến thức</p><h2>Vòng đời mô hình tín dụng</h2><p>Mỗi bước dẫn tới nhóm bài tương ứng.</p></div>
-<ol class="flow">
-{%- for s in site.data.lifecycle -%}
-<li><a href="{{ '/topics/' | relative_url }}#{{ s.topic }}"><span class="flow-no">{{ forloop.index }}</span><b>{{ s.step }}</b><small>{{ s.text }}</small></a></li>
-{%- endfor -%}
-</ol>
+<div class="hero-top">
+<p class="eyebrow mono">TT 83/2025 · Basel · IFRS 9 · MRM · ICAAP</p>
+<h1>Xây dựng, giám sát và kiểm định mô hình ngân hàng — <span class="hl">xuyên suốt 3 tuyến phòng thủ.</span></h1>
+<p class="hero-lead">Ghi chép thực chiến về Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, quản trị rủi ro mô hình và ICAAP. Mỗi bài được gắn nhãn góc nhìn <b>Tuyến 1</b>, <b>Tuyến 2</b> hoặc <b>Tuyến 3</b> để bạn đọc đúng phần việc của mình.</p>
+<dl class="stats">
+<div><dt>Bài chuyên sâu</dt><dd>{{ site.posts.size | prepend: '0' | slice: -2, 2 }}</dd></div>
+<div><dt>Chủ đề</dt><dd>{{ site.data.topics.size | prepend: '0' | slice: -2, 2 }}</dd></div>
+<div><dt>Thuật ngữ</dt><dd>{{ site.data.glossary.size }}</dd></div>
+<div><dt>Mục checklist</dt><dd>{{ ck_items }}</dd></div>
+</dl>
 </div>
-</section>
-
-<section class="sec alt">
-<div class="wrap">
-<div class="sec-head"><p class="eyebrow">Chủ đề</p><h2>Năm mảng chuyên môn</h2></div>
-<div class="topic-grid">
-{%- for t in site.data.topics -%}
-{%- assign tp = site.posts | where: "topic", t.id -%}
-<a class="tcard" href="{{ '/topics/' | relative_url }}#{{ t.id }}">
-<span class="tcard-no">{{ t.num }}</span>
-<h3>{{ t.name }}</h3>
-<p>{{ t.desc }}</p>
-<span class="tcard-count">{{ tp.size }} bài →</span>
+<div class="line-cards" role="group" aria-label="Lọc bài theo tuyến">
+{%- for l in site.data.lines -%}
+{%- assign lp = site.posts | where_exp: "x", "x.lines contains l.id" -%}
+<a class="line-card lc-{{ l.id }}" href="{{ '/posts/' | relative_url }}?line={{ l.id }}" data-line-card="{{ l.id }}" aria-pressed="false">
+<span class="lc-top"><span class="lc-code">L{{ l.id }}</span><span class="lc-count">{{ lp.size }} bài</span></span>
+<span class="lc-en">{{ l.en }}</span>
+<span class="lc-vi">{{ l.name }} · {{ l.role }}</span>
+<span class="lc-desc">{{ l.short }}</span>
+<span class="lc-cta">Lọc góc nhìn này <span aria-hidden="true">→</span></span>
 </a>
 {%- endfor -%}
 </div>
+<p class="hero-note"><a href="{{ '/ban-do-3-tuyen/' | relative_url }}">Xem bản đồ 3 tuyến: ai làm gì, hỏi gì, đọc bài nào →</a></p>
 </div>
 </section>
 
-<section class="sec">
+<section class="sec sec-tools" id="tai-nguyen">
 <div class="wrap">
-<div class="sec-head"><p class="eyebrow">Lộ trình đọc</p><h2>Đọc theo thứ tự để nắm trọn vòng đời</h2></div>
-<ol class="path">
-{%- for post in series -%}
-{%- assign t = site.data.topics | where: "id", post.topic | first -%}
-<li><a href="{{ post.url | relative_url }}"><span class="path-no">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span><span class="path-body"><b>{{ post.title }}</b><small>{{ post.description }}</small></span><span class="chip">{{ t.name }}</span></a></li>
+<div class="sec-head"><p class="eyebrow">Tài nguyên thực hành</p><h2>Công cụ tra cứu nhanh</h2><p>Dùng trực tiếp trong công việc kiểm định, chuẩn bị hồ sơ hoặc làm việc với đoàn kiểm toán.</p></div>
+<div class="tools">
+<div class="tool-card tool-ck">
+<div class="tool-head"><span class="tool-ico mono">✓</span><div><h3><a href="{{ '/checklist/' | relative_url }}">Checklist kiểm định mô hình</a></h3><p>{{ site.data.checklist.size }} nhóm · {{ ck_items }} mục · tiến độ được lưu trên trình duyệt của bạn</p></div></div>
+<div class="ck-meter"><span id="home-ck-bar" style="width:0"></span></div>
+<p class="ck-meter-txt mono" id="home-ck-txt">0/{{ ck_items }} mục đã kiểm</p>
+<ol class="ck-groups">
+{%- for g in site.data.checklist -%}
+<li><a href="{{ '/checklist/' | relative_url }}#ck-{{ forloop.index }}"><span class="mono">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span>{{ g.name }}<small class="mono">{{ g.items.size }}</small></a></li>
 {%- endfor -%}
 </ol>
+<a class="tool-cta" href="{{ '/checklist/' | relative_url }}">Mở checklist →</a>
+</div>
+<div class="tool-card tool-gl">
+<div class="tool-head"><span class="tool-ico mono">Aa</span><div><h3><a href="{{ '/glossary/' | relative_url }}">Từ điển thuật ngữ Việt – Anh</a></h3><p>{{ site.data.glossary.size }} thuật ngữ từ tham số rủi ro, IFRS 9 đến MRM và ICAAP</p></div></div>
+<button type="button" class="fake-search" data-open-search data-scope="Thuật ngữ"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Tra nhanh: PSI, SICR, vốn mục tiêu…<kbd class="kbd-mod">Ctrl K</kbd></button>
+<div class="term-chips">
+{%- assign hot = "PD,LGD,EAD,PSI,Gini,WOE,SICR,ICAAP,MRM,Tiering" | split: "," -%}
+{%- for h in hot -%}{%- assign x = site.data.glossary | where: "term", h | first -%}{%- if x -%}<a class="mono" href="{{ '/glossary/' | relative_url }}#t-{{ x.term | slugify }}" title="{{ x.en }}">{{ x.term }}</a>{%- endif -%}{%- endfor -%}
+</div>
+<table class="quick">
+<caption>Công thức &amp; ngưỡng hay dùng</caption>
+<tr><th scope="row">PSI</th><td>&lt; 0.10 ổn định · 0.10–0.25 cảnh báo · &gt; 0.25 dịch chuyển lớn</td></tr>
+<tr><th scope="row">IV</th><td>&lt; 0.02 loại · 0.02–0.1 yếu · 0.1–0.3 trung bình · &gt; 0.3 mạnh</td></tr>
+<tr><th scope="row">Gini</th><td>= 2 × AUC − 1</td></tr>
+<tr><th scope="row">O/E</th><td>≈ 1 là chuẩn; lệch ngoài khoảng tin cậy → hiệu chỉnh</td></tr>
+<tr><th scope="row">EL</th><td>= PD × LGD × EAD</td></tr>
+<tr><th scope="row">C<sub>Target</sub></th><td>= Max(C<sub>R</sub>, C<sub>E</sub>) · TT 83, Phụ lục III</td></tr>
+</table>
+<a class="tool-cta" href="{{ '/glossary/' | relative_url }}">Mở từ điển →</a>
+</div>
+</div>
 </div>
 </section>
 
-<section class="sec alt">
-<div class="wrap two-col">
-<div>
-<p class="eyebrow">Mới cập nhật</p>
-<h2>Bài viết gần đây</h2>
-<div class="pcards">
-{%- for post in site.posts limit: 3 -%}
-{% include post-card.html post=post %}
+<section class="sec sec-list" id="bai-viet">
+<div class="wrap" data-filter-scope>
+<div class="list-head">
+<div><p class="eyebrow">Thư viện</p><h2>Bài viết theo góc nhìn</h2></div>
+<div class="seg" role="group" aria-label="Lọc theo tuyến">
+<button type="button" class="on" data-line-btn="all">Tất cả <span class="mono">{{ site.posts.size }}</span></button>
+{%- for l in site.data.lines -%}
+{%- assign lp = site.posts | where_exp: "x", "x.lines contains l.id" -%}
+<button type="button" data-line-btn="{{ l.id }}" class="sb-{{ l.id }}">L{{ l.id }} · {{ l.en }} <span class="mono">{{ lp.size }}</span></button>
 {%- endfor -%}
 </div>
-<p><a class="more" href="{{ '/posts/' | relative_url }}">Tất cả bài viết →</a></p>
 </div>
-<div>
-<p class="eyebrow">Công cụ</p>
-<h2>Dùng ngay trong công việc</h2>
-<a class="tool" href="{{ '/checklist/' | relative_url }}"><b>Checklist kiểm định mô hình</b><span>7 nhóm kiểm tra từ dữ liệu đến quản trị, dùng cho tuyến 2 và tuyến 3.</span></a>
-<a class="tool" href="{{ '/glossary/' | relative_url }}"><b>Từ điển thuật ngữ Việt – Anh</b><span>PD, LGD, PSI, WOE, SICR, champion-challenger… định nghĩa ngắn, dễ tra.</span></a>
-<a class="tool" href="{{ '/topics/' | relative_url }}"><b>Tra theo chủ đề</b><span>Gom bài theo mảng: Scorecard, IFRS 9, AI/ML, Kiểm định, MRM, ICAAP.</span></a>
-</div>
-</div>
-</section>
-
-<section class="sec author-strip">
-<div class="wrap author-in">
-<span class="avatar-sm">TMD</span>
-<p>Biên soạn bởi <b>Trịnh Minh Đức</b> — gần 20 năm trong ngân hàng, hơn 12 năm chuyên về mô hình rủi ro tín dụng. <a href="{{ '/about/' | relative_url }}">Về tác giả →</a></p>
+<p class="list-status" data-count aria-live="polite"></p>
+<ul class="elist">
+{%- for post in site.posts -%}
+{% include post-row.html post=post %}
+{%- endfor -%}
+</ul>
+<p class="muted" data-empty hidden>Chưa có bài cho góc nhìn này.</p>
+<p class="list-more"><a href="{{ '/posts/' | relative_url }}">Tìm &amp; lọc tất cả bài viết →</a><a href="{{ '/topics/' | relative_url }}">Xem theo {{ site.data.topics.size }} chủ đề →</a><a href="{{ series.first.url | relative_url }}">Đọc từ bài 01 →</a></p>
 </div>
 </section>

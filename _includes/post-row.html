@@ -1,0 +1,18 @@
+{%- assign _p = include.post -%}
+{%- assign _pt = site.data.topics | where: "id", _p.topic | first -%}
+{%- assign _words = _p.content | strip_html | number_of_words -%}
+{%- assign _mins = _words | divided_by: 220 | plus: 1 -%}
+{%- assign _asc = site.posts | sort: "date" -%}
+{%- for _s in _asc -%}{%- if _s.url == _p.url -%}{%- assign _no = forloop.index -%}{%- endif -%}{%- endfor -%}
+<li class="erow" data-item data-topic="{{ _p.topic }}" data-lines="{{ _p.lines | join: ' ' }}">
+<a href="{{ _p.url | relative_url }}">
+<span class="erow-no">{{ _no | prepend: '0' | slice: -2, 2 }}</span>
+<span class="erow-main">
+<span class="erow-meta">{% include line-badges.html lines=_p.lines %}<span class="erow-topic">{{ _pt.name }}</span></span>
+<span class="erow-title">{{ _p.title }}</span>
+<span class="erow-sum">{{ _p.description }}</span>
+<span class="erow-kw" hidden>{{ _p.categories | join: ' ' }} {{ _p.stage }}</span>
+</span>
+<span class="erow-side"><span class="erow-mins">{{ _mins }} phút đọc</span><time datetime="{{ _p.date | date_to_xmlschema }}">{{ _p.date | date: "%d/%m/%Y" }}</time></span>
+</a>
+</li>

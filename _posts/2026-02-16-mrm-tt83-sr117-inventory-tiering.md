@@ -6,6 +6,7 @@ description: "12 trường Inventory, phân cấp, 7 mục báo cáo kiểm đ�
 categories:
   - MRM
   - TT83
+lines: [2]
 topic: lifecycle
 stage: "Quản trị"
 redirect_from:

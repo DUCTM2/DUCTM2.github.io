@@ -3,46 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0F172A">
 {% seo %}
 {% feed_meta %}
+<link rel="icon" href="{{ '/assets/img/favicon.svg' | relative_url }}" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+{%- assign p = page.url -%}
 <header class="topbar">
 <div class="wrap topbar-in">
-<a class="brand" href="{{ '/' | relative_url }}"><span class="brand-mark">CR</span><span class="brand-text">Credit Risk<b>Modelling Notes</b></span></a>
+<a class="brand" href="{{ '/' | relative_url }}" aria-label="{{ site.title }} — Trang chủ">{% include brand-mark.html %}<span class="brand-text"><b>{{ site.brand_top }}</b><span>{{ site.brand_bottom }}</span></span></a>
 <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở menu">
-<label for="nav-toggle" class="nav-btn"><span></span><span></span><span></span></label>
-<nav class="nav">
-{%- assign p = page.url -%}
-<a href="{{ '/' | relative_url }}" {% if p == '/' %}class="on"{% endif %}>Trang chủ</a>
-<a href="{{ '/topics/' | relative_url }}" {% if p == '/topics/' %}class="on"{% endif %}>Chủ đề</a>
-<a href="{{ '/posts/' | relative_url }}" {% if p == '/posts/' or page.layout == 'post' %}class="on"{% endif %}>Bài viết</a>
-<a href="{{ '/glossary/' | relative_url }}" {% if p == '/glossary/' %}class="on"{% endif %}>Thuật ngữ</a>
-<a href="{{ '/checklist/' | relative_url }}" {% if p == '/checklist/' %}class="on"{% endif %}>Checklist kiểm định</a>
-<a href="{{ '/about/' | relative_url }}" class="nav-muted{% if p == '/about/' %} on{% endif %}">Tác giả</a>
+<label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
+<nav class="nav" aria-label="Điều hướng chính">
+<a href="{{ '/posts/' | relative_url }}"{% if p == '/posts/' or p == '/topics/' or page.layout == 'post' %} class="on"{% endif %}>Bài viết</a>
+<a href="{{ '/ban-do-3-tuyen/' | relative_url }}"{% if p == '/ban-do-3-tuyen/' %} class="on"{% endif %}>Bản đồ 3 Tuyến</a>
+<div class="nav-group{% if p == '/checklist/' or p == '/glossary/' %} on{% endif %}">
+<button type="button" class="nav-gbtn" aria-expanded="false" aria-haspopup="true">Checklist &amp; Thuật ngữ<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
+<div class="nav-sub">
+<a href="{{ '/checklist/' | relative_url }}"{% if p == '/checklist/' %} class="on"{% endif %}><b>Checklist kiểm định</b><small>{{ site.data.checklist.size }} nhóm kiểm tra, lưu tiến độ</small></a>
+<a href="{{ '/glossary/' | relative_url }}"{% if p == '/glossary/' %} class="on"{% endif %}><b>Từ điển thuật ngữ</b><small>{{ site.data.glossary.size }} thuật ngữ Việt – Anh</small></a>
+</div>
+</div>
+<a href="{{ '/about/' | relative_url }}"{% if p == '/about/' %} class="on"{% endif %}>Tác giả</a>
 </nav>
+<button type="button" class="search-btn" data-open-search aria-label="Tìm nhanh (Ctrl + K)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sb-label">Tìm nhanh</span><kbd class="kbd-mod">Ctrl K</kbd></button>
 </div>
 </header>
+<main id="main">
 {{ content }}
+</main>
 <footer class="footer">
 <div class="wrap footer-in">
-<div>
-<p class="footer-brand">Credit Risk Modelling Notes</p>
+<div class="footer-about">
+<a class="brand brand-inv" href="{{ '/' | relative_url }}">{% include brand-mark.html %}<span class="brand-text"><b>{{ site.brand_top }}</b><span>{{ site.brand_bottom }}</span></span></a>
 <p>{{ site.tagline }}. Nội dung mang tính chia sẻ chuyên môn; số liệu là minh họa, không đại diện cho bất kỳ tổ chức nào.</p>
 </div>
-<div class="footer-links">
-<a href="{{ '/topics/' | relative_url }}">Chủ đề</a>
-<a href="{{ '/glossary/' | relative_url }}">Thuật ngữ</a>
-<a href="{{ '/checklist/' | relative_url }}">Checklist</a>
-<a href="{{ '/feed.xml' | relative_url }}">RSS</a>
-</div>
+<div class="footer-col"><p class="footer-h">Đọc</p><a href="{{ '/posts/' | relative_url }}">Tất cả bài viết</a><a href="{{ '/ban-do-3-tuyen/' | relative_url }}">Bản đồ 3 tuyến</a><a href="{{ '/topics/' | relative_url }}">Theo chủ đề</a></div>
+<div class="footer-col"><p class="footer-h">Công cụ</p><a href="{{ '/checklist/' | relative_url }}">Checklist kiểm định</a><a href="{{ '/glossary/' | relative_url }}">Từ điển thuật ngữ</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+<div class="footer-col"><p class="footer-h">Theo tuyến</p>{%- for l in site.data.lines -%}<a href="{{ '/posts/' | relative_url }}?line={{ l.id }}"><span class="lb lb-{{ l.id }}">L{{ l.id }}</span> {{ l.en }}</a>{%- endfor -%}</div>
 </div>
 <div class="wrap footer-bottom">© {{ 'now' | date: '%Y' }} · Biên soạn bởi <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a></div>
 </footer>
+<div class="cmdk" id="cmdk" hidden>
+<div class="cmdk-backdrop" data-close-search></div>
+<div class="cmdk-panel" role="dialog" aria-modal="true" aria-label="Tìm nhanh">
+<div class="cmdk-head"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="cmdk-input" type="search" placeholder="Tìm bài viết, thuật ngữ, mục checklist… (gõ không dấu được)" autocomplete="off" spellcheck="false" aria-controls="cmdk-list"><kbd>Esc</kbd></div>
+<div class="cmdk-list" id="cmdk-list" role="listbox"></div>
+<div class="cmdk-foot"><span><kbd>↑</kbd><kbd>↓</kbd> chọn</span><span><kbd>Enter</kbd> mở</span><span><kbd>Esc</kbd> đóng</span></div>
+</div>
+</div>
+<script>window.SITE_SEARCH="{{ '/search.json' | relative_url }}";</script>
 <script src="{{ '/assets/js/site.js' | relative_url }}"></script>
 </body>
 </html>

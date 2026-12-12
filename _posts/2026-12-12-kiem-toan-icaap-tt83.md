@@ -7,6 +7,7 @@ categories:
   - ICAAP
   - TT83
   - Kiểm toán
+lines: [3, 2]
 topic: capital
 stage: "Vốn"
 ---
@@ -83,6 +84,15 @@ Ba điều kiểm toán sẽ đọc ra từ bảng này:
 - **CAR theo quy định vẫn đạt (10,9% ở năm t0+3) nhưng vẫn thiếu vốn mục tiêu.** ICAAP đo mức đủ vốn so với khẩu vị rủi ro và kịch bản bất lợi, không chỉ so với mức tối thiểu. Vì vậy kết luận "CAR > 8% nên đủ vốn" là sai.
 - Từ năm t0+2, kế hoạch vốn bắt buộc phải có **phương án tăng vốn khả thi** (khoảng 4.000 tỷ đồng đến t0+3), hoặc điều chỉnh tăng trưởng RWA, cơ cấu tài sản, chính sách cổ tức (Điều 61 khoản 1).
 - Nếu C<sub>E</sub> < C<sub>R</sub> trong khi CAR<sub>target</sub> > CAR<sub>R</sub>, đó là dấu hiệu cần giải trình: có thể RWA\*<sub>E</sub> đang bị ước thấp hoặc các cấu phần rủi ro khác chưa được tính.
+
+> Bộ phận lập kế hoạch kinh doanh, tài chính và bộ phận thực hiện ICAAP cần dùng chung một bộ giả định về tăng trưởng RWA, lợi nhuận và cổ tức. Mỗi giả định nên ghi rõ nguồn và người chịu trách nhiệm.
+{: .callout .l1}
+
+> Nếu C<sub>E</sub> thấp hơn C<sub>R</sub>, cần giải trình bằng văn bản trước khi trình phê duyệt. Mọi tham số đầu vào của công thức (RWA\*<sub>E</sub>, ΔRWA<sub>B</sub>, CAR<sub>target</sub>) phải truy được về nguồn số liệu.
+{: .callout .l2}
+
+> Kiểm toán thường tự tính lại C<sub>Target</sub> và chênh lệch vốn từng năm từ hồ sơ gốc. Nếu số tính lại khác báo cáo, đơn vị có giải thích được không? Phần thiếu hụt vốn mục tiêu đã có trong kế hoạch vốn chưa?
+{: .callout .l3}
 
 ## 3. Bảy nội dung kiểm toán: kiểm toán làm gì, đơn vị cần có gì, lỗi hay gặp
 

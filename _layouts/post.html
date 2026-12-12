@@ -6,13 +6,15 @@ layout: default
 {%- assign t = site.data.topics | where: "id", page.topic | first -%}
 {%- assign words = content | strip_html | number_of_words -%}
 {%- assign mins = words | divided_by: 220 | plus: 1 -%}
-<section class="post-head">
+{%- assign main_line = page.lines | first -%}
+<div class="read-progress" aria-hidden="true"><span id="read-bar"></span></div>
+<section class="post-head{% if main_line %} ph-{{ main_line }}{% endif %}">
 <div class="wrap post-head-in"><div>
-<nav class="crumb"><a href="{{ '/' | relative_url }}">Trang chủ</a> / <a href="{{ '/topics/' | relative_url }}#{{ page.topic }}">{{ t.name | default: "Chủ đề" }}</a></nav>
-<p class="eyebrow">Bài {{ idx }}/{{ series.size }}{% if page.stage %} · {{ page.stage }}{% endif %}</p>
+<nav class="crumb" aria-label="Breadcrumb"><a href="{{ '/' | relative_url }}">Trang chủ</a><span>/</span><a href="{{ '/posts/' | relative_url }}">Bài viết</a><span>/</span><a href="{{ '/topics/' | relative_url }}#{{ page.topic }}">{{ t.name | default: "Chủ đề" }}</a></nav>
+<div class="post-kicker"><span class="kicker-no">Bài {{ idx | prepend: '0' | slice: -2, 2 }}/{{ series.size | prepend: '0' | slice: -2, 2 }}</span>{% include line-badges.html lines=page.lines full=true %}{% if page.stage %}<span class="kicker-stage">{{ page.stage }}</span>{% endif %}</div>
 <h1>{{ page.title }}</h1>
 <p class="lead">{{ page.description }}</p>
-<p class="post-meta">{{ page.date | date: "%d/%m/%Y" }} · {{ mins }} phút đọc{% for c in page.categories %} <span class="tag">{{ c }}</span>{% endfor %}</p>
+<p class="post-meta"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d/%m/%Y" }}</time><span>·</span><span>{{ mins }} phút đọc</span><span>·</span><a href="{{ '/topics/' | relative_url }}#{{ page.topic }}">{{ t.name }}</a>{% for c in page.categories %}<span class="tag">{{ c }}</span>{% endfor %}</p>
 </div></div>
 </section>
 <div class="wrap post-grid">
@@ -21,13 +23,35 @@ layout: default
 <div class="post-foot">
 <p class="author-line">Biên soạn: <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a> · Chuyên gia mô hình rủi ro tín dụng. Số liệu trong bài là minh họa.</p>
 </div>
-<nav class="pager">
+{%- if main_line -%}
+{%- assign ml = site.data.lines | where: "id", main_line | first -%}
+{%- assign rel = site.posts | where_exp: "x", "x.lines contains main_line" | where_exp: "x", "x.url != page.url" -%}
+{%- if rel.size > 0 %}
+<section class="related">
+<p class="eyebrow">Cùng góc nhìn <span class="lb lb-{{ main_line }}">L{{ main_line }}</span> {{ ml.en }}</p>
+<ul class="elist elist-compact">
+{%- for x in rel limit: 3 -%}
+{% include post-row.html post=x %}
+{%- endfor -%}
+</ul>
+</section>
+{%- endif -%}
+{%- endif %}
+<nav class="pager" aria-label="Bài trước, bài sau">
 {%- if page.previous -%}<a class="prev" href="{{ page.previous.url | relative_url }}"><small>← Bài trước</small>{{ page.previous.title }}</a>{%- else -%}<span></span>{%- endif -%}
 {%- if page.next -%}<a class="next" href="{{ page.next.url | relative_url }}"><small>Bài tiếp →</small>{{ page.next.title }}</a>{%- endif -%}
 </nav>
 </article>
-<aside class="toc-wrap">
-<div class="toc" id="toc"><p class="toc-title">Trong bài này</p></div>
+<aside class="toc-wrap" aria-label="Mục lục">
+<nav class="toc" id="toc"><p class="toc-title">Trong bài này</p></nav>
+<div class="side-box">
+<p class="toc-title">Góc nhìn trong bài</p>
+<ul class="side-lines">
+{%- for l in site.data.lines -%}
+<li class="{% if page.lines contains l.id %}is-on{% else %}is-off{% endif %}"><span class="lb lb-{{ l.id }}">L{{ l.id }}</span><span>{{ l.role }}</span></li>
+{%- endfor -%}
+</ul>
+</div>
 <div class="side-box">
 <p class="toc-title">Chuỗi bài</p>
 <ol class="series">

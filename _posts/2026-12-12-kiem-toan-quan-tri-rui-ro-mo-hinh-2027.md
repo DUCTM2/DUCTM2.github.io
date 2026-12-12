@@ -7,6 +7,7 @@ categories:
   - MRM
   - TT83
   - Kiểm toán
+lines: [3, 2]
 topic: lifecycle
 stage: "Quản trị"
 ---
@@ -158,6 +159,15 @@ HAVING ABS(SUM(m.outstanding) - SUM(c.outstanding)) > 0;
 - Kết luận "đạt có điều kiện" kéo dài nhiều năm; phát hiện quá hạn không được báo cáo lên cấp trên.
 - Mô hình đưa vào sử dụng trước khi có kết quả kiểm định.
 - Báo cáo kiểm định định kỳ thiếu phần đánh giá hiệu quả sử dụng thực tế.
+
+> Gửi tuyến 2 bộ hồ sơ đủ để tái thực hiện: dữ liệu đã chốt phiên bản, code, tham số và nhật ký thay đổi. Mô hình chưa có kết luận kiểm định thì không đưa vào sử dụng, kể cả khi kinh doanh cần gấp.
+{: .callout .l1}
+
+> Báo cáo kiểm định nên tách rõ bốn phần: kết quả tái thực hiện, khả năng đáp ứng mục tiêu ban đầu, hiệu quả sử dụng thực tế, và các điều kiện kèm theo kết luận "đạt có điều kiện". Mỗi điều kiện cần có hạn xử lý và đầu mối.
+{: .callout .l2}
+
+> Trong danh sách mô hình rủi ro cao, bao nhiêu mô hình được kiểm định đúng hạn? Có mô hình nào đã dùng trước khi có kết luận kiểm định không? Phát hiện quá hạn có được báo cáo lên cấp trên không?
+{: .callout .l3}
 
 ### 3.6. Quản lý thay đổi
 

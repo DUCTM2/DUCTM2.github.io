@@ -1,0 +1,1 @@
+{%- for _l in include.lines -%}{%- assign _ld = site.data.lines | where: "id", _l | first -%}<span class="lb lb-{{ _l }}" title="{{ _ld.name }} · {{ _ld.role }}">L{{ _l }}{% if include.full %}<em>{{ _ld.en }}</em>{% endif %}</span>{%- endfor -%}

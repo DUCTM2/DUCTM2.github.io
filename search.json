@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+[
+{"y":"Trang","t":"Bản đồ 3 tuyến phòng thủ","s":"Tuyến 1 Build & Operate · Tuyến 2 Validate & Govern · Tuyến 3 Audit & Assure","u":{{ '/ban-do-3-tuyen/' | relative_url | jsonify }}},
+{%- for l in site.data.lines -%}
+{"y":"Trang","t":{{ l.code | append: ' · ' | append: l.en | jsonify }},"s":{{ l.name | append: ' — ' | append: l.role | append: '. ' | append: l.short | jsonify }},"u":{{ '/ban-do-3-tuyen/#line-' | append: l.id | relative_url | jsonify }},"l":[{{ l.id }}]},
+{%- endfor -%}
+{"y":"Trang","t":"Tất cả bài viết","s":"Tìm và lọc theo tuyến, chủ đề","u":{{ '/posts/' | relative_url | jsonify }}},
+{"y":"Trang","t":"Chủ đề","s":"6 mảng chuyên môn","u":{{ '/topics/' | relative_url | jsonify }}},
+{"y":"Trang","t":"Checklist kiểm định mô hình","s":"7 nhóm kiểm tra từ dữ liệu đến quản trị","u":{{ '/checklist/' | relative_url | jsonify }}},
+{"y":"Trang","t":"Từ điển thuật ngữ","s":"Việt – Anh","u":{{ '/glossary/' | relative_url | jsonify }}},
+{"y":"Trang","t":"Tác giả","s":"Trịnh Minh Đức","u":{{ '/about/' | relative_url | jsonify }}},
+{%- for p in site.posts -%}
+{"y":"Bài viết","t":{{ p.title | jsonify }},"s":{{ p.description | jsonify }},"u":{{ p.url | relative_url | jsonify }},"l":{{ p.lines | jsonify }},"k":{{ p.categories | join: ' ' | append: ' ' | append: p.stage | jsonify }}},
+{%- endfor -%}
+{%- for x in site.data.glossary -%}
+{"y":"Thuật ngữ","t":{{ x.term | jsonify }},"s":{{ x.en | append: ' — ' | append: x.def | jsonify }},"u":{{ x.term | slugify | prepend: '/glossary/#t-' | relative_url | jsonify }},"k":{{ x.grp | jsonify }}},
+{%- endfor -%}
+{%- for g in site.data.checklist -%}{%- assign gi = forloop.index -%}
+{%- for it in g.items -%}
+{"y":"Checklist","t":{{ it | jsonify }},"s":{{ 'Nhóm ' | append: gi | append: ' · ' | append: g.name | jsonify }},"u":{{ '/checklist/#ck-' | append: gi | relative_url | jsonify }}}{% unless forloop.last and forloop.parentloop.last %},{% endunless %}
+{%- endfor -%}
+{%- endfor -%}
+]

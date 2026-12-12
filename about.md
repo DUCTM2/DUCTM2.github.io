@@ -28,6 +28,6 @@ redirect_from:
 <li>Cử nhân — Học viện Ngân hàng</li>
 </ul>
 <h2>Về trang này</h2>
-<p>Credit Risk Modelling Notes là nơi hệ thống hóa kiến thức thực hành về mô hình rủi ro tín dụng tại ngân hàng Việt Nam. Nội dung là quan điểm cá nhân, số liệu mang tính minh họa và không đại diện cho bất kỳ tổ chức nào.</p>
+<p>Banking Models — Across 3 Lines là nơi hệ thống hóa kiến thức thực hành về mô hình ngân hàng tại Việt Nam, nhìn từ cả ba tuyến phòng thủ: phát triển và vận hành, quản trị và kiểm định, kiểm toán và đánh giá độc lập. Nội dung là quan điểm cá nhân, số liệu mang tính minh họa và không đại diện cho bất kỳ tổ chức nào.</p>
 <p class="contact"><a class="btn btn-primary" href="mailto:Trinhminhduc.risk@gmail.com">Trinhminhduc.risk@gmail.com</a> <span class="muted">Hà Nội</span></p>
 </div>

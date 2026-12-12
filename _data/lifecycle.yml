@@ -1,18 +1,24 @@
 - step: Dữ liệu
   text: Datamart, định nghĩa bad, cửa sổ quan sát
   topic: lifecycle
+  lines: [1]
 - step: Phát triển
   text: WOE/IV, Logistic, XGBoost, OOT
   topic: scorecard
+  lines: [1]
 - step: Kiểm định
   text: Tái thực hiện, calibration, backtest
   topic: validation
+  lines: [2]
 - step: Triển khai
   text: LOS/T24, cut-off, auto-approval
   topic: scorecard
+  lines: [1]
 - step: Giám sát
   text: PSI/CSI/Gini, O/E, override
   topic: validation
-- step: Quản trị
-  text: Inventory, Tier, 3 tuyến, TT 83
+  lines: [1, 2]
+- step: Quản trị & Đảm bảo
+  text: Inventory, Tier, kiểm toán MRM, ICAAP
   topic: lifecycle
+  lines: [2, 3]

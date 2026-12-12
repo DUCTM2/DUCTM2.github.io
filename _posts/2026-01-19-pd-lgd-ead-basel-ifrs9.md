@@ -6,6 +6,7 @@ description: "Phân biệt PD quy định vs IFRS 9, backtest và hiệu chỉnh
 categories:
   - Basel
   - IFRS 9
+lines: [1, 2]
 topic: parameters
 stage: "Phát triển"
 redirect_from:

@@ -1,0 +1,48 @@
+- id: 1
+  code: L1
+  en: Build & Operate
+  name: Tuyến 1
+  role: Phát triển & Vận hành
+  short: Xây dựng, triển khai và dùng mô hình đúng mục đích.
+  who: Đơn vị sở hữu mô hình, bộ phận phát triển, CNTT triển khai và đơn vị kinh doanh sử dụng kết quả mô hình.
+  duties:
+    - Xác định nhu cầu, mục đích và phạm vi sử dụng mô hình.
+    - Chuẩn bị dữ liệu, phát triển và lập hồ sơ mô hình đủ để người khác tái thực hiện.
+    - Triển khai lên LOS/core, vận hành và giám sát định kỳ.
+    - Đề xuất hiệu chỉnh, xây lại hoặc ngừng sử dụng khi mô hình suy giảm.
+  questions:
+    - Mô hình có giải quyết đúng bài toán và được dùng đúng mục đích không?
+    - Người khác có tái lập được kết quả từ hồ sơ, dữ liệu và code không?
+    - Logic chạy trên hệ thống có khớp với phiên bản đã được phê duyệt không?
+- id: 2
+  code: L2
+  en: Validate & Govern
+  name: Tuyến 2
+  role: Quản trị & Kiểm định
+  short: Thách thức độc lập, phân cấp và quản trị rủi ro mô hình.
+  who: Bộ phận quản lý rủi ro, kiểm định độc lập và đầu mối quản trị rủi ro mô hình.
+  duties:
+    - Ban hành khung quản trị, tiêu chí phân loại và duy trì danh mục mô hình.
+    - Kiểm định độc lập trước khi sử dụng, khi thay đổi trọng yếu và theo định kỳ.
+    - Theo dõi hạn chế, điều kiện sử dụng và việc khắc phục phát hiện kiểm định.
+    - Báo cáo rủi ro mô hình và kết quả ICAAP cho cấp có thẩm quyền.
+  questions:
+    - Dữ liệu, giả định và phương pháp đã được thách thức độc lập chưa?
+    - Calibration và backtest có đạt ngưỡng đã ban hành không?
+    - Phát hiện kiểm định có đầu mối, hạn xử lý và được đóng đúng hạn không?
+- id: 3
+  code: L3
+  en: Audit & Assure
+  name: Tuyến 3
+  role: Kiểm toán & Đánh giá độc lập
+  short: Đánh giá khung quản trị có vận hành thật hay chỉ trên giấy.
+  who: Kiểm toán nội bộ, độc lập với cả tuyến 1 và tuyến 2.
+  duties:
+    - Đánh giá thiết kế và hiệu quả vận hành của khung quản trị rủi ro mô hình và ICAAP.
+    - Kiểm tra tính độc lập, nguồn lực và chất lượng công việc của tuyến 1, tuyến 2.
+    - Chọn mẫu hồ sơ, đối chiếu hệ thống và tái thực hiện có chọn lọc.
+    - Theo dõi việc thực hiện kiến nghị kiểm toán.
+  questions:
+    - Quy định có được áp dụng trên thực tế, có bằng chứng vận hành không?
+    - Tuyến 2 có đủ độc lập, nguồn lực và thẩm quyền không?
+    - Kết quả mô hình và ICAAP có thực sự được dùng trong quyết định không?

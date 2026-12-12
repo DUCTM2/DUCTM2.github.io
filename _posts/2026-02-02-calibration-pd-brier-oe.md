@@ -6,6 +6,7 @@ description: "Calibration quyết định vốn và dự phòng, không phải G
 categories:
   - Calibration
   - Validation
+lines: [2, 1]
 topic: validation
 stage: "Kiểm định"
 redirect_from:

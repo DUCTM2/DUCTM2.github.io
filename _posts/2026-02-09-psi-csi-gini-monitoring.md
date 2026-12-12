@@ -5,6 +5,7 @@ date: 2026-02-09 09:00:00 +0700
 description: "Monitoring hàng tháng, champion-challenger, cổng kiểm định."
 categories:
   - Monitoring
+lines: [2, 1]
 topic: validation
 stage: "Giám sát"
 redirect_from:

@@ -6,6 +6,7 @@ description: "WOE, Information Value, quy đổi điểm, chọn điểm cắt t
 categories:
   - Scorecard
   - Logistic
+lines: [1]
 topic: scorecard
 stage: "Phát triển"
 redirect_from:
