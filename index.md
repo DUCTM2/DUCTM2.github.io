@@ -1,4 +1,4 @@
----
+﻿---
 layout: default
 title: Banking Models — Across 3 Lines
 description: Ghi chép thực chiến về xây dựng, giám sát và kiểm định mô hình ngân hàng xuyên suốt 3 tuyến phòng thủ — Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, MRM và ICAAP theo TT 83/2025.
@@ -8,7 +8,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <section class="hero">
 <div class="wrap">
 <div class="hero-top">
-<p class="eyebrow mono">TT 83/2025 · Basel · IFRS 9 · MRM · ICAAP</p>
+<div class="hero-badge">Model Risk &amp; Governance Notes</div>
 <h1>Xây dựng, giám sát và kiểm định mô hình ngân hàng — <span class="hl">xuyên suốt 3 tuyến phòng thủ.</span></h1>
 <p class="hero-lead">Ghi chép thực chiến về Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, quản trị rủi ro mô hình và ICAAP. Mỗi bài được gắn nhãn góc nhìn <b>Tuyến 1</b>, <b>Tuyến 2</b> hoặc <b>Tuyến 3</b> để bạn đọc đúng phần việc của mình.</p>
 <dl class="stats">
@@ -93,3 +93,4 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <p class="list-more"><a href="{{ '/posts/' | relative_url }}">Tìm &amp; lọc tất cả bài viết →</a><a href="{{ '/topics/' | relative_url }}">Xem theo {{ site.data.topics.size }} chủ đề →</a><a href="{{ series.first.url | relative_url }}">Đọc từ bài 01 →</a></p>
 </div>
 </section>
+
