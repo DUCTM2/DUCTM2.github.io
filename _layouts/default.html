@@ -21,16 +21,11 @@
 <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Mở menu">
 <label for="nav-toggle" class="nav-btn" aria-hidden="true"><span></span><span></span><span></span></label>
 <nav class="nav" aria-label="Điều hướng chính">
-<a href="{{ '/posts/' | relative_url }}"{% if p == '/posts/' or p == '/topics/' or page.layout == 'post' %} class="on"{% endif %}>Bài viết</a>
-<a href="{{ '/ban-do-3-tuyen/' | relative_url }}"{% if p == '/ban-do-3-tuyen/' %} class="on"{% endif %}>Bản đồ 3 Tuyến</a>
-<div class="nav-group{% if p == '/checklist/' or p == '/glossary/' %} on{% endif %}">
-<button type="button" class="nav-gbtn" aria-expanded="false" aria-haspopup="true">Checklist &amp; Thuật ngữ<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button>
-<div class="nav-sub">
-<a href="{{ '/checklist/' | relative_url }}"{% if p == '/checklist/' %} class="on"{% endif %}><b>Checklist kiểm định</b><small>{{ site.data.checklist.size }} nhóm kiểm tra, lưu tiến độ</small></a>
-<a href="{{ '/glossary/' | relative_url }}"{% if p == '/glossary/' %} class="on"{% endif %}><b>Từ điển thuật ngữ</b><small>{{ site.data.glossary.size }} thuật ngữ Việt – Anh</small></a>
-</div>
-</div>
-<a href="{{ '/about/' | relative_url }}"{% if p == '/about/' %} class="on"{% endif %}>Tác giả</a>
+  <a href="{{ '/posts/' | relative_url }}" class="{% if p contains '/posts' %}on{% endif %}">Bài viết</a>
+  <a href="{{ '/ban-do-3-tuyen/' | relative_url }}" class="{% if p contains '/ban-do-3-tuyen' %}on{% endif %}">Bản đồ 3 Tuyến</a>
+  <a href="{{ '/checklist/' | relative_url }}" class="{% if p contains '/checklist' %}on{% endif %}">Checklist kiểm định</a>
+  <a href="{{ '/glossary/' | relative_url }}" class="{% if p contains '/glossary' %}on{% endif %}">Thuật ngữ</a>
+  <a href="{{ '/about/' | relative_url }}" class="{% if p contains '/about' %}on{% endif %}">Tác giả</a>
 </nav>
 <button type="button" class="search-btn" data-open-search aria-label="Tìm nhanh (Ctrl + K)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sb-label">Tìm nhanh</span><kbd class="kbd-mod">Ctrl K</kbd></button>
 </div>
