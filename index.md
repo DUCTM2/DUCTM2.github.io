@@ -7,10 +7,11 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 {%- assign ck_items = 0 -%}{%- for g in site.data.checklist -%}{%- assign ck_items = ck_items | plus: g.items.size -%}{%- endfor -%}
 <section class="hero">
 <div class="wrap">
+<div class="hero-grid">
 <div class="hero-top">
 <div class="hero-badge">Model Risk &amp; Governance Notes</div>
 <h1>Xây dựng, giám sát và kiểm định mô hình ngân hàng — <span class="hl">xuyên suốt 3 tuyến phòng thủ.</span></h1>
-<p class="hero-lead">Ghi chép thực chiến về Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, quản trị rủi ro mô hình và ICAAP. Mỗi bài được gắn nhãn góc nhìn <b>Tuyến 1</b>, <b>Tuyến 2</b> hoặc <b>Tuyến 3</b> để bạn đọc đúng phần việc của mình.</p>
+<p class="hero-lead">Ghi chép thực chiến về Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, quản trị rủi ro mô hình và ICAAP.</p>
 <dl class="stats">
 <div><dt>Bài chuyên sâu</dt><dd>{{ site.posts.size | prepend: '0' | slice: -2, 2 }}</dd></div>
 <div><dt>Chủ đề</dt><dd>{{ site.data.topics.size | prepend: '0' | slice: -2, 2 }}</dd></div>
@@ -18,6 +19,18 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <div><dt>Mục checklist</dt><dd>{{ ck_items }}</dd></div>
 </dl>
 </div>
+
+<aside class="hero-panel" aria-label="Tóm tắt phạm vi">
+<div class="hp-head">PHẠM VI GHI CHÉP</div>
+<ul class="hp-list">
+<li><span class="lb lb-1">L1</span><span>Phát triển, hiệu chỉnh &amp; vận hành mô hình trên LOS</span></li>
+<li><span class="lb lb-2">L2</span><span>Kiểm định độc lập (Validation), giám sát PSI &amp; khung MRM</span></li>
+<li><span class="lb lb-3">L3</span><span>Kiểm toán nội bộ, đánh giá tuân thủ &amp; chất lượng dữ liệu</span></li>
+</ul>
+<div class="hp-foot">Chuẩn tham chiếu: <code>Basel II/III</code> · <code>IFRS 9</code> · <code>TT 83</code> · <code>SR 11-7</code></div>
+</aside>
+</div>
+
 <div class="line-cards" role="group" aria-label="Lọc bài theo tuyến">
 {%- for l in site.data.lines -%}
 {%- assign lp = site.posts | where_exp: "x", "x.lines contains l.id" -%}
@@ -93,4 +106,3 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <p class="list-more"><a href="{{ '/posts/' | relative_url }}">Tìm &amp; lọc tất cả bài viết →</a><a href="{{ '/topics/' | relative_url }}">Xem theo {{ site.data.topics.size }} chủ đề →</a><a href="{{ series.first.url | relative_url }}">Đọc từ bài 01 →</a></p>
 </div>
 </section>
-
