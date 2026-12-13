@@ -9,7 +9,7 @@ redirect_from:
 <section class="page-head">
   <div class="wrap narrow">
     <div class="author-hero">
-      <img src="{{ '/assets/img/avatar.jpg' | relative_url }}" alt="Trịnh Minh Đức" class="author-avatar">
+      <img src="{{ '/assets/css/img/avatar.jpg' | relative_url }}" alt="Trịnh Minh Đức" class="author-avatar">
       <div class="author-hero-info">
         <p class="eyebrow">Tác giả</p>
         <h1>Trịnh Minh Đức</h1>
