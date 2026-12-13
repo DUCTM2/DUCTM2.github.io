@@ -64,8 +64,33 @@ kbd{display:inline-block;font-size:11px;font-weight:500;line-height:1;padding:4p
 .nav-sub a:hover,.nav-sub a.on{background:var(--sunken);text-decoration:none}
 .nav-sub b{display:block;font-size:14.5px;font-weight:600}
 .nav-sub small{display:block;color:var(--muted);font-size:12.5px;line-height:1.4}
-.search-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 8px 0 12px;border:1px solid var(--line2);border-radius:9px;background:var(--surface);color:var(--muted);font:500 14px var(--f-body);cursor:pointer;transition:border-color .15s,box-shadow .15s}
-.search-btn:hover{border-color:var(--ink2);color:var(--ink)}
+.search-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 38px;
+  padding: 0 8px 0 13px;
+  border: 1px solid var(--line2);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 500 13.5px var(--f-body);
+  cursor: pointer;
+  transition: border-color .15s, box-shadow .15s, color .15s;
+}
+.search-btn:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+.search-btn kbd {
+  padding: 4px 7px;
+  border-radius: 6px;
+  background: var(--sunken);
+  border-color: var(--line2);
+  color: var(--ink2);
+  font-weight: 600;
+}
 .nav-toggle,.nav-btn{display:none}
 
 /* Buttons */
