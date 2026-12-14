@@ -1,10 +1,12 @@
-﻿---
+---
 layout: post
 title: "Yếu tố vĩ mô (FLI) và xác suất kịch bản trong IFRS 9 ECL: xây dựng và phản biện"
-description: "Cách tích hợp yếu tố kinh tế vĩ mô hướng tới tương lai (Forward-Looking Information) và thiết kế trọng số kịch bản vào mô hình tổn thất tín dụng kỳ vọng (ECL) theo IFRS 9 — từ chọn biến, kiểm định tính dừng đến phản biện giả định."
 date: 2026-10-17 09:00:00 +0700
+description: "Cách tích hợp yếu tố kinh tế vĩ mô hướng tới tương lai (Forward-Looking Information) và thiết kế trọng số kịch bản vào mô hình tổn thất tín dụng kỳ vọng (ECL) theo IFRS 9 — từ chọn biến, kiểm định tính dừng đến phản biện giả định."
+categories: [IFRS 9, Validation]
 lines: [1, 2, 3]
-topic: "Tham số rủi ro & IFRS 9"
+topic: ifrs9
+stage: Phát triển & Kiểm định
 tags: [IFRS 9, ECL, FLI, Macroeconomic, Scenario Weighting, PIT PD]
 ---
 
