@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "B-Score và Hệ thống cảnh báo sớm (EWS): thiết kế biến hành vi và ngưỡng hành động"
-description: "Cách xây dựng mô hình chấm điểm hành vi (B-Score) và hệ thống cảnh báo sớm (EWS) cho danh mục tín dụng hiện hữu — từ chọn cửa sổ quan sát, thiết kế biến giao dịch động đến thiết lập ngưỡng hành động qua các tuyến."
 date: 2026-09-20 09:00:00 +0700
+description: "Cách xây dựng mô hình chấm điểm hành vi (B-Score) và hệ thống cảnh báo sớm (EWS) cho danh mục tín dụng hiện hữu — từ chọn cửa sổ quan sát, thiết kế biến giao dịch động đến thiết lập ngưỡng hành động qua các tuyến."
+categories: [Scorecard, Monitoring]
 lines: [1, 2]
-topic: "Phát triển & Vận hành mô hình"
+topic: monitoring
+stage: Phát triển & Giám sát
 tags: [B-Score, EWS, Behavioral Scoring, Portfolio Monitoring, Early Warning]
 ---
 
