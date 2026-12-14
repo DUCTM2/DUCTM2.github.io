@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Giám sát PSI/CSI/Gini: khi nào recalibrate, retrain, rebuild?"
-date: 2026-02-09 09:00:00 +0700
+date: 2026-04-26 09:00:00 +0700
 description: "Monitoring hàng tháng, champion-challenger, cổng kiểm định."
 categories:
   - Monitoring
