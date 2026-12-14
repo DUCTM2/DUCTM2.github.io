@@ -6,7 +6,7 @@ title: "Kiểm toán chất lượng dữ liệu và Datamart rủi ro: kiểm t
 
 description: "Tiếp cận kiểm toán nội bộ đối với chuỗi dữ liệu từ hệ thống nguồn đến Datamart rủi ro và tập mẫu mô hình: đối soát, kiểm tra định nghĩa vỡ nợ, tính toàn vẹn thời gian và xử lý thủ công."
 
-date: 2026-12-14 14:00:00 +0700
+date: 2026-12-14 11:30:00 +0700
 
 lines:
 
