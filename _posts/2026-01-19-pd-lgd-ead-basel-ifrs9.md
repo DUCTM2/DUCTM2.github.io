@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "PD/LGD/EAD và Basel/IFRS 9: kiểm định thực tế thế nào?"
-date: 2026-01-19 09:00:00 +0700
+date: 2026-02-21 09:00:00 +0700
 description: "Phân biệt PD quy định vs IFRS 9, backtest và hiệu chỉnh."
 categories:
   - Basel
