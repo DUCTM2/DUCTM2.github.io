@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "A-Score Logistic truyền thống: WOE, Scorecard và cut-off theo lợi nhuận"
-date: 2026-01-12 09:00:00 +0700
+date: 2026-01-25 09:00:00 +0700
 description: "WOE, Information Value, quy đổi điểm, chọn điểm cắt theo approval/bad rate/lợi nhuận."
 categories:
   - Scorecard
