@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Quản trị rủi ro mô hình theo TT 83 và SR 11-7: Inventory và Tiering"
-date: 2026-02-16 09:00:00 +0700
+date: 2026-05-23 09:00:00 +0700
 description: "12 trường Inventory, phân cấp, 7 mục báo cáo kiểm định."
 categories:
   - MRM
