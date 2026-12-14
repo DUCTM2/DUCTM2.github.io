@@ -1,12 +1,15 @@
-﻿---
+---
 layout: post
 title: "Kiểm toán triển khai và sử dụng mô hình (Model Use Test): khi kinh doanh 'lách' điểm số"
-description: "Quy trình kiểm toán nội bộ đánh giá việc sử dụng mô hình thực tế (Model Use Test) — kiểm tra tỷ lệ ngoại lệ (Override), tính nhất quán giữa hồ sơ phê duyệt và vận hành, và hiệu lực khắc phục kiến nghị kiểm định."
 date: 2026-11-15 09:00:00 +0700
+description: "Quy trình kiểm toán nội bộ đánh giá việc sử dụng mô hình thực tế (Model Use Test) — kiểm tra tỷ lệ ngoại lệ (Override), tính nhất quán giữa hồ sơ phê duyệt và vận hành, và hiệu lực khắc phục kiến nghị kiểm định."
+categories: [Audit, Governance]
 lines: [3, 2, 1]
-topic: "Kiểm toán & Đảm bảo mô hình"
+topic: audit
+stage: Kiểm toán
 tags: [Model Use Test, Override, Internal Audit, Model Governance, Compliance]
 ---
+
 
 Một mô hình chấm điểm tín dụng có thể đạt điểm tối đa ở khâu phát triển, vượt qua kỳ kiểm định độc lập với chỉ số `Gini` ấn tượng và được Hội đồng Rủi ro phê duyệt đưa vào vận hành. Thế nhưng, sau 12 tháng chạy thực tế, tỷ lệ nợ xấu của danh mục mới giải ngân vẫn tăng vọt. Khi mở hồ sơ kiểm tra, đoàn kiểm toán phát hiện **45% hồ sơ bị mô hình cảnh báo rủi ro cao (từ chối tự động) đã được đơn vị kinh doanh trình phê duyệt ngoại lệ (Override)** để cho vay.
 
