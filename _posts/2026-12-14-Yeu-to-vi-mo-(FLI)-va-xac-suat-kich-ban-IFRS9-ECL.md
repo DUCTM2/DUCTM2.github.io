@@ -43,7 +43,10 @@ IFRS 9 yêu cầu ngân hàng không được chỉ dùng một dự báo trung 
 
 Sau khi tính toán `ECL` riêng cho từng kịch bản (`ECL_Base`, `ECL_Downside`, `ECL_Upside`), tổng dự phòng cuối cùng được xác định theo bình quân gia quyền:
 
-$$\text{ECL}_{\text{Weighted}} = w_{\text{Base}} \times \text{ECL}_{\text{Base}} + w_{\text{Downside}} \times \text{ECL}_{\text{Downside}} + w_{\text{Upside}} \times \text{ECL}_{\text{Upside}}$$
+<p class="formula-box">
+  <b>ECL<sub>Weighted</sub></b> = w<sub>Base</sub> × ECL<sub>Base</sub> + w<sub>Downside</sub> × ECL<sub>Downside</sub> + w<sub>Upside</sub> × ECL<sub>Upside</sub>
+</p>
+
 
 > **L1 · Thực thi:** Đừng cố nhồi nhét 4–5 biến vĩ mô vào cùng một phương trình hồi quy khi chuỗi dữ liệu vỡ nợ lịch sử của ngân hàng mới chỉ có 20–28 quý (5–7 năm). Với cỡ mẫu chuỗi thời gian ngắn, mô hình có **1 đến 2 biến vĩ mô giải thích rõ ràng về mặt kinh tế** (ví dụ: `GDP` và `Lãi suất`) luôn ổn định và ít bị hiện tượng đa cộng tuyến (Multicollinearity) hơn nhiều so với mô hình nhiều biến.
 {: .callout .l1}
