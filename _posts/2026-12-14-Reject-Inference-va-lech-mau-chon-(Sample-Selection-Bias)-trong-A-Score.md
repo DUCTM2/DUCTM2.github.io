@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Reject Inference và lệch mẫu chọn (Sample Selection Bias) trong A-Score"
 date: 2026-12-13 09:00:00 +0700
