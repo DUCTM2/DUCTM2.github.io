@@ -881,4 +881,25 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   text-align: center;
   margin: 18px 0;
 }
+/* Làm sáng rõ toàn bộ chữ logo Banking Models Across 3 Lines trên nền tối */
+.brand,
+.brand strong,
+.brand b,
+.brand span,
+.brand-t1,
+.brand-main {
+  color: #ffffff !important;
+}
+
+.brand small,
+.brand-t2,
+.brand-sub {
+  color: #7dd3fc !important; /* Xanh sáng dịu đồng bộ với tiêu đề Hero */
+}
+
+/* Viền nhẹ quanh ô vuông 3L để tách bạch khỏi nền Navy */
+.brand-mark {
+  border: 1px solid rgba(148, 163, 184, 0.28);
+}
+
 
