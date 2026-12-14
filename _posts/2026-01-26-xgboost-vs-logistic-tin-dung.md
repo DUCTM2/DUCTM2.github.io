@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "XGBoost/LightGBM cho chấm điểm tín dụng: khi nào hơn Logistic?"
-date: 2026-01-26 09:00:00 +0700
+date: 2026-03-15 09:00:00 +0700
 description: "So sánh công bằng, chống leakage, Train/Test/OOT."
 categories:
   - AI/ML
