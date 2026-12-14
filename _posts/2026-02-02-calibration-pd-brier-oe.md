@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Hiệu chỉnh PD: reliability, Brier, O/E"
-date: 2026-02-02 09:00:00 +0700
+date: 2026-04-05 09:00:00 +0700
 description: "Calibration quyết định vốn và dự phòng, không phải Gini."
 categories:
   - Calibration
