@@ -2,7 +2,7 @@
 layout: post
 title: "Reject Inference và lệch mẫu chọn (Sample Selection Bias) trong A-Score"
 description: "Bản chất của hiện tượng lệch mẫu chọn khi xây dựng mô hình chấm điểm khởi tạo (A-Score), so sánh các kỹ thuật Reject Inference (Parceling, Fuzzy Augmentation, Bivariate Probit) và góc nhìn phản biện của Tuyến 2."
-date: 2026-12-13 09:00:00 +0700
+date: 2026-12-14 09:00:00 +0700
 lines: [1, 2, 3]
 topic: "Phát triển & Vận hành mô hình"
 tags: [A-Score, Reject Inference, Sample Selection Bias, Credit Scoring, Model Validation]
