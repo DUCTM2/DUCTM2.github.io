@@ -1,4 +1,4 @@
-﻿\---
+﻿---
 
 layout: post
 
@@ -8,11 +8,13 @@ description: "Cách xây dựng mô hình chấm điểm hành vi (B-Score) và 
 
 date: 2026-12-14 11:20:00 +0700
 
+lines: [1, 2, 3]
+
 topic: "Phát triển \& Vận hành mô hình"
 
 tags: \[B-Score, EWS, Behavioral Scoring, Portfolio Monitoring, Early Warning]
 
-\---
+---
 
 
 
