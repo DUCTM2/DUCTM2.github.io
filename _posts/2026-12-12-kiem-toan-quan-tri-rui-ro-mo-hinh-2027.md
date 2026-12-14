@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Kiểm toán quản trị rủi ro mô hình 2027: việc cần làm, cách làm và lỗi thường gặp"
-date: 2026-12-12 08:00:00 +0700
+date: 2026-06-14 09:00:00 +0700
 description: "8 nội dung kiểm toán MRM theo TT 83/2025: kiểm toán kiểm tra gì, đơn vị chuẩn bị gì, lỗi hay gặp và lộ trình 10 tuần."
 categories:
   - MRM
