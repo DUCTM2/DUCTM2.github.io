@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Triển khai mô hình lên LOS: từ file Python/SQL đến quyết định tín dụng thời gian thực"
 description: "Quy trình đóng gói quy tắc tính điểm, ánh xạ biến đầu vào từ Core/CIC/LOS, kiểm thử UAT và cơ chế lưu vết kiểm toán khi đưa mô hình vào vận hành."
