@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Vòng đời mô hình tín dụng trong ngân hàng: từ dữ liệu đến LOS"
-date: 2026-01-05 09:00:00 +0700
+date: 2026-01-04 09:00:00 +0700
 description: "Tổng quan 8 bước vòng đời, vai trò tuyến 1/2/3 theo TT83."
 categories:
   - Vòng đời mô hình
