@@ -33,7 +33,7 @@ redirect_from:
     <li>Xây dựng datamart rủi ro cùng khối Công nghệ; tích hợp chấm điểm lên hệ thống khởi tạo khoản vay (LOS).</li>
     <li>Quản lý dự án với đơn vị tư vấn (Deloitte; Raffles Việt Nam...).</li>
     <li>Khung tham chiếu: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7(Fed đã thay bằng SR 26-2 từ 04/2026).</li>
-    <li>Công cụ: SQL (thành thạo), Python, R và một số công cụ lập trình phần mềm khác.</li>
+    <li>Công cụ: SQL, Python, R và một số công cụ lập trình phần mềm khác.</li>
   </ul>
 
   <h2>Học vấn</h2>
