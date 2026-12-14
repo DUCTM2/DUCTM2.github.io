@@ -20,22 +20,10 @@ redirect_from:
 </section>
 
 <div class="wrap narrow page-body about">
-  <h2>Kinh nghiệm</h2>
-  <p>Chuyên sâu về <strong>phát triển và quản trị mô hình Scoring – EWS (Early Warning System)</strong> cho khách hàng cá nhân và doanh nghiệp, với nền tảng được hun đúc qua các ngân hàng lớn và uy tín hàng đầu Việt Nam:</p>
-  <ul>
-    <li><b>SeABank — Giám đốc mô hình (~9 năm)</b>: Định hướng chiến lược, xây dựng và vận hành hệ thống mô hình rủi ro tín dụng; trọng tâm là mô hình Scoring (application/behavior) và EWS cho khách hàng cá nhân và doanh nghiệp, đảm bảo tuân thủ Basel và tối ưu chất lượng danh mục.</li>
-    <li><b>VPBank (~5 năm)</b>: Một trong những ngân hàng TMCP tư nhân lớn và năng động nhất Việt Nam; rèn luyện tư duy định lượng, ứng dụng Scoring và EWS vào tăng trưởng tín dụng bền vững.</li>
-    <li><b>VietinBank (~8 năm)</b>: Một trong những ngân hàng thương mại nhà nước lâu đời, quy mô và tầm ảnh hưởng lớn nhất cả nước; nền tảng nghiệp vụ tín dụng chuẩn mực và quản trị rủi ro toàn diện.</li>
-  </ul>
-
-  <h2>Lĩnh vực chuyên môn</h2>
-  <ul>
-    <li>Xây dựng và Quản lý vòng đời mô hình A-Score, B-Score, EWS cho khách hàng cá nhân và doanh nghiệp, bao gồm phát triển, kiểm định, triển khai, giám sát.</li>
-    <li>Xây dựng datamart rủi ro cùng khối Công nghệ; tích hợp chấm điểm lên hệ thống khởi tạo khoản vay (LOS).</li>
-    <li>Quản lý dự án với đơn vị tư vấn (Deloitte; Raffles Việt Nam...).</li>
-    <li>Khung tham chiếu: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7(Fed đã thay bằng SR 26-2 từ 04/2026).</li>
-    <li>Công cụ: SQL, Python, R và một số công cụ lập trình phần mềm khác.</li>
-  </ul>
+  <h2>Giới thiệu</h2>
+  <p>Gần hai thập kỷ làm việc tại VietinBank, VPBank và SeABank đã giúp tôi xây dựng nền tảng vững chắc về nghiệp vụ tín dụng, dữ liệu và mô hình. Tôi đã triển khai thành công các mô hình Scoring và EWS, đưa chúng từ ý tưởng trở thành công cụ hỗ trợ ra quyết định đối với hàng triệu khách hàng cá nhân và doanh nghiệp.</p>
+  <p>Trong bối cảnh khung pháp lý ngân hàng không ngừng thay đổi và trí tuệ nhân tạo phát triển nhanh chóng, tôi hướng đến <strong>quản trị rủi ro mô hình ở quy mô hệ thống</strong>: kiểm soát, giám sát và vận hành hàng trăm mô hình trong ngân hàng. Song song, tôi ứng dụng AI/ML để nâng cao hiệu quả xử lý dữ liệu, xây dựng mô hình và phát triển phần mềm hỗ trợ.</p>
+  <p>Qua trang viết này, tôi mong muốn chia sẻ góc nhìn, kết nối với những người cùng định hướng và góp phần hỗ trợ thế hệ trẻ phát triển trong lĩnh vực mô hình rủi ro.</p>
 
   <h2>Học vấn</h2>
   <ul>
