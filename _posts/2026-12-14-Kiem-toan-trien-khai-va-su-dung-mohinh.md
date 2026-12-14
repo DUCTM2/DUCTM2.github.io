@@ -2,7 +2,7 @@
 layout: post
 title: "Kiểm toán triển khai và sử dụng mô hình (Model Use Test): khi kinh doanh 'lách' điểm số"
 description: "Quy trình kiểm toán nội bộ đánh giá việc sử dụng mô hình thực tế (Model Use Test) — kiểm tra tỷ lệ ngoại lệ (Override), tính nhất quán giữa hồ sơ phê duyệt và vận hành, và hiệu lực khắc phục kiến nghị kiểm định."
-date: 2026-12-14 16:00:00 +0700
+date: 2026-11-15 09:00:00 +0700
 lines: [3, 2, 1]
 topic: "Kiểm toán & Đảm bảo mô hình"
 tags: [Model Use Test, Override, Internal Audit, Model Governance, Compliance]
