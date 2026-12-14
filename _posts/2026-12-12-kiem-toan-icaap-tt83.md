@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Kiểm toán quy trình ICAAP theo TT 83/2025: việc cần làm, cách tính vốn mục tiêu và lỗi thường gặp"
-date: 2026-12-12 09:00:00 +0700
+date: 2026-07-11 09:00:00 +0700
 description: "7 nội dung kiểm toán ICAAP: quản trị, rủi ro trọng yếu, vốn kinh tế, stress test vốn, vốn mục tiêu, kế hoạch vốn, rà soát; kèm ví dụ tính và lỗi hay gặp."
 categories:
   - ICAAP
