@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Kiểm toán chất lượng dữ liệu và Datamart rủi ro: kiểm tra gì từ nguồn đến mô hình?"
-description: "Tiếp cận kiểm toán nội bộ đối với chuỗi dữ liệu từ hệ thống nguồn đến Datamart rủi ro và tập mẫu mô hình: đối soát, kiểm tra định nghĩa vỡ nợ, tính toàn vẹn thời gian và xử lý thủ công."
 date: 2026-08-29 09:00:00 +0700
+description: "Tiếp cận kiểm toán nội bộ đối với chuỗi dữ liệu từ hệ thống nguồn đến Datamart rủi ro và tập mẫu mô hình: đối soát, kiểm tra định nghĩa vỡ nợ, tính toàn vẹn thời gian và xử lý thủ công."
+categories: [Audit, Data Quality]
 lines: [3, 1, 2]
-topic: "Kiểm toán & Đảm bảo mô hình"
+topic: audit
+stage: Kiểm toán
 tags: [Data Quality, Risk Datamart, Internal Audit, Data Lineage, Default Definition]
 ---
 
