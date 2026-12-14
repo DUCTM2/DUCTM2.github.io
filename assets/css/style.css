@@ -699,4 +699,15 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <p class="list-more"><a href="{{ '/posts/' | relative_url }}">Tìm &amp; lọc tất cả bài viết →</a><a href="{{ '/topics/' | relative_url }}">Xem theo {{ site.data.topics.size }} chủ đề →</a><a href="{{ series.first.url | relative_url }}">Đọc từ bài 01 →</a></p>
 </div>
 </section>
+/* Khung hiển thị công thức toán học trong bài viết */
+.formula-box {
+  font-family: var(--f-mono);
+  font-size: 14.5px;
+  background: var(--sunken);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 14px 18px;
+  text-align: center;
+  margin: 18px 0;
+}
 
