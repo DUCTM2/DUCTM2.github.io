@@ -1,4 +1,4 @@
-﻿\---
+﻿---
 
 layout: post
 
@@ -8,13 +8,13 @@ description: "Tiếp cận kiểm toán nội bộ đối với chuỗi dữ li�
 
 date: 2026-12-14 11:10:00 +0700
 
-lines:
+lines: [1, 2, 3]
 
 topic: "Kiểm toán \& Đảm bảo mô hình"
 
 tags: \[Data Quality, Risk Datamart, Internal Audit, Data Lineage, Default Definition]
 
-\---
+---
 
 
 
