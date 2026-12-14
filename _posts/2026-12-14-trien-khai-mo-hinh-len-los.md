@@ -1,10 +1,12 @@
 ---
 layout: post
 title: "Triển khai mô hình lên LOS: từ file Python/SQL đến quyết định tín dụng thời gian thực"
-description: "Quy trình đóng gói quy tắc tính điểm, ánh xạ biến đầu vào từ Core/CIC/LOS, kiểm thử UAT và cơ chế lưu vết kiểm toán khi đưa mô hình vào vận hành."
 date: 2026-08-02 09:00:00 +0700
+description: "Quy trình đóng gói quy tắc tính điểm, ánh xạ biến đầu vào từ Core/CIC/LOS, kiểm thử UAT và cơ chế lưu vết kiểm toán khi đưa mô hình vào vận hành."
+categories: [Lifecycle, Governance]
 lines: [1, 2, 3]
-topic: "Vòng đời & Quản trị mô hình"
+topic: lifecycle
+stage: Triển khai & Vận hành
 tags: [LOS, Implementation, UAT, Model Governance, Data Lineage]
 ---
 
