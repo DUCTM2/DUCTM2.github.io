@@ -21,10 +21,11 @@ redirect_from:
 
 <div class="wrap narrow page-body about">
   <h2>Kinh nghiệm</h2>
-  <ul class="timeline">
-    <li><b>2018 – 2026</b><span>Giám đốc Phòng Mô hình Rủi ro Tín dụng — SeABank</span></li>
-    <li><b>2013 – 2017</b><span>Mô hình Rủi ro Tín dụng — VPBank</span></li>
-    <li><b>2005 – 2012</b><span>Phê duyệt tín dụng — VietinBank</span></li>
+  <p>Chuyên sâu về <strong>phát triển và quản trị mô hình Scoring – EWS (Early Warning System)</strong> cho khách hàng cá nhân và doanh nghiệp, với nền tảng được hun đúc qua các ngân hàng lớn và uy tín hàng đầu Việt Nam:</p>
+  <ul>
+    <li><b>SeABank — Giám đốc mô hình (~9 năm)</b>: Định hướng chiến lược, xây dựng và vận hành hệ thống mô hình rủi ro tín dụng; trọng tâm là mô hình Scoring (application/behavior) và EWS cho khách hàng cá nhân và doanh nghiệp, đảm bảo tuân thủ Basel và tối ưu chất lượng danh mục.</li>
+    <li><b>VPBank (~5 năm)</b>: Một trong những ngân hàng TMCP tư nhân lớn và năng động nhất Việt Nam; rèn luyện tư duy định lượng, ứng dụng Scoring và EWS vào tăng trưởng tín dụng bền vững.</li>
+    <li><b>VietinBank (~8 năm)</b>: Một trong những ngân hàng thương mại nhà nước lâu đời, quy mô và tầm ảnh hưởng lớn nhất cả nước; nền tảng nghiệp vụ tín dụng chuẩn mực và quản trị rủi ro toàn diện.</li>
   </ul>
 
   <h2>Lĩnh vực chuyên môn</h2>
