@@ -23,17 +23,17 @@ redirect_from:
   <h2>Kinh nghiệm</h2>
   <ul class="timeline">
     <li><b>2018 – 2026</b><span>Giám đốc Phòng Mô hình Rủi ro Tín dụng — SeABank</span></li>
-    <li><b>2013 – 2017</b><span>Chuyên gia Mô hình Rủi ro Tín dụng — VPBank</span></li>
+    <li><b>2013 – 2017</b><span>Mô hình Rủi ro Tín dụng — VPBank</span></li>
     <li><b>2005 – 2012</b><span>Phê duyệt tín dụng — VietinBank</span></li>
   </ul>
 
   <h2>Lĩnh vực chuyên môn</h2>
   <ul>
-    <li>Quản lý vòng đời mô hình A-Score, B-Score, EWS cho khách hàng cá nhân và doanh nghiệp: phát triển, kiểm định, triển khai, giám sát.</li>
+    <li>Xây dựng và Quản lý vòng đời mô hình A-Score, B-Score, EWS cho khách hàng cá nhân và doanh nghiệp, bao gồm phát triển, kiểm định, triển khai, giám sát.</li>
     <li>Xây dựng datamart rủi ro cùng khối Công nghệ; tích hợp chấm điểm lên hệ thống khởi tạo khoản vay (LOS).</li>
     <li>Quản lý dự án với đơn vị tư vấn (Deloitte – KHCN; Raffles Việt Nam – KHDN, có cấu phần mô hình học máy).</li>
-    <li>Khung tham chiếu: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7.</li>
-    <li>Công cụ: SQL (thành thạo), Python, R.</li>
+    <li>Khung tham chiếu: Basel II/III, IFRS 9, TT 83/2025/TT-NHNN, SR 11-7(Fed đã thay bằng SR 26-2 từ 04/2026).</li>
+    <li>Công cụ: SQL (thành thạo), Python, R và một số công cụ lập trình phần mềm khác.</li>
   </ul>
 
   <h2>Học vấn</h2>
