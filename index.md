@@ -3,7 +3,9 @@ layout: default
 title: Banking Models — Across 3 Lines
 description: Ghi chép thực chiến về xây dựng, giám sát và kiểm định mô hình ngân hàng xuyên suốt 3 tuyến phòng thủ — Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, MRM và ICAAP theo TT 83/2025.
 ---
-{%- assign series = site.posts | sort: "date" -%}
+{%- assign main_posts = site.posts | where_exp: "x", "x.series != 'Line1-build'" -%}
+{%- assign l1_track = site.posts | where: "series", "Line1-build" | sort: "series_order" -%}
+{%- assign series = main_posts | sort: "date" -%}
 {%- assign ck_items = 0 -%}{%- for g in site.data.checklist -%}{%- assign ck_items = ck_items | plus: g.items.size -%}{%- endfor -%}
 <section class="hero">
 <div class="wrap">
@@ -84,21 +86,41 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 </div>
 </section>
 
+{%- if l1_track.size > 0 -%}
+<section class="sec sec-track" id="line1-build">
+<div class="wrap">
+<div class="sec-head">
+<p class="eyebrow">Lộ trình thực hành · Line 1</p>
+<h2>Xây dựng mô hình từ Datamart đến Fintech</h2>
+<p>Đọc tuần tự: Xây Datamart → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → Consumer Finance.</p>
+</div>
+<ol class="track-list">
+{%- for post in l1_track -%}
+<li>
+<span class="mono track-step">{{ post.series_order | prepend: '0' | slice: -2, 2 }}</span>
+<a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+</li>
+{%- endfor -%}
+</ol>
+</div>
+</section>
+{%- endif -%}
+
 <section class="sec sec-list" id="bai-viet">
 <div class="wrap" data-filter-scope>
 <div class="list-head">
 <div><p class="eyebrow">Thư viện</p><h2>Bài viết theo góc nhìn</h2></div>
 <div class="seg" role="group" aria-label="Lọc theo tuyến">
-<button type="button" class="on" data-line-btn="all">Tất cả <span class="mono">{{ site.posts.size }}</span></button>
+<button type="button" class="on" data-line-btn="all">Tất cả <span class="mono">{{ main_posts.size }}</span></button>
 {%- for l in site.data.lines -%}
-{%- assign lp = site.posts | where_exp: "x", "x.lines contains l.id" -%}
+{%- assign lp = main_posts | where_exp: "x", "x.lines contains l.id" -%}
 <button type="button" data-line-btn="{{ l.id }}" class="sb-{{ l.id }}">L{{ l.id }} · {{ l.en }} <span class="mono">{{ lp.size }}</span></button>
 {%- endfor -%}
 </div>
 </div>
 <p class="list-status" data-count aria-live="polite"></p>
 <ul class="elist">
-{%- for post in site.posts -%}
+{%- for post in main_posts -%}
 {% include post-row.html post=post %}
 {%- endfor -%}
 </ul>
