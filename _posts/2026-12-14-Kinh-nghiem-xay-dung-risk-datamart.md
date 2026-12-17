@@ -1,10 +1,10 @@
 ---
- layout: post
+layout: post
 title: "Xây dựng Risk Datamart từ trải nghiệm thực tế ở Line 1: mục đích, cấu trúc DIM – FCT và 30 nhóm bảng"
 date: 2026-12-14 09:00:00 +0700
 description: "Trải nghiệm thực tế khi cùng Khối Công nghệ và BI xây dựng Risk Datamart phục vụ mô hình và báo cáo rủi ro: 4 mục tiêu, cách tách DIM – FCT, quy trình 7 bước và 30 nhóm bảng dữ liệu."
 categories: [Data Quality, Lifecycle]
-lines:
+lines: 1
 series: "Line1-build"
 series_order: 1
 topic: lifecycle
