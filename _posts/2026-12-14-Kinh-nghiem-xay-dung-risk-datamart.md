@@ -1,4 +1,5 @@
-﻿layout: post
+---
+ layout: post
 title: "Xây dựng Risk Datamart từ trải nghiệm thực tế ở Line 1: mục đích, cấu trúc DIM – FCT và 30 nhóm bảng"
 date: 2026-12-14 09:00:00 +0700
 description: "Trải nghiệm thực tế khi cùng Khối Công nghệ và BI xây dựng Risk Datamart phục vụ mô hình và báo cáo rủi ro: 4 mục tiêu, cách tách DIM – FCT, quy trình 7 bước và 30 nhóm bảng dữ liệu."
@@ -9,7 +10,7 @@ series_order: 1
 topic: lifecycle
 stage: Phát triển
 tags: [Risk Datamart, DIM, FCT, CUSTOMER_FCT, CIC, TT83, Line 1]
-
+---
 Một trong những pain point ám ảnh nhất với người làm mô hình là phải thu thập và xử lý lại dữ liệu từ đầu mỗi lần tái phát triển hay kiểm định, trong khi không có kho dữ liệu để tự truy vấn mà phải đi qua trung gian BI/IT. Ngồi giải thích cho một đội chuyên code hiểu đúng nghiệp vụ mô hình — với hàng trăm, thậm chí hàng nghìn trường thông tin — thực sự là một cuộc chạy đua mệt mỏi về cả thời gian lẫn công sức.
 Mỗi lần bắt tay dựng lại A-Score, B-Score hay EWS ở Line 1, phần ngốn nhiều thời gian nhất của tôi chưa bao giờ là chạy hồi quy hay tinh chỉnh tham số. Thứ kéo dài hàng tháng trời luôn là đi xin trích xuất rời rạc từ từng hệ thống, ghép tay các file khác nhau rồi ngồi dò xem vì sao dư nợ trên tập mẫu mô hình lại lệch với báo cáo quản trị. Theo mặt bằng chung của ngành, khâu lấy và xử lý dữ liệu thường chiếm tới khoảng 80% thời lượng dự án xếp hạng tín dụng: trên lý thuyết là 6 tháng, nhưng thực tế hiếm dự án nào xong trước 9–12 tháng.
 Risk Datamart ra đời để giải quyết tận gốc nút thắt đó. Dù cần 9–12 tháng ban đầu để ETL và chuẩn hóa, khi đi vào vận hành nó gần như nuôi được mọi mô hình lẫn báo cáo rủi ro gần như tức thì:
