@@ -20,6 +20,21 @@ layout: default
 <div class="wrap post-grid">
 <article class="post-body" id="post-body">
 {{ content }}
+{%- if page.series == "Line1-build" -%}
+  {%- assign track = site.posts | where: "series", "Line1-build" | sort: "series_order" -%}
+  {%- assign prev_step = page.series_order | minus: 1 -%}
+  {%- assign next_step = page.series_order | plus: 1 -%}
+  {%- assign prev_post = track | where: "series_order", prev_step | first -%}
+  {%- assign next_post = track | where: "series_order", next_step | first -%}
+  <nav class="series-nav" aria-label="Lộ trình Line1-build">
+    <p class="mono">Lộ trình Line1-build · Bước {{ page.series_order }}/{{ track.size }}</p>
+    <div class="series-links">
+      {%- if prev_post -%}<a href="{{ prev_post.url | relative_url }}">← {{ prev_post.title }}</a>{%- endif -%}
+      {%- if next_post -%}<a href="{{ next_post.url | relative_url }}">{{ next_post.title }} →</a>{%- endif -%}
+    </div>
+  </nav>
+{%- endif -%}
+
 <div class="post-foot">
 <p class="author-line">Biên soạn: <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a> · Chuyên gia mô hình rủi ro tín dụng. Số liệu trong bài là minh họa.</p>
 </div>
