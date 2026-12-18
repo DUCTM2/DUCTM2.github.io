@@ -22,7 +22,7 @@ redirect_from:
 <div class="wrap narrow page-body about">
   <h2>Giới thiệu</h2>
   <p>Gần hai thập kỷ làm việc tại VietinBank, VPBank và SeABank đã giúp tôi xây dựng nền tảng vững chắc về nghiệp vụ tín dụng, dữ liệu và mô hình. Tôi đã triển khai thành công các mô hình Scoring và EWS, đưa chúng từ ý tưởng trở thành công cụ hỗ trợ ra quyết định đối với hàng triệu khách hàng cá nhân và doanh nghiệp.</p>
-  <p>Trong bối cảnh khung pháp lý ngân hàng có nhiều đổi mới và trí tuệ nhân tạo phát triển nhanh chóng, tôi nhìn thấy một tương lai các ngân hàng sẽ tập trung vào <strong>quản trị rủi ro hàng trăm mô hình ở quy mô hệ thống</strong>. Đồng thời, AI/ML sẽ được ứng dụng để nâng cao hiệu quả xử lý dữ liệu, xây dựng mô hình và phát triển phần mềm hỗ trợ nhanh gấp hàng chục lần cách truyền thống.</p>
+  <p>Trong bối cảnh khung pháp lý ngân hàng có nhiều đổi mới và trí tuệ nhân tạo phát triển nhanh chóng, tôi nhìn thấy một tương lai các ngân hàng sẽ tập trung vào <strong>quản trị rủi ro hàng trăm mô hình ở quy mô hệ thống</strong>. Đồng thời, AI/ML sẽ được ứng dụng để nâng cao hiệu quả xử lý dữ liệu, xây dựng mô hình và phát triển phần mềm chấm điểm nhanh gấp hàng chục lần cách truyền thống.</p>
   <p>Qua trang viết này, tôi mong muốn chia sẻ góc nhìn về con đường phát triển, mong muốn kết nối với những người cùng định hướng và góp phần hỗ trợ thế hệ trẻ trưởng thành trong lĩnh vực mô hình rủi ro.</p>
 
   <h2>Học vấn</h2>
