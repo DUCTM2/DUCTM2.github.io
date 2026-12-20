@@ -1,4 +1,4 @@
-﻿---
+---
 layout: default
 title: Banking Models — Across 3 Lines
 description: Ghi chép thực chiến về xây dựng, giám sát và kiểm định mô hình ngân hàng xuyên suốt 3 tuyến phòng thủ — Scorecard, PD/LGD/EAD, IFRS 9, AI/ML, MRM và ICAAP theo TT 83/2025.
