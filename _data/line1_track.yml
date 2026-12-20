@@ -1,0 +1,59 @@
+- step: "01"
+  title: "Xây dựng Risk Datamart từ trải nghiệm thực tế ở Line 1: mục đích, cấu trúc DIM – FCT và 30 nhóm bảng"
+  url: "/bai-viet/Kinh-nghiem-xay-dung-risk-datamart/"
+  status: "published"
+
+- step: "02.1"
+  title: "A-Score KHCN (Logistic) — Phần 1: Mô hình Thẻ tín dụng"
+  url: ""
+  status: "upcoming"
+
+- step: "02.2"
+  title: "A-Score KHCN (Logistic) — Phần 2: Mô hình Tín chấp"
+  url: ""
+  status: "upcoming"
+
+- step: "02.3"
+  title: "A-Score KHCN (Logistic) — Phần 3: Mô hình Thế chấp"
+  url: ""
+  status: "upcoming"
+
+- step: "03"
+  title: "A-Score KHDN / SME (Logistic): Xử lý mẫu nhỏ, báo cáo tài chính và biến dòng tiền"
+  url: ""
+  status: "upcoming"
+
+- step: "04"
+  title: "A-Score KHDNL theo phương pháp chuyên gia AHP"
+  url: ""
+  status: "upcoming"
+
+- step: "05"
+  title: "B-Score KHCN (Logistic): Thiết kế biến hành vi động và cửa sổ quan sát đa kỳ"
+  url: ""
+  status: "upcoming"
+
+- step: "06"
+  title: "B-Score KHDN (Logistic): Tín hiệu dòng tiền tài khoản, hạn mức và CIC liên tổ chức"
+  url: ""
+  status: "upcoming"
+
+- step: "07"
+  title: "EWS KHCN (Logistic): Dự báo suy giảm ngắn hạn và thiết kế ngưỡng cảnh báo"
+  url: ""
+  status: "upcoming"
+
+- step: "08"
+  title: "EWS KHDN (Logistic): Kết hợp chỉ báo định lượng và cờ kích hoạt cứng (Hard Triggers)"
+  url: ""
+  status: "upcoming"
+
+- step: "09"
+  title: "AI/ML cho các mô hình trên (XGBoost / LightGBM): Ràng buộc đơn điệu và giải thích SHAP"
+  url: ""
+  status: "upcoming"
+
+- step: "10"
+  title: "ML cho công ty tài chính & ví điện tử: Đặc thù dữ liệu thay thế và tốc độ trôi phân phối"
+  url: ""
+  status: "upcoming"
