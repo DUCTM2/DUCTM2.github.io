@@ -91,7 +91,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <div class="wrap">
 <div class="sec-head">
 <p class="eyebrow">Lộ trình thực hành · Line 1</p>
-<h2>Xây dựng mô hình từ Datamart đến Fintech</h2>
+<h2>Xây dựng Datamart, Mô hình Scorecard, EWS và Fintech</h2>
 <p>Đọc tuần tự: Xây Datamart → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → AI/ML &amp; Consumer Finance.</p>
 </div>
 <ul class="track-list">
