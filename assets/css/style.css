@@ -923,4 +923,12 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   .hero h1 { font-size: 36px; }
 }
 
+/* Trạng thái bài sắp ra mắt trong lộ trình Line 1 */
+.track-list li.track-upcoming { background: var(--sunken); border-left-color: var(--line2); }
+.track-title-muted { font-weight: 500; color: var(--ink2); flex: 1; }
+.track-badge {
+  margin-left: auto; font-size: 11px; padding: 2px 8px;
+  border-radius: 999px; background: var(--surface);
+  border: 1px solid var(--line2); color: var(--muted); white-space: nowrap;
+}
 
