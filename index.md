@@ -86,25 +86,31 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 </div>
 </section>
 
-{%- if l1_track.size > 0 -%}
+{%- if site.data.line1_track.size > 0 -%}
 <section class="sec sec-track" id="line1-build">
 <div class="wrap">
 <div class="sec-head">
 <p class="eyebrow">Lộ trình thực hành · Line 1</p>
 <h2>Xây dựng mô hình từ Datamart đến Fintech</h2>
-<p>Đọc tuần tự: Xây Datamart → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → Consumer Finance.</p>
+<p>Đọc tuần tự: Xây Datamart → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → AI/ML &amp; Consumer Finance.</p>
 </div>
-<ol class="track-list">
-{%- for post in l1_track -%}
-<li>
-<span class="mono track-step">{{ post.series_order | prepend: '0' | slice: -2, 2 }}</span>
-<a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+<ul class="track-list">
+{%- for item in site.data.line1_track -%}
+<li class="{% if item.url == '' %}track-upcoming{% endif %}">
+  <span class="mono track-step">{{ item.step }}</span>
+  {%- if item.url != "" -%}
+    <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+  {%- else -%}
+    <span class="track-title-muted">{{ item.title }}</span>
+    <span class="track-badge mono">Sắp ra mắt</span>
+  {%- endif -%}
 </li>
 {%- endfor -%}
-</ol>
+</ul>
 </div>
 </section>
 {%- endif -%}
+
 
 <section class="sec sec-list" id="bai-viet">
 <div class="wrap" data-filter-scope>
