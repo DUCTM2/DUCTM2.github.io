@@ -30,8 +30,8 @@
 
 - step: "07"
   title: "Phân khúc khách hàng cá nhân (KHCN Segmentation) trong phát triển Mô hình Thẻ điểm"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Phan-khuc-khach-hang-ca-nhan-khcn-segmentation/"
+  status: "published"
 
 - step: "08"
   title: "Thiết kế danh sách biến dài cho Mô hình KHCN (Long-list Variable Design): Quy trình 4 bước & Tiêu chí kinh tế"
