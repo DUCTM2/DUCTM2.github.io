@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Cờ chỉ báo khách hàng tốt/xấu cho danh mục KHCN (Good/Bad Flag Definition)"
 date: 2026-12-21 09:00:00 +0700
