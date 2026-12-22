@@ -92,7 +92,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <div class="sec-head">
 <p class="eyebrow">Lộ trình thực hành · Line 1</p>
 <h2>Xây dựng Datamart, Mô hình Scorecard, EWS và Fintech</h2>
-<p>Đọc tuần tự: Xây Datamart → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → AI/ML &amp; Consumer Finance.</p>
+<p>Đọc tuần tự: Xây Datamart → Nền tảng Scorecard (KHCN) → A-Score (KHCN / KHDN / KHDNL) → B-Score → EWS → AI/ML & Consumer Finance.</p>
 </div>
 <ul class="track-list">
 {%- for item in site.data.line1_track -%}
