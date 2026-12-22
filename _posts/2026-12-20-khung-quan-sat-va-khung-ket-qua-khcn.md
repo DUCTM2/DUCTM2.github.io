@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Khung quan sát và Khung kết quả cho Mô hình KHCN (Observation & Performance Windows)"
 date: 2026-12-20 09:00:00 +0700
