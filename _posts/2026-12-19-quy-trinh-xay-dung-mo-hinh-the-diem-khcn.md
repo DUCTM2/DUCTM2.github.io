@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Quy trình xây dựng Mô hình Thẻ điểm KHCN (Credit Scorecard Development Lifecycle)"
 date: 2026-12-19 09:00:00 +0700
