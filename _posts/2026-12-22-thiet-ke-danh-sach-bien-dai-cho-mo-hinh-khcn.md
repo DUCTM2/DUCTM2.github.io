@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Thiết kế danh sách biến dài cho Mô hình KHCN (Long-list Variable Design): Quy trình 4 bước & Tiêu chí kinh tế"
-date: 2026-12-23 09:00:00 +0700
+date: 2026-12-22 11:00:00 +0700
 permalink: /bai-viet/Thiet-ke-danh-sach-bien-dai-cho-mo-hinh-khcn/
 description: "Nguyên tắc thiết kế danh sách biến dài (Long-list) cho Mô hình Thẻ điểm KHCN theo 05 tiêu chí quản trị rủi ro, kỹ thuật tạo đặc trưng hiện đại (Feature Engineering), quy trình triển khai 04 bước và cấu trúc nhóm biến từ Risk Datamart đến CIC theo Thông tư 83/2025/TT-NHNN và chuẩn mực SR 26-2."
 categories: [Credit Risk, Feature Engineering]
