@@ -15,8 +15,8 @@
 
 - step: "04"
   title: "Quy trình xây dựng Mô hình Thẻ điểm KHCN (Credit Scorecard Development Lifecycle)"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Quy-trinh-xay-dung-mo-hinh-the-diem-khcn/"
+  status: "published"
 
 - step: "05"
   title: "Khung quan sát và Khung kết quả cho Mô hình KHCN (Observation & Performance Windows)"
