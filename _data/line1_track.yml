@@ -35,8 +35,8 @@
 
 - step: "08"
   title: "Thiết kế danh sách biến dài cho Mô hình KHCN (Long-list Variable Design): Quy trình 4 bước & Tiêu chí kinh tế"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Thiet-ke-danh-sach-bien-dai-cho-mo-hinh-khcn/"
+  status: "published"
 
 - step: "09"
   title: "Làm sạch và đảm bảo chất lượng dữ liệu KHCN (Data Cleansing & Quality Assurance): Khung 5 bước"
