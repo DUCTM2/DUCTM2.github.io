@@ -25,8 +25,8 @@
 
 - step: "06"
   title: "Cờ chỉ báo khách hàng tốt/xấu cho danh mục KHCN (Good/Bad Flag Definition)"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Co-chi-bao-khach-hang-tot-xau-danh-muc-khcn/"
+  status: "published"
 
 - step: "07"
   title: "Phân khúc khách hàng cá nhân (KHCN Segmentation) trong phát triển Mô hình Thẻ điểm"
