@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Giới thiệu về Mô hình Chấm điểm Tín dụng KHCN (Credit Scoring Model): Đáp ứng TT 83/2025 & SR 26-2"
 date: 2026-12-17 09:00:00 +0700
