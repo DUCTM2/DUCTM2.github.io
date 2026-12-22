@@ -20,8 +20,8 @@
 
 - step: "05"
   title: "Khung quan sát và Khung kết quả cho Mô hình KHCN (Observation & Performance Windows)"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Khung-quan-sat-va-khung-ket-qua-khcn/"
+  status: "published"
 
 - step: "06"
   title: "Cờ chỉ báo khách hàng tốt/xấu cho danh mục KHCN (Good/Bad Flag Definition)"
