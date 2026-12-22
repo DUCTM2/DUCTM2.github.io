@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Phân khúc khách hàng cá nhân (KHCN Segmentation) trong phát triển Mô hình Thẻ điểm"
 date: 2026-12-22 09:00:00 +0700
