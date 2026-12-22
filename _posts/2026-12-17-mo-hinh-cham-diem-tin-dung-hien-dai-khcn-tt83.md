@@ -26,7 +26,7 @@ Từ các dữ liệu đầu vào này, mô hình quy đổi mức độ rủi r
 > **L1 · Ứng dụng thực tiễn tại Tuyến 1:** Mô hình thẻ điểm tín dụng KHCN hiện đại đóng vai trò là xương sống cho hàng loạt quyết định vận hành trọng yếu: từ tự động hóa phê duyệt tín dụng, phân quyền phán quyết, định giá lãi suất theo mức độ rủi ro (*Risk-Based Pricing*) cho đến tính toán vốn yêu cầu theo chuẩn **Basel II/III** (phương pháp IRB) và trích lập dự phòng tổn thất tín dụng kỳ vọng theo chuẩn mực **IFRS 9**.
 {: .callout .l1}
 
----
+
 
 ## 2. Nền tảng tuân thủ pháp lý theo Điều 27 Thông tư 83/2025/TT-NHNN
 
@@ -39,7 +39,7 @@ Cụ thể, mô hình thẻ điểm và hệ thống xếp hạng tín dụng n�
 * **Kiểm định độc lập định kỳ tối thiểu hằng năm (Khoản 2c, Điều 27):** Toàn bộ mô hình thẻ điểm và hệ thống xếp hạng phải được rà soát, kiểm định độc lập ít nhất mỗi năm một lần bởi cá nhân hoặc bộ phận tách biệt hoàn toàn với đơn vị phát triển và đơn vị kinh doanh sử dụng mô hình, làm cơ sở để hiệu chỉnh, nâng cấp kịp thời khi danh mục hoặc bối cảnh thị trường biến động.
 * **Tính minh bạch, khả năng giải trình và lưu trữ hồ sơ (Khoản 2d, Điều 27):** Mọi tài liệu về phương pháp luận, dữ liệu đầu vào, giả định mô hình, kết quả kiểm thử và lịch sử hiệu chỉnh phải được lưu trữ đầy đủ, sẵn sàng phục vụ công tác kiểm toán nội bộ, kiểm toán độc lập cũng như thanh tra, giám sát của Ngân hàng Nhà nước.
 
----
+
 
 ## 3. Đối chiếu chuẩn mực quản trị rủi ro mô hình quốc tế (SR 26-2)
 
