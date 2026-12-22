@@ -41,7 +41,7 @@ Bên cạnh các biến thô (*Raw variables*) lấy trực tiếp từ hồ sơ
 
 Trong thực tiễn triển khai tại các ngân hàng thương mại, việc xây dựng và chốt danh sách biến dài được chuẩn hóa theo quy trình khép kín gồm **04 bước** như minh họa tại **Hình 1**:
 
-![Quy trình 04 bước thiết kế danh sách biến dài (Long-list) cho Mô hình KHCN]({{ '/assets/img/quy-trinh-4-buoc-thiet-ke-danh-sach-bien-dai-khcn.png' | relative_url }})
+![Quy trình 04 bước thiết kế danh sách biến dài (Long-list) cho Mô hình KHCN]({{'/assets/img/quy-trinh-4-buoc-thiet-ke-danh-sach-bien-dai-khcn.png'|relative_url}})
 *Hình 1: Quy trình 04 bước thiết kế danh sách biến dài (Long-list) theo Thông tư 83/2025/TT-NHNN và SR 26-2.*
 
 1. **Bước 1 – Khởi tạo danh sách biến sơ bộ theo kinh nghiệm chuyên gia:** Trưởng nhóm xây dựng mô hình (*Lead Team XHTD*) và các chuyên gia phân tích rủi ro tổng hợp danh sách biến dài ban đầu dựa trên kinh nghiệm thực tiễn, đặc thù sản phẩm, các biến kinh điển trong ngành và kỹ thuật thiết kế biến phái sinh.
@@ -60,9 +60,9 @@ Sau khi hoàn tất quy trình 04 bước trên, danh sách biến dài sơ bộ
 | | **Thông tin tài sản bảo đảm** | Loại tài sản (bất động sản, ô tô, sổ tiết kiệm), giá trị định giá, tỷ lệ LTV, tính thanh khoản của tài sản. |
 | | **Thông tin tài chính & Hộ kinh doanh *(nếu có)*** | Thu nhập ròng hàng tháng, nguồn thu nhập, tỷ lệ DTI, doanh thu, lợi nhuận, thời gian hoạt động của hộ kinh doanh. |
 | | **Thông tin người đồng trả nợ** | Mối quan hệ với người vay chính, thu nhập, lịch sử tín dụng và nghĩa vụ nợ của người đồng trả nợ. |
-| **Trung tâm Thông tin Tín dụng Quốc gia**%%BR%%*(CIC – Dành cho Thẻ tín dụng)* | **Thông tin thẻ tín dụng toàn hệ thống** | Số lượng thẻ tín dụng đang mở, tổng hạn mức thẻ tại tất cả các tổ chức tín dụng (TCTD), lịch sử chậm thanh toán thẻ. |
+| **Trung tâm Thông tin Tín dụng Quốc gia%%BR%%*(CIC – Dành cho Thẻ tín dụng)*** | **Thông tin thẻ tín dụng toàn hệ thống** | Số lượng thẻ tín dụng đang mở, tổng hạn mức thẻ tại tất cả các tổ chức tín dụng (TCTD), lịch sử chậm thanh toán thẻ. |
 | | **Thông tin dư nợ tín dụng toàn hệ thống** | Tổng dư nợ vay và thẻ tại các TCTD, nhóm nợ cao nhất trong 12 – 36 tháng gần nhất, số lượng TCTD có quan hệ. |
-| **Trung tâm Thông tin Tín dụng Quốc gia**%%BR%%*(CIC – Dành cho Khoản vay)* | **Thông tin dư nợ vay toàn hệ thống** | Dư nợ ngắn/trung/dài hạn tại các TCTD, biến động dư nợ 3 – 6 tháng gần nhất, số lần tra cứu CIC (Inquiries). |
+| **Trung tâm Thông tin Tín dụng Quốc gia%%BR%%*(CIC – Dành cho Khoản vay)*** | **Thông tin dư nợ vay toàn hệ thống** | Dư nợ ngắn/trung/dài hạn tại các TCTD, biến động dư nợ 3 – 6 tháng gần nhất, số lần tra cứu CIC (Inquiries). |
 | | **Thông tin dư nợ thẻ tín dụng của khách hàng** | Dư nợ thẻ tín dụng hiện tại, tỷ lệ sử dụng hạn mức thẻ bình quân trên toàn hệ thống ngân hàng. |
 
 L1 · Kinh nghiệm thực chiến tại Bước 2 & Bước 4: Khi làm việc với khối BI/IT để chốt tài liệu Data Requirement, đội ngũ phát triển mô hình cần quy định rõ quy tắc xử lý mẫu số bằng 0 cho các biến tỷ số (ví dụ: khách hàng chưa có thẻ tín dụng thì Utilization Rate để giá trị đặc biệt NULL/-999 thay vì gán bằng 0% để tránh trộn lẫn với khách hàng có thẻ nhưng không tiêu dùng), đồng thời khóa chặt mốc thời gian lấy dữ liệu CIC là bản tin CIC gần nhất trước thời điểm phê duyệt khoản vay để loại trừ hoàn toàn Look-ahead Bias.
