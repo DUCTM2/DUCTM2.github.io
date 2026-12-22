@@ -40,8 +40,8 @@
 
 - step: "09"
   title: "Làm sạch và đảm bảo chất lượng dữ liệu KHCN (Data Cleansing & Quality Assurance): Khung 5 bước"
-  url: ""
-  status: "upcoming"
+  url: "/bai-viet/Lam-sach-va-dam-bao-chat-luong-du-lieu-khcn/"
+  status: "published"
 
 - step: "10.1"
   title: "A-Score KHCN (Logistic) — Phần 1: Mô hình Thẻ tín dụng"
