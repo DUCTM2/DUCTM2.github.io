@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Thiết kế danh sách biến dài cho Mô hình KHCN (Long-list Variable Design): Quy trình 4 bước & Tiêu chí kinh tế"
 date: 2026-12-23 09:00:00 +0700
