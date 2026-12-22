@@ -54,7 +54,7 @@ Dưới góc độ đối chiếu chuẩn mực quản trị rủi ro mô hình 
 | **Rà soát & Kiểm định** | Kiểm định độc lập định kỳ tối thiểu hằng năm bởi đơn vị tách biệt *(Khoản 2c)* | **Trụ cột 3:** Phân tích kết quả đầu ra & Kiểm định độc lập *(Validation)* | **Tuyến 2:** Thực hiện kiểm định độc lập định kỳ |
 | **Hồ sơ & Minh bạch** | Lưu trữ đầy đủ phương pháp luận, dữ liệu, giả định và lịch sử hiệu chỉnh *(Khoản 2d)* | Yêu cầu xuyên suốt về **Quản trị & Tài liệu hóa** *(Governance & Documentation)* | **Tuyến 1 & 2:** Lưu trữ hồ sơ<br>**Tuyến 3:** Kiểm toán nội bộ |
 
-![Khung quản trị và nền tảng mô hình chấm điểm tín dụng theo TT 83/2025 và SR 26-2]({{ '/assets/images/khung-quan-tri-mo-hinh-tt83-sr26-2.png' | relative_url }})
+![Khung quản trị và nền tảng mô hình chấm điểm tín dụng theo TT 83/2025 và SR 26-2]({{ '/assets/img/khung-quan-tri-mo-hinh-tt83-sr26-2.png' | relative_url }})
 *Hình 1: Mối liên kết giữa Điều 27 (TT 83/2025), chuẩn mực SR 26-2 và ứng dụng của Mô hình Thẻ điểm KHCN.*
 
 ---
