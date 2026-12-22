@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Cấu trúc chung của Mô hình Thẻ điểm KHCN (Credit Scorecard): Luồng xử lý 3 tầng & Tích hợp vĩ mô"
 date: 2026-12-18 09:00:00 +0700
