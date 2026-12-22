@@ -55,10 +55,20 @@ Sau khi hoàn tất quy trình 04 bước trên, danh sách biến dài sơ bộ
 
 | Nguồn dữ liệu | Nhóm thông tin | Nội dung đặc trưng tiêu biểu |
 | :--- | :--- | :--- |
-| **Hệ thống nội bộ**<br>*(Risk Datamart, Core Banking, RLOS, Way4...)* | **Thông tin chung & Nhân khẩu học** | Độ tuổi, tình trạng hôn nhân, trình độ học vấn, thời gian cư trú, loại hình sở hữu nhà ở, nghề nghiệp, thâm niên công tác. |
+| **Hệ thống nội bộ**%%BR%%*(Risk Datamart, Core Banking, RLOS, Way4...)* | **Thông tin chung & Nhân khẩu học** | Độ tuổi, tình trạng hôn nhân, trình độ học vấn, thời gian cư trú, loại hình sở hữu nhà ở, nghề nghiệp, thâm niên công tác. |
 | | **Thông tin khoản vay & Thẻ tín dụng** | Hạn mức đề nghị, kỳ hạn vay, mục đích vay, hình thức nhận lương, tỷ lệ sử dụng hạn mức thẻ, tần suất giao dịch, số dư CASA bình quân. |
 | | **Thông tin tài sản bảo đảm** | Loại tài sản (bất động sản, ô tô, sổ tiết kiệm), giá trị định giá, tỷ lệ LTV, tính thanh khoản của tài sản. |
 | | **Thông tin tài chính & Hộ kinh doanh *(nếu có)*** | Thu nhập ròng hàng tháng, nguồn thu nhập, tỷ lệ DTI, doanh thu, lợi nhuận, thời gian hoạt động của hộ kinh doanh. |
 | | **Thông tin người đồng trả nợ** | Mối quan hệ với người vay chính, thu nhập, lịch sử tín dụng và nghĩa vụ nợ của người đồng trả nợ. |
-| **Trung tâm Thông tin Tín dụng Quốc gia**<br>*(CIC – Dành cho Thẻ tín dụng)* | **Thông tin thẻ tín dụng toàn hệ thống** | Số lượng thẻ tín dụng đang mở, tổng hạn mức thẻ tại tất cả các tổ chức tín dụng (TCTD), lịch sử chậm thanh toán thẻ. |
+| **Trung tâm Thông tin Tín dụng Quốc gia**%%BR%%*(CIC – Dành cho Thẻ tín dụng)* | **Thông tin thẻ tín dụng toàn hệ thống** | Số lượng thẻ tín dụng đang mở, tổng hạn mức thẻ tại tất cả các tổ chức tín dụng (TCTD), lịch sử chậm thanh toán thẻ. |
 | | **Thông tin dư nợ tín dụng toàn hệ thống** | Tổng dư nợ vay và thẻ tại các TCTD, nhóm nợ cao nhất trong 12 – 36 tháng gần nhất, số lượng TCTD có quan hệ. |
+| **Trung tâm Thông tin Tín dụng Quốc gia**%%BR%%*(CIC – Dành cho Khoản vay)* | **Thông tin dư nợ vay toàn hệ thống** | Dư nợ ngắn/trung/dài hạn tại các TCTD, biến động dư nợ 3 – 6 tháng gần nhất, số lần tra cứu CIC (Inquiries). |
+| | **Thông tin dư nợ thẻ tín dụng của khách hàng** | Dư nợ thẻ tín dụng hiện tại, tỷ lệ sử dụng hạn mức thẻ bình quân trên toàn hệ thống ngân hàng. |
+
+L1 · Kinh nghiệm thực chiến tại Bước 2 & Bước 4: Khi làm việc với khối BI/IT để chốt tài liệu Data Requirement, đội ngũ phát triển mô hình cần quy định rõ quy tắc xử lý mẫu số bằng 0 cho các biến tỷ số (ví dụ: khách hàng chưa có thẻ tín dụng thì Utilization Rate để giá trị đặc biệt NULL/-999 thay vì gán bằng 0% để tránh trộn lẫn với khách hàng có thẻ nhưng không tiêu dùng), đồng thời khóa chặt mốc thời gian lấy dữ liệu CIC là bản tin CIC gần nhất trước thời điểm phê duyệt khoản vay để loại trừ hoàn toàn Look-ahead Bias.
+{: .callout .l1}
+
+L2 & L3 · Góc nhìn Kiểm định độc lập & Kiểm toán nội bộ:
+• Đối với Tuyến phòng thủ thứ hai (Model Validation): Trọng tâm kiểm định tại giai đoạn thiết kế Long-list là rà soát tính hợp lý về mặt kinh tế (Economic Intuition) của các biến phái sinh, kiểm tra việc tuân thủ nguyên tắc chống phân biệt đối xử (Fairness) khi lựa chọn biến nhân khẩu học/địa lý, và đối chiếu công thức tính biến trong Data Requirement nhằm ngăn chặn nguy cơ rò rỉ dữ liệu tương lai.
+• Đối với Tuyến phòng thủ thứ ba (Internal Audit): Kiểm tra tính đầy đủ của biên bản thống nhất liên phòng ban ở Bước 3 và tài liệu đặc tả dữ liệu ở Bước 4 (Data Lineage & Documentation theo Khoản 2d, Điều 27 TT 83/2025), đảm bảo toàn bộ các biến được đưa vào huấn luyện mô hình đều có nguồn gốc truy xuất minh bạch và được phê duyệt đúng thẩm quyền.
+{: .callout .l2}
