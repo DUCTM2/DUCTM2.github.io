@@ -1002,70 +1002,83 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 .tool-ck .tool-cta:hover {
   color: #fbbf24;
 }
-/* === ĐỒNG BỘ THẺ TỪ ĐIỂN (.tool-gl) THEO TÔNG TUYẾT BĂNG & VÀNG ẤM === */
+/* === ĐỒNG BỘ THẺ TỪ ĐIỂN (.tool-gl) SANG TÔNG XANH NAVY TỐI GIỐNG THẺ CHECKLIST === */
 .tool-card.tool-gl {
   background: linear-gradient(
     145deg,
-    #f8fbff 0%,
-    #e8f1fc 60%,
-    #dce9fa 100%
+    #071436 0%,
+    #0b214d 55%,
+    #09324b 100%
   );
-  border: 1px solid rgba(251, 191, 36, 0.55); /* Viền vàng ấm đồng bộ thẻ Checklist */
-  box-shadow: 0 14px 32px rgba(7, 20, 54, 0.12), inset 0 1px 0 #ffffff;
+  border: 1px solid rgba(251, 191, 36, 0.35);
+  box-shadow: 0 14px 32px rgba(7, 20, 54, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  color: #f8fafc;
 }
 
-/* Ô icon "Aa" chuyển sang nền xanh navy đêm sao & chữ vàng */
+/* Tiêu đề & mô tả phụ */
+.tool-gl h3 a {
+  color: #ffffff;
+}
+.tool-gl .tool-head p {
+  color: #94a3b8;
+}
+
+/* Ô icon "Aa": đồng bộ ánh xanh cực quang với ô dấu tích ✓ bên trái */
 .tool-gl .tool-ico {
-  background: #0b214d;
-  color: #fde68a;
-  border: 1px solid rgba(251, 191, 36, 0.45);
+  background: rgba(20, 184, 166, 0.2);
+  border: 1px solid rgba(94, 234, 212, 0.4);
+  color: #5eead4;
 }
 
-/* Nút tìm kiếm nhanh (.fake-search) */
+/* Thanh tìm kiếm nhanh */
 .tool-gl .fake-search {
-  background: rgba(255, 255, 255, 0.92);
-  border-color: rgba(11, 33, 77, 0.18);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(148, 163, 184, 0.22);
+  color: #cbd5e1;
 }
 .tool-gl .fake-search:hover {
-  border-color: #0b214d;
-  background: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(251, 191, 36, 0.5);
 }
 .tool-gl .kbd-mod {
-  background: rgba(11, 33, 77, 0.08);
-  color: #0b214d;
-  border-color: rgba(11, 33, 77, 0.15);
+  background: rgba(7, 20, 54, 0.6);
+  color: #fde68a;
+  border-color: rgba(251, 191, 36, 0.3);
 }
 
-/* Các thẻ thuật ngữ (.term-chips) */
+/* Các thẻ tag thuật ngữ (PD, LGD, EAD, PSI...) */
 .tool-gl .term-chips a {
-  background: rgba(255, 255, 255, 0.85);
-  border-color: rgba(11, 33, 77, 0.16);
-  color: #0b214d;
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.25);
+  color: #e0f2fe;
 }
 .tool-gl .term-chips a:hover {
-  background: #0b214d;
+  background: rgba(251, 191, 36, 0.2);
+  border-color: #fbbf24;
   color: #fde68a;
-  border-color: #0b214d;
 }
 
-/* Bảng công thức (.quick) */
+/* Bảng công thức & ngưỡng hay dùng */
 .tool-gl .quick caption {
-  color: #0b214d;
+  color: #94a3b8;
 }
 .tool-gl .quick tr {
-  border-color: rgba(11, 33, 77, 0.12);
+  border-color: rgba(148, 163, 184, 0.16);
 }
 .tool-gl .quick th {
-  color: #0b214d;
+  color: #fbbf24; /* Ký hiệu PSI, IV, Gini... màu vàng ấm nổi bật */
+}
+.tool-gl .quick td {
+  color: #e2e8f0;
 }
 
-/* Nút "Mở từ điển →" ở đáy thẻ */
+/* Nút "Mở từ điển →" đồng bộ với "Mở checklist →" */
 .tool-gl .tool-cta {
-  color: #0b214d;
-  font-weight: 600;
+  color: #fde68a;
 }
 .tool-gl .tool-cta:hover {
-  color: #b45309; /* Vàng hổ phách đậm khi di chuột */
+  color: #fbbf24;
 }
+
 
 
