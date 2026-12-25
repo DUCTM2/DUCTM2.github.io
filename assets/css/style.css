@@ -1002,4 +1002,65 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 .tool-ck .tool-cta:hover {
   color: #fbbf24;
 }
+/* === ĐỒNG BỘ THẺ TỪ ĐIỂN (BÊN PHẢI) THEO TÔNG TUYẾT BĂNG & VÀNG ẤM === */
+.tools .tool-card:not(.tool-ck) {
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #f2f7ff 60%,
+    #eaf3fc 100%
+  );
+  border: 1px solid rgba(11, 33, 77, 0.16);
+  box-shadow: 0 14px 32px rgba(7, 20, 54, 0.08), inset 0 1px 0 #ffffff;
+}
+
+/* Biểu tượng "Aa" góc trên bên trái đồng bộ xanh navy đêm sao & viền vàng nhẹ */
+.tools .tool-card:not(.tool-ck) .tool-ico {
+  background: #0b214d;
+  color: #fde68a;
+  border: 1px solid rgba(251, 191, 36, 0.45);
+}
+
+/* Ô tìm kiếm "Tra nhanh: PSI, SICR..." */
+.tools .tool-card:not(.tool-ck) input,
+.tools .tool-card:not(.tool-ck) .search-box,
+.tools .tool-card:not(.tool-ck) [class*="search"] {
+  background: rgba(255, 255, 255, 0.92);
+  border-color: rgba(11, 33, 77, 0.18);
+}
+
+/* Các thẻ tag thuật ngữ (PD, LGD, EAD, PSI...) */
+.tools .tool-card:not(.tool-ck) .tag,
+.tools .tool-card:not(.tool-ck) [class*="chip"],
+.tools .tool-card:not(.tool-ck) [class*="tag"],
+.tools .tool-card:not(.tool-ck) kbd {
+  background: rgba(11, 33, 77, 0.06);
+  border-color: rgba(11, 33, 77, 0.15);
+  color: #0b214d;
+}
+
+.tools .tool-card:not(.tool-ck) [class*="tag"]:hover,
+.tools .tool-card:not(.tool-ck) [class*="chip"]:hover {
+  background: #0b214d;
+  color: #fde68a;
+  border-color: #0b214d;
+}
+
+/* Tiêu đề phụ "CÔNG THỨC & NGƯỠNG HAY DÙNG" & đường kẻ phân cách */
+.tools .tool-card:not(.tool-ck) table tr,
+.tools .tool-card:not(.tool-ck) dl > *,
+.tools .tool-card:not(.tool-ck) [class*="row"],
+.tools .tool-card:not(.tool-ck) [class*="formula"] {
+  border-color: rgba(11, 33, 77, 0.1);
+}
+
+/* Nút "Mở từ điển →" đồng bộ kiểu dáng và độ nổi với "Mở checklist →" */
+.tools .tool-card:not(.tool-ck) .tool-cta {
+  color: #0b214d;
+  font-weight: 600;
+}
+
+.tools .tool-card:not(.tool-ck) .tool-cta:hover {
+  color: #b45309; /* Vàng hổ phách đậm khi hover trên nền sáng */
+}
 
