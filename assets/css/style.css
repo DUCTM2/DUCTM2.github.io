@@ -98,33 +98,42 @@ kbd{display:inline-block;font-size:11px;font-weight:500;line-height:1;padding:4p
 .btn:hover{text-decoration:none}
 .btn-primary{background:var(--navy);color:#fff}.btn-primary:hover{background:var(--navy2)}
 
-/* === HERO DARK NAVY QUANT STYLE === */
+/* === HERO CHRISTMAS & NEW YEAR 2027 STYLE === */
 .hero {
   position: relative;
-  padding: 72px 0 46px;
-  color: #f8fafc;
-  border-bottom: 1px solid #1e293b;
   overflow: hidden;
-  background-color: #06182c;
-  background-image:
-    radial-gradient(circle at 82% 45%, rgba(13, 148, 136, 0.28) 0%, rgba(6, 24, 44, 0) 52%),
-    radial-gradient(circle at 18% 20%, rgba(30, 58, 138, 0.35) 0%, rgba(6, 24, 44, 0) 48%),
-    repeating-linear-gradient(0deg, transparent 0 39px, rgba(148, 163, 184, 0.06) 39px 40px),
-    repeating-linear-gradient(90deg, transparent 0 39px, rgba(148, 163, 184, 0.06) 39px 40px);
+  color: #f8fafc;
+  /* Đảm bảo giữ nguyên padding cũ của bạn nếu cần, ví dụ: */
+  padding: 4.5rem 0 4rem;
+  background-color: #071330;
+  background-image: url('/assets/img/hero-christmas.png'); /* Đổi thành .jpg nếu file bạn lưu là .jpg */
+  background-size: cover;
+  background-position: center bottom;
+  background-repeat: no-repeat;
 }
 
-/* Hiệu ứng mạng lưới điểm (Data Nodes) & đường cong ROC/biểu đồ mờ góc phải */
+/* Lớp phủ gradient tối nhẹ giúp chữ trắng nổi bật trên nền tuyết Giáng sinh */
 .hero::before {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 0;
   pointer-events: none;
-  opacity: 0.6;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' width='1200' height='460' viewBox='0 0 1200 460'%3E%3Cg stroke='%2338bdf8' stroke-width='0.8' stroke-opacity='0.28' fill='none'%3E%3Cpath d='M820 380 L910 290 L1020 330 L1130 220 L1190 270'/%3E%3Cpath d='M860 440 L960 360 L1060 410 L1160 310'/%3E%3Cpath d='M910 290 L960 360 L1020 330 L1060 410 L1130 220'/%3E%3Cpath d='M760 420 L820 380 L860 440'/%3E%3Cpath d='M480 120 Q560 15 720 12' stroke='%235eead4' stroke-width='1.2' stroke-opacity='0.25'/%3E%3C/g%3E%3Cg fill='%235eead4' fill-opacity='0.45'%3E%3Ccircle cx='820' cy='380' r='3'/%3E%3Ccircle cx='910' cy='290' r='3.5'/%3E%3Ccircle cx='1020' cy='330' r='3'/%3E%3Ccircle cx='1130' cy='220' r='4'/%3E%3Ccircle cx='960' cy='360' r='2.5'/%3E%3Ccircle cx='1060' cy='410' r='3'/%3E%3Ccircle cx='1160' cy='310' r='3.5'/%3E%3C/g%3E%3Cg fill='%2338bdf8' fill-opacity='0.14'%3E%3Crect x='940' y='45' width='10' height='35'/%3E%3Crect x='956' y='30' width='10' height='50'/%3E%3Crect x='972' y='18' width='10' height='62'/%3E%3Crect x='988' y='25' width='10' height='55'/%3E%3Crect x='1004' y='38' width='10' height='42'/%3E%3Crect x='1020' y='52' width='10' height='28'/%3E%3C/g%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: right center;
-  background-size: cover;
+  background: linear-gradient(
+    90deg,
+    rgba(7, 19, 48, 0.80) 0%,
+    rgba(7, 19, 48, 0.45) 55%,
+    rgba(7, 19, 48, 0.25) 100%
+  );
 }
+
+/* Đảm bảo toàn bộ chữ và thẻ bên trong .hero nổi lên trên lớp phủ ::before */
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+
 
 .hero .wrap { position: relative; z-index: 1; }
 
