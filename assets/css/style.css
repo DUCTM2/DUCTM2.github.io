@@ -1002,6 +1002,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 .tool-ck .tool-cta:hover {
   color: #fbbf24;
 }
+
 /* === ĐỒNG BỘ THẺ TỪ ĐIỂN (.tool-gl) SANG TÔNG XANH NAVY TỐI GIỐNG THẺ CHECKLIST === */
 .tool-card.tool-gl {
   background: linear-gradient(
@@ -1079,6 +1080,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 .tool-gl .tool-cta:hover {
   color: #fbbf24;
 }
+
 
 
 
