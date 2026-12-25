@@ -106,7 +106,7 @@ kbd{display:inline-block;font-size:11px;font-weight:500;line-height:1;padding:4p
   /* Đảm bảo giữ nguyên padding cũ của bạn nếu cần, ví dụ: */
   padding: 4.5rem 0 4rem;
   background-color: #071330;
-  background-image: url('/assets/img/hero-christmas.png'); /* Đổi thành .jpg nếu file bạn lưu là .jpg */
+  background-image: url('/assets/img/hero-christmas.jpg'); /* Đổi thành .jpg nếu file bạn lưu là .jpg */
   background-size: cover;
   background-position: center bottom;
   background-repeat: no-repeat;
