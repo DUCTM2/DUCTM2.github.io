@@ -957,4 +957,49 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   border-radius: 999px; background: var(--surface);
   border: 1px solid var(--line2); color: var(--muted); white-space: nowrap;
 }
+/* === ĐỒNG BỘ MÀU THẺ CHECKLIST VỚI HERO CHRISTMAS === */
+.tool-card.tool-ck {
+  background: linear-gradient(
+    145deg,
+    #071436 0%,
+    #0b214d 55%,
+    #09324b 100%
+  );
+  border: 1px solid rgba(251, 191, 36, 0.35); /* Viền vàng ấm đồng bộ dải sáng */
+  box-shadow: 0 14px 32px rgba(7, 20, 54, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Nút dấu tích ✓ ở góc trên bên trái: ánh xanh cực quang */
+.tool-ck .tool-ico {
+  background: rgba(20, 184, 166, 0.2);
+  border: 1px solid rgba(94, 234, 212, 0.4);
+  color: #5eead4;
+}
+
+/* Thanh tiến độ & chữ đếm số mục đã kiểm */
+.tool-ck .ck-meter {
+  background: rgba(255, 255, 255, 0.12);
+}
+.tool-ck .ck-meter > span {
+  background: linear-gradient(90deg, #38bdf8, #fbbf24);
+}
+
+/* Danh sách 01 -> 07: đường kẻ mờ tinh tế và số thứ tự màu vàng ấm */
+.tool-ck .ck-groups li {
+  border-color: rgba(148, 163, 184, 0.16);
+}
+.tool-ck .ck-groups li a:hover {
+  background: rgba(56, 189, 248, 0.1);
+}
+.tool-ck .ck-groups li span.mono {
+  color: #fbbf24; /* Số 01..07 màu vàng lễ hội */
+}
+
+/* Nút "Mở checklist →" ở đáy thẻ */
+.tool-ck .tool-cta {
+  color: #fde68a;
+}
+.tool-ck .tool-cta:hover {
+  color: #fbbf24;
+}
 
