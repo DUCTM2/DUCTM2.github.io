@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Phân tích đơn biến (Univariate Analysis) trong xây dựng Mô hình Thẻ điểm KHCN"
 date: 2026-12-22 15:00:00 +0700
@@ -45,6 +45,8 @@ Chuyển đổi nhóm biến là kỹ thuật ánh xạ một biến liên tục
 Nhìn chung, mục tiêu của chuyển đổi nhóm biến là cân bằng đồng thời ba yếu tố: (i) tối đa hóa Giá trị thông tin (IV) tổng thể của biến; (ii) giảm thiểu số lượng nhóm để xu hướng rủi ro trực quan, dễ giải trình; và (iii) đảm bảo mỗi nhóm chiếm tỷ lệ mẫu tối thiểu theo quy định (thường $\geq 5\%$).
 
 **Minh họa:** Trước khi phân nhóm, đường biểu diễn tỷ lệ vỡ nợ (*Bad Rate*) của biến thô (ví dụ Tỷ lệ sử dụng hạn mức thẻ) thường dao động thất thường tại các điểm dữ liệu lẻ, tạo ra chỉ số IV = 0,30 nhưng tiềm ẩn nguy cơ nhiễu mẫu (*noise*). Sau khi thực hiện chuyển đổi nhóm biến tối ưu, biến mới thể hiện một xu hướng đơn điệu rõ ràng với chỉ số IV = 0,20. Mặc dù IV giảm nhẹ, biến sau phân nhóm phản ánh chính xác bản chất phân hóa rủi ro, loại bỏ nhiễu và phù hợp với lập luận kinh tế kỳ vọng.
+![Biểu đồ so sánh tỷ lệ vỡ nợ Bad Rate trước và sau khi thực hiện Binning]({{'/assets/img/vi-du-binning.png'|relative_url}})
+*Hình 1: So sánh tỷ lệ vỡ nợ (Bad Rate) trước và sau khi thực hiện chuyển đổi nhóm biến (Binning).*
 
 ### 2.1. Các phương pháp phân khoảng sơ bộ
 
