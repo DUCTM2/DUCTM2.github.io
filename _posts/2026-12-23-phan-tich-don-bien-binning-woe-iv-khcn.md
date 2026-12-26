@@ -42,11 +42,12 @@ Chuyển đổi nhóm biến là kỹ thuật ánh xạ một biến liên tục
 2. Làm rõ xu hướng rủi ro giữa biến độc lập với cờ chỉ báo khách hàng tốt/xấu, đồng thời cô lập được nhóm dữ liệu khuyết thiếu (*Missing bin*) hoặc giá trị ngoại lai (*Outliers*).
 3. Gia tăng độ tin cậy thống kê thông qua việc đảm bảo mỗi nhóm đều có quy mô mẫu đủ lớn.
 
-Nhìn chung, mục tiêu của chuyển đổi nhóm biến là cân bằng đồng thời ba yếu tố: (i) tối đa hóa Giá trị thông tin (IV) tổng thể của biến; (ii) giảm thiểu số lượng nhóm để xu hướng rủi ro trực quan, dễ giải trình; và (iii) đảm bảo mỗi nhóm chiếm tỷ lệ mẫu tối thiểu theo quy định (thường $\geq 5\%$).
+Nhìn chung, mục tiêu của chuyển đổi nhóm biến là cân bằng đồng thời ba yếu tố: (i) tối đa hóa Giá trị thông tin (IV) tổng thể của biến; (ii) giảm thiểu số lượng nhóm để xu hướng rủi ro trực quan, dễ giải trình; và (iii) đảm bảo mỗi nhóm chiếm tỷ lệ mẫu tối thiểu theo quy định (thường từ 5% trở lên).
 
-**Minh họa:** Trước khi phân nhóm, đường biểu diễn tỷ lệ vỡ nợ (*Bad Rate*) của biến thô (ví dụ Tỷ lệ sử dụng hạn mức thẻ) thường dao động thất thường tại các điểm dữ liệu lẻ, tạo ra chỉ số IV = 0,30 nhưng tiềm ẩn nguy cơ nhiễu mẫu (*noise*). Sau khi thực hiện chuyển đổi nhóm biến tối ưu, biến mới thể hiện một xu hướng đơn điệu rõ ràng với chỉ số IV = 0,20. Mặc dù IV giảm nhẹ, biến sau phân nhóm phản ánh chính xác bản chất phân hóa rủi ro, loại bỏ nhiễu và phù hợp với lập luận kinh tế kỳ vọng.
 ![Biểu đồ so sánh tỷ lệ vỡ nợ Bad Rate trước và sau khi thực hiện Binning]({{'/assets/img/vi-du-binning.jpg'|relative_url}})
 *Hình 1: So sánh tỷ lệ vỡ nợ (Bad Rate) trước và sau khi thực hiện chuyển đổi nhóm biến (Binning).*
+
+**Minh họa:** Trước khi phân nhóm, đường biểu diễn tỷ lệ vỡ nợ (*Bad Rate*) của biến thô (ví dụ Tỷ lệ sử dụng hạn mức thẻ) thường dao động thất thường tại các điểm dữ liệu lẻ, tạo ra chỉ số IV = 0,30 nhưng tiềm ẩn nguy cơ nhiễu mẫu (*noise*). Sau khi thực hiện chuyển đổi nhóm biến tối ưu, biến mới thể hiện một xu hướng đơn điệu rõ ràng với chỉ số IV = 0,20. Mặc dù IV giảm nhẹ, biến sau phân nhóm phản ánh chính xác bản chất phân hóa rủi ro, loại bỏ nhiễu và phù hợp với lập luận kinh tế kỳ vọng.
 
 ### 2.1. Các phương pháp phân khoảng sơ bộ
 
@@ -56,9 +57,9 @@ Nhìn chung, mục tiêu của chuyển đổi nhóm biến là cân bằng đ�
   1. **Phân khoảng đều nhau** (*Equal-width Binning*): Chia dải giá trị của biến thành các khoảng có độ rộng bằng nhau.
   2. **Phân khoảng theo phân vị đều nhau** (*Equal-frequency / Percentile Binning*): Chia tổng thể mẫu thành các nhóm có số lượng quan sát bằng nhau (ví dụ: 10 nhóm decile, mỗi nhóm chiếm 10% tổng mẫu).
   3. **Phân khoảng tự động dựa trên thuật toán tối ưu hóa** (*Algorithmic / Optimal Binning*), triển khai qua quy trình 3 bước:
-     * **Bước 1:** Tự động chia biến thành $n$ nhóm sơ bộ (ví dụ $n = 20$) theo ngưỡng phân vị (*percentile*).
-     * **Bước 2:** Kiểm tra quy mô từng nhóm. Nếu nhóm nào có tỷ lệ mẫu nhỏ hơn ngưỡng tối thiểu (ví dụ $< 5\%$), thuật toán tự động gộp nhóm đó với nhóm liền kề cho đến khi tất cả các nhóm đều đạt ngưỡng.
-     * **Bước 3:** Tiếp tục gộp các nhóm liền kề có tỷ lệ vỡ nợ tương tự nhau (dựa trên kiểm định thống kê Chi-square hoặc cây quyết định), với điều kiện mức suy giảm IV sau khi gộp không vượt quá ngưỡng cho phép, đồng thời đảm bảo số lượng nhóm cuối cùng luôn $\geq 2$.
+     * **Bước 1:** Tự động chia biến thành n nhóm sơ bộ (ví dụ n = 20) theo ngưỡng phân vị (*percentile*).
+     * **Bước 2:** Kiểm tra quy mô từng nhóm. Nếu nhóm nào có tỷ lệ mẫu nhỏ hơn ngưỡng tối thiểu (ví dụ dưới 5%), thuật toán tự động gộp nhóm đó với nhóm liền kề cho đến khi tất cả các nhóm đều đạt ngưỡng.
+     * **Bước 3:** Tiếp tục gộp các nhóm liền kề có tỷ lệ vỡ nợ tương tự nhau (dựa trên kiểm định thống kê Chi-square hoặc cây quyết định), với điều kiện mức suy giảm IV sau khi gộp không vượt quá ngưỡng cho phép, đồng thời đảm bảo số lượng nhóm cuối cùng luôn ít nhất là 2.
   4. **Phân khoảng dựa trên ngưỡng nghiệp vụ đầu vào** (*Expert-driven / Custom Cut-offs*): Chia nhóm theo các mốc chuẩn sẵn có trong chính sách tín dụng (ví dụ: các mốc độ tuổi 22, 30, 45, 60).
 
 ### 2.2. Bốn tiêu chí rà soát và hiệu chỉnh ngưỡng phân khoảng cùng chuyên gia
@@ -72,28 +73,30 @@ Sau khi có kết quả phân khoảng tự động, đội ngũ phát triển m
 
 ## 3. Chuyển đổi WOE (Weight of Evidence)
 
-Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo $(n-1)$ biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
+Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo (n − 1) biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
 
-Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ $i$:
+Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ i:
 
 $$
-\text{WOE}_i = \ln\left(\frac{g_i / G}{b_i / B}\right) = \ln\left(\frac{\text{Tỷ trọng khách hàng Tốt tại nhóm } i}{\text{Tỷ trọng khách hàng Xấu tại nhóm } i}\right)
+\text{WOE}_i = \ln\left(\frac{g_i/G}{b_i/B}\right)
 $$
 
 Trong đó:
-* $g_i$: Số lượng khách hàng tốt (*Good*) thuộc nhóm $i$.
-* $b_i$: Số lượng khách hàng xấu (*Bad*) thuộc nhóm $i$.
-* $G$: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển ($G = \sum g_i$).
-* $B$: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển ($B = \sum b_i$).
+* $g_i$: Số lượng khách hàng tốt (*Good*) thuộc nhóm i.
+* $b_i$: Số lượng khách hàng xấu (*Bad*) thuộc nhóm i.
+* $G$: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển, $G = \sum g_i$.
+* $B$: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển, $B = \sum b_i$.
+
+Tử số $g_i/G$ là tỷ trọng khách hàng tốt của nhóm i trong toàn mẫu, còn mẫu số $b_i/B$ là tỷ trọng khách hàng xấu của nhóm i trong toàn mẫu.
 
 **Diễn giải giá trị WOE:**
-* $\text{WOE}_i > 0$: Tỷ lệ khách hàng tốt tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
-* $\text{WOE}_i < 0$: Tỷ lệ khách hàng xấu tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
-* $\text{WOE}_i = 0$: Mức rủi ro của nhóm $i$ tương đương mức trung bình chung của toàn danh mục.
+* WOE_i dương: Tỷ lệ khách hàng tốt tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
+* WOE_i âm: Tỷ lệ khách hàng xấu tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
+* WOE_i bằng 0: Mức rủi ro của nhóm i tương đương mức trung bình chung của toàn danh mục.
 
 **Bảng 2: Ví dụ minh họa tính toán WOE cho biến "Tuổi của khách hàng tại thời điểm quan sát"** (Giả định G = 9.000 khách hàng tốt và B = 1.000 khách hàng xấu)
 
-| Nhóm độ tuổi | Số KH Tốt ($g_i$) | Số KH Xấu ($b_i$) | Tỷ trọng KH Tốt ($g_i / G$) | Tỷ trọng KH Xấu ($b_i / B$) | Giá trị $\text{WOE}_i$ |
+| Nhóm độ tuổi | Số KH Tốt (g_i) | Số KH Xấu (b_i) | Tỷ trọng KH Tốt (g_i/G) | Tỷ trọng KH Xấu (b_i/B) | Giá trị WOE_i |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | Dưới 25 tuổi | 1.350 | 250 | 15,00% | 25,00% | -0,5108 |
 | Từ 25 đến dưới 35 tuổi | 3.150 | 400 | 35,00% | 40,00% | -0,1335 |
@@ -106,7 +109,7 @@ Trong đó:
 
 ## 4. Giá trị thông tin (Information Value – IV)
 
-Nếu WOE đo lường khả năng phân biệt rủi ro của từng nhóm riêng lẻ bên trong một biến, thì **Giá trị thông tin** (*Information Value – IV*) là thước đo tổng hợp đánh giá sức mạnh dự báo của cả biến độc lập đối với biến mục tiêu Tốt/Xấu. Bắt nguồn từ Lý thuyết thông tin (*Information Theory*), IV được tính bằng tổng tích số giữa chênh lệch tỷ trọng Tốt/Xấu và giá trị WOE qua tất cả $n$ nhóm của biến:
+Nếu WOE đo lường khả năng phân biệt rủi ro của từng nhóm riêng lẻ bên trong một biến, thì **Giá trị thông tin** (*Information Value – IV*) là thước đo tổng hợp đánh giá sức mạnh dự báo của cả biến độc lập đối với biến mục tiêu Tốt/Xấu. Bắt nguồn từ Lý thuyết thông tin (*Information Theory*), IV được tính bằng tổng tích số giữa chênh lệch tỷ trọng Tốt/Xấu và giá trị WOE qua tất cả n nhóm của biến:
 
 $$
 \text{IV} = \sum_{i=1}^{n} \left(\frac{g_i}{G} - \frac{b_i}{B}\right) \times \text{WOE}_i
@@ -114,7 +117,7 @@ $$
 
 **Bảng 3: Ví dụ minh họa tính toán IV cho biến "Số lượng TCTD đang có quan hệ dư nợ tại thời điểm quan sát"** (Giả định G = 9.000, B = 1.000)
 
-| Nhóm số lượng TCTD | $g_i$ | $b_i$ | $\frac{g_i}{G} - \frac{b_i}{B}$ (1) | $\text{WOE}_i$ (2) | Thành phần IV (1) × (2) |
+| Nhóm số lượng TCTD | Số KH Tốt (g_i) | Số KH Xấu (b_i) | Chênh lệch tỷ trọng (g_i/G − b_i/B) (1) | Giá trị WOE_i (2) | Thành phần IV (1) × (2) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | 0 – 1 TCTD | 4.500 | 250 | 0,50 − 0,25 = +0,25 | +0,6931 | 0,1733 |
 | 2 TCTD | 2.700 | 300 | 0,30 − 0,30 = 0,00 | 0,0000 | 0,0000 |
@@ -142,7 +145,7 @@ Kết thúc giai đoạn phân tích đơn biến, từng biến trong Long-list
 
 | STT | Tiêu chí đánh giá | Ngưỡng chấp nhận | Các trường hợp ngoại lệ và nguyên tắc xử lý |
 | :---: | :--- | :---: | :--- |
-| **1** | Tỷ lệ nhập liệu sai | < 5% | • Chỉ áp dụng đối với các biến nội bộ thu thập thủ công.%%BR%%• Với biến trọng yếu được chuyên gia phê duyệt, có thể đưa vào phân tích đơn biến kể cả khi tỷ lệ nhập sai > 5% (sau khi đã xử lý làm sạch). |
+| **1** | Tỷ lệ nhập liệu sai | < 5% | • Chỉ áp dụng đối với các biến nội bộ thu thập thủ công.%%BR%%• Với biến trọng yếu được chuyên gia phê duyệt, có thể đưa vào phân tích đơn biến kể cả khi tỷ lệ nhập sai trên 5% (sau khi đã xử lý làm sạch). |
 | **2** | Tỷ lệ không lô-gic | < 5% | • Đối với một số biến quan trọng có tỷ lệ không lô-gic xấp xỉ ngưỡng 5%, có thể cân nhắc đưa vào Short-list kèm ghi chú giám sát chất lượng dữ liệu. |
 | **3** | Tỷ lệ rỗng (*Missing Rate*) | < 25% | • Với biến quan trọng có tỷ lệ rỗng xấp xỉ 25% (hoặc các biến CIC mang bản chất đặc thù như "Chưa từng phát sinh thẻ tín dụng"), có thể cân nhắc giữ lại nếu nhóm Missing bin thể hiện khả năng phân biệt rủi ro rõ rệt. |
 | **4** | Tỷ lệ mẫu tối thiểu theo từng nhóm | ≥ 5% | • Một số biến đặc thù có tỷ lệ mẫu tại nhóm rủi ro cao dưới 5% phản ánh đúng thực tế danh mục vẫn được chấp nhận. Ví dụ: biến Nhóm nợ cao nhất của thẻ tín dụng trong 12 tháng qua có tỷ lệ khách hàng thuộc nhóm 3, 4, 5 dưới 5% là hoàn toàn hợp lý. |
