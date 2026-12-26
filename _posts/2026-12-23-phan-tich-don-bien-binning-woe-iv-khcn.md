@@ -96,7 +96,6 @@ Tử số $\frac{g_i}{G}$ là tỷ trọng khách hàng tốt của nhóm $i$ tr
 * $\text{WOE}_i < 0$ (âm): Tỷ lệ khách hàng xấu tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
 * $\text{WOE}_i = 0$ (bằng 0): Mức rủi ro của nhóm $i$ tương đương mức trung bình chung của toàn danh mục.
 
-
 **Bảng 2: Ví dụ minh họa tính toán WOE cho biến "Tuổi của khách hàng tại thời điểm quan sát"** (Giả định G = 9.000 khách hàng tốt và B = 1.000 khách hàng xấu)
 
 | Nhóm độ tuổi | Số KH Tốt (g_i) | Số KH Xấu (b_i) | Tỷ trọng KH Tốt (g_i/G) | Tỷ trọng KH Xấu (b_i/B) | Giá trị WOE_i |
@@ -117,6 +116,7 @@ Nếu WOE đo lường khả năng phân biệt rủi ro của từng nhóm riê
 $$
 \text{IV} = \sum_{i=1}^{n} \left(\frac{g_i}{G} - \frac{b_i}{B}\right) \times \text{WOE}_i
 $$
+
 
 **Bảng 3: Ví dụ minh họa tính toán IV cho biến "Số lượng TCTD đang có quan hệ dư nợ tại thời điểm quan sát"** (Giả định G = 9.000, B = 1.000)
 
