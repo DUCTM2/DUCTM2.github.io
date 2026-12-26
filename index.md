@@ -29,7 +29,7 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
 <li><span class="lb lb-2">L2</span><span>Kiểm định độc lập (Validation), giám sát PSI &amp; khung MRM</span></li>
 <li><span class="lb lb-3">L3</span><span>Kiểm toán nội bộ, đánh giá tuân thủ &amp; chất lượng dữ liệu</span></li>
 </ul>
-<div class="hp-foot">Chuẩn tham chiếu: <code>Basel II/III</code> · <code>IFRS 9</code> · <code>TT 83</code> · <code>SR 26-2</code></div>
+<div class="hp-foot">Chuẩn tham chiếu: <code>Basel III</code> · <code>IFRS 9</code> · <code>TT 83</code> · <code>SR 26-2</code></div>
 </aside>
 </div>
 
