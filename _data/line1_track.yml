@@ -45,7 +45,7 @@
   
 - step: "10"
   title: "Phân tích đơn biến cho Mô hình KHCN (Univariate Analysis): Knock-out, Binning, WOE và IV"
-  url: "/bai-viet/Phan-tich-don-bien-binning-woe-iv-khcn/"
+  url: "/bai-viet/Phan-tich-don-bien-univariate-analysis-khcn/"
   status: "published"
   
 - step: "10.1"
