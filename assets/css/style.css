@@ -1108,5 +1108,65 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   border: 1px solid rgba(125, 211, 252, 0.28) !important;
 }
 
+ /* ==========================================================================
+   HIỆU ỨNG KÍNH MỜ TỐI CHO 3 THẺ TUYẾN PHÒNG THỦ (.line-card: L1, L2, L3)
+   ========================================================================== */
+.hero .line-card {
+  background: rgba(7, 20, 54, 0.38) !important; /* Nền tối xuyên thấu nhẹ lộ cảnh tuyết & cây thông */
+  backdrop-filter: blur(5px) !important;         /* Độ mờ kính vừa phải, không che mất họa tiết */
+  -webkit-backdrop-filter: blur(5px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.18) !important;
+  box-shadow: 0 8px 24px rgba(4, 12, 34, 0.25) !important;
+  transition: all 0.25s ease;
+}
+
+/* Hiệu ứng nổi nhẹ & sáng viền vàng khi di chuột qua từng thẻ */
+.hero .line-card:hover {
+  background: rgba(7, 20, 54, 0.62) !important;
+  border-color: rgba(251, 191, 36, 0.5) !important;
+  transform: translateY(-2px);
+}
+
+/* 1. Giữ màu đặc trưng nổi bật cho chữ L1, L2, L3 (.lc-code) */
+.hero .lc-1 .lc-code {
+  color: #60a5fa !important; /* Xanh trời sáng cho L1 */
+}
+.hero .lc-2 .lc-code {
+  color: #2dd4bf !important; /* Xanh ngọc cực quang cho L2 */
+}
+.hero .lc-3 .lc-code {
+  color: #fbbf24 !important; /* Vàng ấm lễ hội cho L3 */
+}
+
+/* 2. Số lượng bài viết góc trên bên phải ("21 bài", "22 bài"...) */
+.hero .line-card .lc-count {
+  color: #94a3b8 !important;
+}
+
+/* 3. Tiêu đề tiếng Anh ("Build & Operate", "Validate & Govern", "Audit & Assure") */
+.hero .line-card .lc-en {
+  color: #ffffff !important;
+  text-shadow: 0 1px 4px rgba(5, 15, 40, 0.8);
+}
+
+/* 4. Dòng phụ tiếng Việt ("Tuyến 1 · Phát triển & Vận hành"...) */
+.hero .line-card .lc-vi {
+  color: #7dd3fc !important; /* Xanh băng nhẹ đồng bộ tông Giáng sinh */
+}
+
+/* 5. Đoạn mô tả ngắn bên dưới (.lc-desc) */
+.hero .line-card .lc-desc {
+  color: #e2e8f0 !important;
+  text-shadow: 0 1px 3px rgba(5, 15, 40, 0.85);
+}
+
+/* 6. Nút "Lọc góc nhìn này →" ở đáy thẻ (.lc-cta) */
+.hero .line-card .lc-cta {
+  color: #cbd5e1 !important;
+}
+.hero .line-card:hover .lc-cta {
+  color: #fde68a !important; /* Chuyển ánh vàng khi di chuột */
+}
+
 
 
