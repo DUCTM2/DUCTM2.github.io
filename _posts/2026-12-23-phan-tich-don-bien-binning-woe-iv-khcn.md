@@ -47,7 +47,7 @@ Nhìn chung, mục tiêu của chuyển đổi nhóm biến là cân bằng đ�
 ![Biểu đồ so sánh tỷ lệ vỡ nợ Bad Rate trước và sau khi thực hiện Binning]({{'/assets/img/vi-du-binning.jpg'|relative_url}})
 *Hình 1: So sánh tỷ lệ vỡ nợ (Bad Rate) trước và sau khi thực hiện chuyển đổi nhóm biến (Binning).*
 
-**Minh họa:** Trước khi phân nhóm, đường biểu diễn tỷ lệ vỡ nợ (*Bad Rate*) của biến thô (ví dụ Tỷ lệ sử dụng hạn mức thẻ) thường dao động thất thường tại các điểm dữ liệu lẻ, tạo ra chỉ số IV = 0,30 nhưng tiềm ẩn nguy cơ nhiễu mẫu (*noise*). Sau khi thực hiện chuyển đổi nhóm biến tối ưu, biến mới thể hiện một xu hướng đơn điệu rõ ràng với chỉ số IV = 0,20. Mặc dù IV giảm nhẹ, biến sau phân nhóm phản ánh chính xác bản chất phân hóa rủi ro, loại bỏ nhiễu và phù hợp với lập luận kinh tế kỳ vọng.
+**Giải thích hình minh họa:**: So sánh biến Tỷ lệ sử dụng hạn mức thẻ trước và sau khi Binning. Ở dạng biến thô, đường Bad Rate biến động thất thường do nhiễu mẫu (noise) với chỉ số IV = 0.337 thiếu ổn định. Sau khi phân nhóm tối ưu, biến thiết lập xu hướng đơn điệu rõ rệt và đạt IV = 0.34 — vừa bảo toàn trọn vẹn sức mạnh phân biệt rủi ro, vừa loại bỏ nhiễu ngẫu nhiên và khớp với lập luận kinh tế kỳ vọng.
 
 ### 2.1. Các phương pháp phân khoảng sơ bộ
 
