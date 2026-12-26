@@ -1168,5 +1168,51 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   color: #fde68a !important; /* Chuyển ánh vàng khi di chuột */
 }
 
+/* Tinh chỉnh riêng tiêu đề khu vực Tài nguyên thực hành */
+#tai-nguyen .sec-head {
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+/* 1. Đường kẻ ngang màu xanh ngọc trước dòng Eyebrow */
+#tai-nguyen .sec-head .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #0d9488;
+  margin-bottom: 0.625rem;
+}
+
+#tai-nguyen .sec-head .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 28px;
+  height: 2px;
+  background-color: #14b8a6;
+  border-radius: 2px;
+}
+
+/* 2. Tiêu đề chính sắc nét, sạch sẽ */
+#tai-nguyen .sec-head h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: clamp(1.625rem, 2.5vw, 2.125rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #0f172a;
+}
+
+/* 3. Đoạn mô tả bên dưới */
+#tai-nguyen .sec-head p:not(.eyebrow) {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #475569;
+  max-width: 65ch;
+}
 
 
