@@ -90,11 +90,6 @@ Trong đó:
 Tử số $g_i/G$ là tỷ trọng khách hàng tốt của nhóm i trong toàn mẫu, còn mẫu số $b_i/B$ là tỷ trọng khách hàng xấu của nhóm i trong toàn mẫu.
 
 **Diễn giải giá trị WOE:**
-* WOE_i dương: Tỷ lệ khách hàng tốt tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
-* WOE_i âm: Tỷ lệ khách hàng xấu tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
-* WOE_i bằng 0: Mức rủi ro của nhóm i tương đương mức trung bình chung của toàn danh mục.
-
-**Diễn giải giá trị WOE:**
 
 * $\text{WOE}_i > 0$ (dương): Tỷ lệ khách hàng tốt tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
 * $\text{WOE}_i < 0$ (âm): Tỷ lệ khách hàng xấu tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
