@@ -42,7 +42,12 @@
   title: "Làm sạch và đảm bảo chất lượng dữ liệu KHCN (Data Cleansing & Quality Assurance): Khung 5 bước"
   url: "/bai-viet/Lam-sach-va-dam-bao-chat-luong-du-lieu-khcn/"
   status: "published"
-
+  
+- step: "10"
+  title: "Phân tích đơn biến cho Mô hình KHCN (Univariate Analysis): Knock-out, Binning, WOE và IV"
+  url: "/bai-viet/Phan-tich-don-bien-binning-woe-iv-khcn/"
+  status: "published"
+  
 - step: "10.1"
   title: "A-Score KHCN (Logistic) — Phần 1: Mô hình Thẻ tín dụng"
   url: ""
