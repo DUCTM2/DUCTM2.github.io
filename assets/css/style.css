@@ -1081,6 +1081,32 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   color: #fbbf24;
 }
 
+/* === LÀM TRONG SUỐT NHẸ KHUNG .hero-panel ĐỂ LỘ BÔNG TUYẾT PHA LÊ === */
+.hero-panel {
+  background: rgba(7, 20, 54, 0.28) !important; /* Nền tối rất mỏng (28%) để nhìn xuyên rõ bông tuyết */
+  backdrop-filter: blur(2px) !important;         /* Độ nhòe nhẹ để giữ rõ đường nét pha lê phía sau */
+  -webkit-backdrop-filter: blur(2px) !important;
+  border: 1px solid rgba(251, 191, 36, 0.35) !important; /* Viền ánh vàng nhẹ đồng bộ dải sáng */
+  box-shadow: 0 8px 28px rgba(4, 12, 34, 0.22) !important;
+}
+
+/* Đổ bóng chữ nhẹ giúp nội dung L1, L2, L3 luôn rõ nét trên nền tuyết sáng */
+.hero-panel .hp-head,
+.hero-panel .hp-list span:not(.lb),
+.hero-panel .hp-foot {
+  text-shadow: 0 1px 5px rgba(5, 15, 40, 0.9);
+}
+
+/* Tinh chỉnh các thẻ code (Basel III, IFRS 9...) và đường kẻ chia trên/dưới cho thanh thoát */
+.hero-panel .hp-head,
+.hero-panel .hp-foot {
+  border-color: rgba(255, 255, 255, 0.16) !important;
+}
+
+.hero-panel code {
+  background: rgba(7, 20, 54, 0.55) !important;
+  border: 1px solid rgba(125, 211, 252, 0.28) !important;
+}
 
 
 
