@@ -73,22 +73,26 @@ Sau khi có kết quả phân khoảng tự động, đội ngũ phát triển m
 
 ## 3. Chuyển đổi WOE (Weight of Evidence)
 
-Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo $(n - 1)$ biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
+Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo (n − 1) biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
 
-Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ $i$:
+Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ i:
 
 $$
-\text{WOE}_i = \ln\left(\frac{g_i / G}{b_i / B}\right)
+\text{WOE}_i = \ln\left(\frac{g_i/G}{b_i/B}\right)
 $$
 
 Trong đó:
+* $g_i$: Số lượng khách hàng tốt (*Good*) thuộc nhóm i.
+* $b_i$: Số lượng khách hàng xấu (*Bad*) thuộc nhóm i.
+* $G$: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển, $G = \sum g_i$.
+* $B$: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển, $B = \sum b_i$.
 
-* $g_i$: Số lượng khách hàng tốt (*Good*) thuộc nhóm $i$.
-* $b_i$: Số lượng khách hàng xấu (*Bad*) thuộc nhóm $i$.
-* $G$: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển ($G = \sum g_i$).
-* $B$: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển ($B = \sum b_i$).
+Tử số $g_i/G$ là tỷ trọng khách hàng tốt của nhóm i trong toàn mẫu, còn mẫu số $b_i/B$ là tỷ trọng khách hàng xấu của nhóm i trong toàn mẫu.
 
-Tử số $\frac{g_i}{G}$ là tỷ trọng khách hàng tốt của nhóm $i$ trong toàn mẫu, còn mẫu số $\frac{b_i}{B}$ là tỷ trọng khách hàng xấu của nhóm $i$ trong toàn mẫu.
+**Diễn giải giá trị WOE:**
+* WOE_i dương: Tỷ lệ khách hàng tốt tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
+* WOE_i âm: Tỷ lệ khách hàng xấu tại nhóm i cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
+* WOE_i bằng 0: Mức rủi ro của nhóm i tương đương mức trung bình chung của toàn danh mục.
 
 **Diễn giải giá trị WOE:**
 
