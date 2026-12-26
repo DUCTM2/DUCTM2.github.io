@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Phân tích đơn biến (Univariate Analysis) trong xây dựng Mô hình Thẻ điểm KHCN"
-date: 2026-12-22 15:00:00 +0700
+date: 2026-12-23 15:00:00 +0700
 permalink: /bai-viet/Phan-tich-don-bien-univariate-analysis-khcn/
 description: "Quy trình phân tích đơn biến cho Mô hình Thẻ điểm KHCN gồm biến loại trực tiếp (Knock-out), chuyển đổi nhóm biến (Binning), trọng số bằng chứng (WOE), giá trị thông tin (IV) và bộ 06 tiêu chí sàng lọc chốt Short-list theo Khoản 2a, 2c, 2d Điều 27 Thông tư 83/2025/TT-NHNN và chuẩn mực SR 26-2."
 categories: [Credit Risk, Univariate Analysis]
