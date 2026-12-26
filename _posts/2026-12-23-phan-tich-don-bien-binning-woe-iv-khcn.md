@@ -73,28 +73,26 @@ Sau khi có kết quả phân khoảng tự động, đội ngũ phát triển m
 
 ## 3. Chuyển đổi WOE (Weight of Evidence)
 
-Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo $(n - 1)$ biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
+Mô hình hồi quy Logistic chuẩn không thể xử lý trực tiếp các biến phân loại hoặc biến đã phân nhóm dưới dạng nhãn thứ bậc. Thay vì tạo *(n − 1)* biến giả nhị phân (*Dummy Variables*) làm phình số lượng tham số và gây đa cộng tuyến, thông lệ ngành áp dụng phương pháp **Chuyển đổi Trọng số bằng chứng** (*Weight of Evidence – WOE*).
 
-Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ $i$:
+Phương pháp WOE giúp chuẩn hóa mọi biến về cùng một đơn vị đo lường tuyến tính với log-odds của xác suất vỡ nợ, xử lý mượt mà nhóm dữ liệu thiếu (*Missing bin*) và phản ánh trực diện sức mạnh phân biệt rủi ro của từng nhóm. Công thức tính WOE cho nhóm thứ *i*:
 
-$$
-\text{WOE}_i = \ln\left(\frac{g_i / G}{b_i / B}\right)
-$$
+> **WOE<sub>i</sub> = ln [ (g<sub>i</sub> / G) / (b<sub>i</sub> / B) ]**
 
 Trong đó:
 
-* $g_i$: Số lượng khách hàng tốt (*Good*) thuộc nhóm $i$.
-* $b_i$: Số lượng khách hàng xấu (*Bad*) thuộc nhóm $i$.
-* $G$: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển ($G = \sum g_i$).
-* $B$: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển ($B = \sum b_i$).
+* **g<sub>i</sub>**: Số lượng khách hàng tốt (*Good*) thuộc nhóm *i*.
+* **b<sub>i</sub>**: Số lượng khách hàng xấu (*Bad*) thuộc nhóm *i*.
+* **G**: Tổng số khách hàng tốt trong toàn bộ mẫu phát triển (G = ∑ g<sub>i</sub>).
+* **B**: Tổng số khách hàng xấu trong toàn bộ mẫu phát triển (B = ∑ b<sub>i</sub>).
 
-Tử số $\frac{g_i}{G}$ là tỷ trọng khách hàng tốt của nhóm $i$ trong toàn mẫu, còn mẫu số $\frac{b_i}{B}$ là tỷ trọng khách hàng xấu của nhóm $i$ trong toàn mẫu.
+Tử số **g<sub>i</sub> / G** là tỷ trọng khách hàng tốt của nhóm *i* trong toàn mẫu, còn mẫu số **b<sub>i</sub> / B** là tỷ trọng khách hàng xấu của nhóm *i* trong toàn mẫu.
 
 **Diễn giải giá trị WOE:**
 
-* $\text{WOE}_i > 0$ (dương): Tỷ lệ khách hàng tốt tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
-* $\text{WOE}_i < 0$ (âm): Tỷ lệ khách hàng xấu tại nhóm $i$ cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
-* $\text{WOE}_i = 0$ (bằng 0): Mức rủi ro của nhóm $i$ tương đương mức trung bình chung của toàn danh mục.
+* **WOE<sub>i</sub> > 0** (dương): Tỷ lệ khách hàng tốt tại nhóm *i* cao hơn mức trung bình toàn danh mục (rủi ro thấp hơn trung bình).
+* **WOE<sub>i</sub> < 0** (âm): Tỷ lệ khách hàng xấu tại nhóm *i* cao hơn mức trung bình toàn danh mục (rủi ro cao hơn trung bình).
+* **WOE<sub>i</sub> = 0** (bằng 0): Mức rủi ro của nhóm *i* tương đương mức trung bình chung của toàn danh mục.
 
 **Bảng 2: Ví dụ minh họa tính toán WOE cho biến "Tuổi của khách hàng tại thời điểm quan sát"** (Giả định G = 9.000 khách hàng tốt và B = 1.000 khách hàng xấu)
 
@@ -113,9 +111,7 @@ Tử số $\frac{g_i}{G}$ là tỷ trọng khách hàng tốt của nhóm $i$ tr
 
 Nếu WOE đo lường khả năng phân biệt rủi ro của từng nhóm riêng lẻ bên trong một biến, thì **Giá trị thông tin** (*Information Value – IV*) là thước đo tổng hợp đánh giá sức mạnh dự báo của cả biến độc lập đối với biến mục tiêu Tốt/Xấu. Bắt nguồn từ Lý thuyết thông tin (*Information Theory*), IV được tính bằng tổng tích số giữa chênh lệch tỷ trọng Tốt/Xấu và giá trị WOE qua tất cả $n$ nhóm của biến:
 
-$$
-\text{IV} = \sum_{i=1}^{n} \left(\frac{g_i}{G} - \frac{b_i}{B}\right) \times \text{WOE}_i
-$$
+> **IV = ∑ [ (g<sub>i</sub> / G − b<sub>i</sub> / B) × WOE<sub>i</sub> ]** *(tính tổng từ i = 1 đến n)*
 
 
 **Bảng 3: Ví dụ minh họa tính toán IV cho biến "Số lượng TCTD đang có quan hệ dư nợ tại thời điểm quan sát"** (Giả định G = 9.000, B = 1.000)
