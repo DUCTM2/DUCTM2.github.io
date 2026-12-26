@@ -1168,13 +1168,19 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   color: #fde68a !important; /* Chuyển ánh vàng khi di chuột */
 }
 
-/* Áp dụng đồng bộ cho toàn bộ tiêu đề các section */
-.sec .sec-head {
+/* ==========================================================================
+   ĐỒNG BỘ TIÊU ĐỀ CÁC SECTION (Tài nguyên, Lộ trình Line 1, Thư viện)
+   ========================================================================== */
+
+/* Giữ khoảng cách chuẩn cho 2 phần đầu (không đụng vào phần Thư viện có nút lọc) */
+#tai-nguyen .sec-head,
+#line1-build .sec-head {
   margin-bottom: 2rem;
   text-align: left;
 }
 
-.sec .sec-head .eyebrow {
+/* 1. Đường kẻ ngang màu xanh ngọc trước dòng Eyebrow cho TẤT CẢ các section */
+.sec .eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -1183,10 +1189,10 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: #0d9488;
-  margin-bottom: 0.625rem;
+  margin-bottom: 0.5rem;
 }
 
-.sec .sec-head .eyebrow::before {
+.sec .eyebrow::before {
   content: "";
   display: inline-block;
   width: 28px;
@@ -1195,22 +1201,27 @@ description: Ghi chép thực chiến về xây dựng, giám sát và kiểm đ
   border-radius: 2px;
 }
 
-.sec .sec-head h2 {
+/* 2. Tiêu đề chính sắc nét, đồng nhất kích thước & độ đậm */
+.sec h2 {
   margin: 0 0 0.5rem 0;
   font-size: clamp(1.625rem, 2.5vw, 2.125rem);
   font-weight: 800;
   line-height: 1.25;
   letter-spacing: -0.025em;
   color: #0f172a;
+  text-wrap: balance;
 }
 
-.sec .sec-head p:not(.eyebrow) {
+/* 3. Đoạn mô tả bên dưới tiêu đề */
+#tai-nguyen .sec-head p:not(.eyebrow),
+#line1-build .sec-head p:not(.eyebrow) {
   margin: 0;
   font-size: 1rem;
   line-height: 1.6;
   color: #475569;
   max-width: 68ch;
 }
+
 
 
 
