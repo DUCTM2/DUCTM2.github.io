@@ -95,9 +95,16 @@ Khung dữ liệu cần phủ đủ các mảng lõi: thông tin khách hàng, t
 
 Theo kinh nghiệm của tôi, ba nhóm dễ gây nhầm lẫn nhất khi nối bảng là CIC, tài sản bảo đảm và khách hàng liên quan, vì đây là nơi dày đặc quan hệ 1 – n (một tài sản bảo đảm cho nhiều khoản vay hoặc ngược lại) và quan hệ n – n (một khách hàng có nhiều bản tin CIC và nhiều khoản vay ở nhiều TCTD khác nhau).
 
-## 5. Một bài học xương máu ngoài kỹ thuật
+## 5. Bài học lớn nhất ngoài kỹ thuật: Chuyển đổi từ nhận thức đến hành động
 
-Risk Datamart là nền móng cho quản trị rủi ro hiện đại và là điều kiện tối thiểu để đáp ứng dữ liệu theo Thông tư 83/2025/TT-NHNN. Đi kèm với nó, mặt bằng kỹ năng của đội rủi ro cũng phải nâng lên tương xứng: hiểu cấu trúc dữ liệu và tự tay khai thác được bằng SQL, Oracle hay Tableau thay vì chỉ chờ file excel xuất sẵn. Đội ngũ low-tech này khá đông, để nâng tầm học hỏi thêm cái mới là việc khó, bất khả thi với nhiều người.
+**Risk Datamart** là bệ phóng cho quản trị rủi ro hiện đại và là mảnh ghép cốt lõi để đáp ứng yêu cầu dữ liệu theo **Thông tư 83/2025/TT-NHNN**. Hạ tầng công nghệ hiện đại cũng mở ra cơ hội để đội ngũ rủi ro nâng tầm kỹ năng: hiểu sâu kiến trúc dữ liệu và chủ động khai thác bằng **SQL**, **Oracle** hay **Tableau** thay vì phụ thuộc vào các tệp Excel xuất sẵn.
 
-Bài học xương máu nhất với tôi lại không nằm ở những vướng mắc kỹ thuật mà nằm ở vấn đề con người. Kinh nghiệm cho các bạn là hãy thông suốt tư tưởng và nhận được sự đồng lòng thật sự từ ban lãnh đạo lẫn các trưởng nhóm/lãnh đạo các phòng trong Khối trước khi bấm nút triển khai. Nếu người quyết định chưa hiểu mình đang xây cái gì và đội ngũ kế cận chưa đủ năng lực vận hành thì khi đó họ có rất nhiều lý do để trì hoàn sự thay đổi. Một khi đã không muốn thì dù kho dữ liệu có hoàn thành đúng hạn, chất lượng tốt đến đâu vẫn dễ bị nhìn nhận như một thất bại trong mắt những người có tiếng nói quan trọng. Hệ thống vẫn nằm đó — ai hiểu sẽ rất thích dùng — theo thời gian kết quả của dự án càng chứng minh tính thiết thực, cũng mất vài năm nhưng người làm dự án thì không chờ được ngày mà mọi người hiểu và ghi nhận.
-```
+Hành trình chuyển đổi từ *"thủ công"* sang *"làm chủ dữ liệu"* chưa bao giờ dễ dàng với số đông, nhưng đây chính là bước đệm cần thiết để mỗi cá nhân gia tăng giá trị nghề nghiệp trong giai đoạn mới.
+
+Nhìn lại chặng đường đã qua, bài học tâm đắc nhất của tôi lại không nằm ở những dòng code hay kiến trúc bảng, mà ở **sự kết nối con người**.
+
+> **L1 · Thực thi:** Để dự án đi nhanh và bền vững, điều tiên quyết là khơi thông tư tưởng và tạo được sự đồng thuận thực chất từ Ban lãnh đạo đến các trưởng nhóm trong Khối trước khi bấm nút triển khai.
+{: .callout .l1}
+
+Khi tất cả cùng chung một bức tranh mục tiêu và được hỗ trợ đào tạo bài bản để làm chủ công cụ, mọi rào cản tâm lý sẽ dần được tháo gỡ. Một kho dữ liệu được xây dựng tâm huyết và chuẩn xác luôn có sức sống riêng — càng đi vào vận hành, giá trị thực tiễn càng lan tỏa, giúp những người biết nắm bắt công nghệ gặt hái được nhiều thành quả xứng đáng.
+
