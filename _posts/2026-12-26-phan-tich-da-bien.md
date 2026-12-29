@@ -17,12 +17,9 @@ toc: true
 toc_sticky: true
 mathjax: true
 ---
-
 Nếu phân tích đơn biến (*Univariate Analysis*) giúp sàng lọc từng nhân tố độc lập về mặt thống kê, thì **phân tích đa biến (*Multivariate Analysis*)** là bước quyết định cấu trúc toán học của mô hình xếp hạng tín dụng Khách hàng cá nhân (KHCN). Ở giai đoạn này, các biến được đặt trong mối tương tác đồng thời nhằm tối ưu khả năng phân tách rủi ro, xác lập tỷ trọng điểm số và bảo đảm tính giải thích được theo chuẩn mực giám sát hiện hành.
 
 Đặc biệt, khi **Thông tư 83/2025/TT-NHNN** của Ngân hàng Nhà nước (hiệu lực từ 01/07/2026) lần đầu thiết lập khuôn khổ pháp lý toàn diện về Quản lý rủi ro mô hình (*Model Risk Management - MRM*), tiệm cận chuẩn mực quốc tế như **SR 26-2** của Cục Dự trữ Liên bang Mỹ (Fed; văn bản này được xem là cập nhật và thay thế chuẩn mực SR 11-7 trước đây), quy trình phân tích đa biến cho thẻ điểm KHCN không còn chỉ là bài toán tối ưu thống kê. Nó phải gắn chặt với tính minh bạch, phân cấp rủi ro mô hình và kiểm định độc lập theo ba tuyến bảo vệ.
-
----
 
 ## 1. Phân tích Tương quan và Kiểm soát Đa cộng tuyến (Multicollinearity)
 
@@ -61,8 +58,6 @@ Khi hai biến thực sự trùng lặp thông tin, việc giữ biến nào c�
 > **Góc độ tuân thủ Điều 27 Thông tư 83/2025/TT-NHNN:** Theo Điều 27 về hệ thống xếp hạng tín dụng nội bộ, các tiêu chí đánh giá khả năng trả nợ phải bao quát cả yếu tố nội tại lẫn tác động từ môi trường kinh doanh, đồng thời vận hành thông suốt trên hạ tầng công nghệ thông tin của ngân hàng. Vì vậy, ở bước chọn biến theo tương quan, nhà xây dựng mô hình nên ưu tiên các biến có thể trích xuất tự động, theo thời gian thực từ hệ thống phê duyệt, thay vì các biến chỉ tồn tại trên hồ sơ giấy.
 {: .notice--warning}
 
----
-
 ## 2. Mô hình Hồi quy Logistic và Chuẩn hóa Tỷ trọng
 
 Trong phân khúc KHCN, dù các thuật toán học máy được nghiên cứu rộng rãi, **hồi quy Logistic** vẫn giữ vị thế tiêu chuẩn tại các ngân hàng thương mại. Lý do là mô hình tuyến tính trên thang đo log-odds, khả năng giải thích rõ lý do từ chối tín dụng và dễ quy đổi thành bảng điểm (*Scorecard*) để triển khai trên hệ thống.
@@ -97,8 +92,6 @@ $$
 > w_i = \frac{\lvert \beta_i \times (\max WoE_i - \min WoE_i) \rvert}{\sum_{j=1}^{k} \lvert \beta_j \times (\max WoE_j - \min WoE_j) \rvert}
 > $$
 {: .notice--info}
-
----
 
 ## 3. Đánh giá Sức mạnh Phân biệt của Mô hình
 
@@ -149,8 +142,6 @@ Tại khoảng điểm 30–35 trong biểu đồ minh họa, tỷ lệ tích l�
 > - **Điều 57 (Nhận dạng, theo dõi và kiểm soát rủi ro mô hình):** Các chỉ số $AR$ và $K\text{-}S$ thiết lập ở bước phân tích đa biến là đường cơ sở (*baseline*) để theo dõi định kỳ sau khi thẻ điểm KHCN đi vào vận hành. Nếu $AR$ hoặc $K\text{-}S$ thực tế sụt giảm vượt ngưỡng cảnh báo, ngân hàng phải xác định nguyên nhân (như dịch chuyển phân phối khách hàng hoặc suy giảm chất lượng dữ liệu) và kịp thời khắc phục.
 > - **Điều 58 (Báo cáo nội bộ về rủi ro mô hình):** Kết quả phân tích đa biến, chỉ số hiệu năng ($AR$, $K\text{-}S$) và các hạn chế của mô hình phải được tổng hợp đầy đủ vào hồ sơ kỹ thuật, phục vụ báo cáo nội bộ định kỳ tối thiểu hằng năm trình cấp có thẩm quyền.
 {: .notice--warning}
-
----
 
 ## 4. Quy trình Lựa chọn Tổ hợp Mô hình Tốt nhất và Điều chỉnh Tỷ trọng
 
