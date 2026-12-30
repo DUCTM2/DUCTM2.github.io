@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Kiểm định Mô hình Logistic cho A-score Phân khúc KHCN: Out-of-Time và Cross-Validation"
 date: 2026-12-30 15:00:00 +0700
