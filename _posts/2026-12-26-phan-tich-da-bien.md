@@ -96,7 +96,7 @@ Sau khi ước lượng, hiệu năng phân tách giữa khách hàng Tốt và 
 
 Đường cong **Mô tả Độ chính xác Tích lũy (*Cumulative Accuracy Profile - CAP*)** được dựng bằng cách sắp xếp khách hàng theo điểm số từ thấp đến cao, sau đó đối chiếu tỷ lệ tích lũy khách hàng xấu (trục tung) với tỷ lệ tích lũy toàn bộ danh mục (trục hoành).
 
-![Đường cong Mô tả Độ Chính xác Tích lũy CAP]({{ '/assets/images/cap-curve.png' | relative_url }})
+![Đường cong Mô tả Độ Chính xác Tích lũy CAP]({{ '/assets/img/cap-curve.png' | relative_url }})
 *Hình 1: Đường cong CAP minh họa diện tích $a_R$ và $a_P$.*
 
 Hệ số chính xác $AR$ (còn gọi là hệ số Gini) đo tỷ lệ cải thiện diện tích của mô hình so với mô hình ngẫu nhiên:
@@ -127,7 +127,7 @@ $$
 K\text{-}S = \max_{s} \lvert F_B(s) - F_G(s) \rvert
 $$
 
-![Minh họa thống kê K-S]({{ '/assets/images/ks-statistic.png' | relative_url }})
+![Minh họa thống kê K-S]({{ '/assets/img/ks-statistic.png' | relative_url }})
 *Hình 2: Khoảng cách lớn nhất giữa phân phối tích lũy khách hàng Xấu và Tốt tại vùng điểm 30–35.*
 
 Tại khoảng điểm 30–35 trong biểu đồ minh họa, tỷ lệ tích lũy khách hàng Xấu đạt $67.18\%$ trong khi khách hàng Tốt chỉ chiếm $23.91\%$, tạo ra mức chênh lệch tối đa $K\text{-}S = 43.27\%$ (thường viết gọn là $43.27$). Giá trị $K\text{-}S$ càng cao thì khả năng phân tách tại điểm cắt (*cut-off*) càng sắc bén.
@@ -144,7 +144,7 @@ Tại khoảng điểm 30–35 trong biểu đồ minh họa, tỷ lệ tích l�
 
 Trong thực tế tại Việt Nam, tập biến nội bộ (nhân khẩu học, lịch sử giao dịch tại ngân hàng) và tập biến bên ngoài từ Trung tâm Thông tin Tín dụng Quốc gia Việt Nam (CIC) thường có quy mô khác nhau. Dữ liệu CIC bao quát lịch sử tín dụng toàn hệ thống nên thường có độ phủ và số lượng mẫu rộng hơn. Để tận dụng tối đa nguồn dữ liệu mà không làm mất mẫu, quy trình lựa chọn tổ hợp mô hình được thực hiện qua ba bước:
 
-![Các bước lựa chọn tổ hợp mô hình thẻ điểm cuối cùng]({{ '/assets/images/modular-selection.png' | relative_url }})
+![Các bước lựa chọn tổ hợp mô hình thẻ điểm cuối cùng]({{ '/assets/img/modular-selection.png' | relative_url }})
 *Hình 3: Quy trình lựa chọn tổ hợp mô hình hai tầng giữa khối biến nội bộ và khối biến CIC.*
 
 1. **Phân tích đa biến nội bộ (1):** Chạy hồi quy tổ hợp trên tập mẫu nội bộ để tìm các tổ hợp biến thỏa mãn đồng thời ba tiêu chí:
@@ -154,14 +154,14 @@ Trong thực tế tại Việt Nam, tập biến nội bộ (nhân khẩu học,
 2. **Phân tích đa biến CIC (2):** Thực hiện tương tự trên tập mẫu CIC để chọn tổ hợp biến CIC tối ưu nhất.
 3. **Phân tích đa biến kết hợp (1) + (2):** Đưa điểm thành phần của mô hình nội bộ tốt nhất và tổ hợp biến CIC tốt nhất vào hồi quy kết hợp để xác định tỷ trọng chung giữa hai khối (ví dụ $70\%$ nội bộ và $30\%$ CIC). Tỷ trọng cuối của từng biến bằng tích giữa tỷ trọng của biến trong mô-đun thành phần và tỷ trọng của mô-đun trong mô hình tổng hợp.
 
-![Minh họa cách tính toán tỷ trọng trong mô hình cuối cùng]({{ '/assets/images/weight-combination.png' | relative_url }})
+![Minh họa cách tính toán tỷ trọng trong mô hình cuối cùng]({{ '/assets/img/weight-combination.png' | relative_url }})
 *Hình 4: Ví dụ phân bổ tỷ trọng kết hợp giữa khối biến nội bộ ($70\%$) và khối biến CIC ($30\%$).*
 
 ### 4.2. Điều chỉnh tỷ trọng và cơ chế kiểm soát theo Điều 56 Thông tư 83/2025/TT-NHNN
 
 Khi hồi quy thuần túy tạo ra biến có tỷ trọng quá lớn (gây rủi ro tập trung) hoặc quá nhỏ (không có ý nghĩa thực tiễn), mô hình được điều chỉnh theo năm bước:
 
-![Các bước thực hiện điều chỉnh tỷ trọng]({{ '/assets/images/weight-adjustment.png' | relative_url }})
+![Các bước thực hiện điều chỉnh tỷ trọng]({{ '/assets/img/weight-adjustment.png' | relative_url }})
 *Hình 5: Quy trình năm bước khống chế trần, nâng sàn và tái phân bổ tỷ trọng biến.*
 
 1. Giới hạn trần tỷ trọng tối đa của một biến ở mức $30\%$.
