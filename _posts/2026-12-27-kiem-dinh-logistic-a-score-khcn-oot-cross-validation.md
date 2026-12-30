@@ -1,11 +1,11 @@
 ---
 layout: post
 title: "Kiểm định Mô hình Logistic cho A-score Phân khúc KHCN: Out-of-Time và Cross-Validation"
-date: 2026-12-30 15:00:00 +0700
+date: 2026-12-28 15:00:00 +0700
 permalink: /bai-viet/Kiem-dinh-logistic-a-score-khcn-out-of-time-cross-validation/
 description: "Quy trình kiểm định mô hình Logistic cho A-score KHCN gồm kiểm định ngoài mẫu (OOS) và ngoài thời gian (OOT), chỉ tiêu AR, K-S, Calibration, PSI/CSI, kiểm định chéo lặp phân tầng, Nested CV, Bootstrap, phân rã phân khúc con và phân tích ngoại lệ, theo Điều 27, 56, 57, 58 Thông tư 83/2025/TT-NHNN và chuẩn mực SR 26-2."
 categories: [Credit Risk, Scorecard Validation]
-lines: [1, 2, 3, 4]
+lines: [1, 2, 3]
 series: "Linel-build"
 series_order: 12
 topic: scorecard
