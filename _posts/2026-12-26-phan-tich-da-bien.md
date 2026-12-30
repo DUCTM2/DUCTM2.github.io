@@ -176,8 +176,6 @@ Khi hồi quy thuần túy tạo ra biến có tỷ trọng quá lớn (gây r�
 > - **Độc lập ba tuyến bảo vệ (Khoản 7 Điều 56):** Bộ phận phát triển mô hình (Tuyến 1) phải tách bạch với bộ phận kiểm định và quản lý rủi ro mô hình (Tuyến 2) cũng như kiểm toán nội bộ (Tuyến 3). Theo tinh thần của SR 26-2 về kiểm soát phán đoán chuyên gia (*Expert Judgment*) và can thiệp thủ công (*Overrides*), mọi quyết định áp trần $30\%$, nâng sàn $2.5\%$ hay bổ sung biến chuyên gia của Tuyến 1 đều phải được giải trình bằng cơ sở định lượng, đánh giá tác động lên $AR$ và $K\text{-}S$, và chịu sự phản biện, thẩm định độc lập của Tuyến 2 trước khi ban hành.
 {: .notice--warning}
 
----
-
 ## 5. Xu hướng Mới trong Phân tích Đa biến Hiện đại
 
 Để khắc phục hạn chế của hồi quy Stepwise truyền thống và nâng cao sức mạnh dự báo cho thẻ điểm KHCN trong kỷ nguyên dữ liệu lớn, nhiều ngân hàng tiên phong đang áp dụng ba nhóm kỹ thuật sau.
