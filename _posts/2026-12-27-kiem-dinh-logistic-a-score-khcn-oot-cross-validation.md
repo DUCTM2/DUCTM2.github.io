@@ -33,7 +33,7 @@ Trên tập OOS và OOT, mô hình cần được kiểm định đồng bộ th
 
 Các kết quả này không chỉ phục vụ nghiệm thu của bộ phận kiểm định độc lập (Tuyến 2) theo Điều 56. Chúng còn được chuyển hóa trực tiếp thành bộ ngưỡng cảnh báo sớm, quy trình kích hoạt hiệu chỉnh hoặc tạm dừng mô hình (Điều 57) và nội dung báo cáo định kỳ lên cấp có thẩm quyền (Điều 58 Thông tư 83/2025/TT-NHNN).
 
-![Minh họa tách mẫu phát triển, OOS và OOT theo trục thời gian quan sát]({{'/assets/images/oot-split.png'|relative_url}})
+![Minh họa tách mẫu phát triển, OOS và OOT theo trục thời gian quan sát]({{'/assets/img/oot-split.png'|relative_url}})
 *Hình 1: Minh họa tách mẫu phát triển, OOS và OOT theo trục thời gian quan sát, làm khung kết quả cho A-score KHCN.*
 
 ## 2. Kiểm định chéo (Cross-Validation) khi hạn chế dữ liệu hoặc đánh giá độ biến thiên
@@ -53,7 +53,7 @@ $$
 làm thước đo trực tiếp cho hiện tượng quá khớp.
 4. **Bước 4 - Lặp khoảng 1.000 lần và phân tích phân phối:** Lặp lại Bước 1 đến Bước 3 khoảng 1.000 lần để thu được phân phối thực nghiệm của $AR$ trong mẫu và ngoài mẫu. Từ đó xác định trung vị, độ lệch chuẩn và khoảng tin cậy, ví dụ phân vị 5%–95%.
 
-![Phân phối thực nghiệm của AR trong mẫu và ngoài mẫu từ kiểm định chéo lặp 1.000 lần]({{'/assets/images/cv-ar-distribution.png'|relative_url}})
+![Phân phối thực nghiệm của AR trong mẫu và ngoài mẫu từ kiểm định chéo lặp 1.000 lần]({{'/assets/img/cv-ar-distribution.png'|relative_url}})
 *Hình 2: Phân phối thực nghiệm của hệ số chính xác $AR$ trong mẫu và ngoài mẫu thu được từ kiểm định chéo lặp 1.000 lần.*
 
 ### 2.2. Kỹ thuật bổ trợ nhằm tăng tính chặt chẽ khi kiểm định
