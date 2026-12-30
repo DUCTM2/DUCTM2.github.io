@@ -86,6 +86,3 @@ Trong thực tiễn xây dựng A-score, chỉ dừng lại ở $AR$ hoặc Gini
 
 - **Bản chất và lý do áp dụng:** Rà soát xem điểm số có tạo ra phân biệt đối xử bất hợp lý giữa các nhóm khách hàng được bảo vệ hay không. Đồng thời, đối chiếu kết quả chấm điểm với quyết định phê duyệt thực tế của chuyên viên hoặc cấp thẩm quyền (*Override Analysis*). Nếu tỷ lệ *low-side override* (mô hình từ chối nhưng chuyên viên duyệt) hoặc *high-side override* (mô hình duyệt nhưng chuyên viên từ chối) vượt ngưỡng, mô hình đang bỏ sót thông tin định tính quan trọng hoặc đã lệch khỏi khẩu vị rủi ro hiện hành.
 - **Gắn với quản trị:** Là chỉ báo trọng yếu trong cơ chế giám sát vận hành và phản hồi cải tiến mô hình định kỳ theo Điều 57 và Điều 58 Thông tư 83/2025/TT-NHNN.
-
-> **Lưu ý trước khi xuất bản:** Các điều khoản cụ thể của Thông tư 83/2025/TT-NHNN (Điều 27, 56, 57, 58) và nội dung SR 26-2 cần được đối chiếu với văn bản chính thức. Hình 1 và Hình 2 là placeholder, cần thay bằng đường dẫn ảnh thực tế trong thư mục `/assets/images/`.
-{: .notice--warning}
