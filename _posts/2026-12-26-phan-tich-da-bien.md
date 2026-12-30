@@ -1,21 +1,16 @@
-﻿---
-title: "Phân tích Đa biến trong Xây dựng Mô hình Xếp hạng Tín dụng KHCN: Lý thuyết, Thực tiễn và Tuân thủ Thông tư 83/2025/TT-NHNN"
-date: 2026-12-28
-permalink: /bai-viet/phan-tich-da-bien-mo-hinh-xhtd-khcn/
-categories:
-  - Rủi ro tín dụng
-  - Thẻ điểm KHCN
-tags:
-  - Phân tích đa biến
-  - Logistic Regression
-  - VIF
-  - Thông tư 83/2025/TT-NHNN
-  - SR 26-2
-series: "Xây dựng Mô hình Chấm điểm Tín dụng KHCN"
-series_order: 3
-toc: true
-toc_sticky: true
-mathjax: true
+---
+layout: post
+title: "Phân tích đa biến (Multivariate Analysis) trong xây dựng Mô hình Xếp hạng Tín dụng KHCN: Lý thuyết, Thực tiễn và Tuân thủ Thông tư 83/2025/TT-NHNN"
+date: 2026-12-26 15:00:00 +0700
+permalink: /bai-viet/Phan-tich-da-bien-multivariate-analysis-khcn/
+description: "Quy trình phân tích đa biến cho Mô hình Thẻ điểm KHCN gồm kiểm soát đa cộng tuyến (Pearson, Spearman, VIF), hồi quy Logistic với hệ số chuẩn hóa và tỷ trọng biến, đánh giá sức mạnh phân biệt (AR, K-S), lựa chọn mô hình hai tầng Nội bộ - CIC và các kỹ thuật hiện đại (LASSO, Elastic Net, SHAP, Bootstrap), theo Điều 27, 56, 57, 58 Thông tư 83/2025/TT-NHNN và chuẩn mực SR 26-2."
+categories: [Credit Risk, Multivariate Analysis]
+lines: [1, 2, 3]
+series: "Line1-build"
+series_order: 11
+topic: scorecard
+stage: Phát triển
+tags: [Multivariate Analysis, Multicollinearity, VIF, Logistic Regression, AR, K-S, Modular Approach, LASSO, SHAP, Bootstrap, KHCN, TT 83/2025, SR 26-2]
 ---
 Nếu phân tích đơn biến (*Univariate Analysis*) giúp sàng lọc từng nhân tố độc lập về mặt thống kê, thì **phân tích đa biến (*Multivariate Analysis*)** là bước quyết định cấu trúc toán học của mô hình xếp hạng tín dụng Khách hàng cá nhân (KHCN). Ở giai đoạn này, các biến được đặt trong mối tương tác đồng thời nhằm tối ưu khả năng phân tách rủi ro, xác lập tỷ trọng điểm số và bảo đảm tính giải thích được theo chuẩn mực giám sát hiện hành.
 
