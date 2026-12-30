@@ -54,7 +54,7 @@
   status: "published"
 
 - step: "12"
-  title: ""Quy trình kiểm định mô hình Logistic cho A-score KHCN gồm kiểm định ngoài mẫu (OOS) và ngoài thời gian (OOT), chỉ tiêu AR, K-S, Calibration, PSI/CSI, kiểm định chéo lặp phân tầng, Nested CV, Bootstrap, phân rã phân khúc con và phân tích ngoại lệ"
+  title: "Quy trình kiểm định mô hình Logistic cho A-score KHCN gồm kiểm định ngoài mẫu (OOS) và ngoài thời gian (OOT), chỉ tiêu AR, K-S, Calibration, PSI/CSI, kiểm định chéo lặp phân tầng, Nested CV, Bootstrap, phân rã phân khúc con và phân tích ngoại lệ"
   url: "/bai-viet/Kiem-dinh-logistic-a-score-khcn-out-of-time-cross-validation/"
   status: "published"
 
