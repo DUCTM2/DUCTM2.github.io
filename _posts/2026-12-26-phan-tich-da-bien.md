@@ -31,7 +31,7 @@ Trong xây dựng thẻ điểm tín dụng KHCN, ngân hàng thường kết h�
 
 | Thước đo | Công thức toán học | Bản chất đo lường | Ngưỡng chuẩn (Benchmark) |
 | :--- | :--- | :--- | :--- |
-| **Pearson** ($r_{ij}$) | $r_{ij} = \frac{\sum_{t=1}^{n} (x_{ti} - \bar{x}_i)(x_{tj} - \bar{x}_j)}{\sqrt{\sum_{t=1}^{n} (x_{ti} - \bar{x}_i)^2 \sum_{t=1}^{n} (x_{tj} - \bar{x}_j)^2}}$ | Tương quan **tuyến tính** giữa hai biến (thường dùng sau khi mã hóa $WoE$). | Loại bớt 1 biến nếu $\lvert r_{ij} \rvert \ge 0.5$ (hoặc $\ge 0.6$ tùy khẩu vị rủi ro của ngân hàng). |
+| **Pearson** ($r_{ij}$) | $$r_{ij} = \frac{\sum_{t=1}^{n} (x_{ti} - \bar{x}_i)(x_{tj} - \bar{x}_j)}{\sqrt{\sum_{t=1}^{n} (x_{ti} - \bar{x}_i)^2 \sum_{t=1}^{n} (x_{tj} - \bar{x}_j)^2}}$$ | Tương quan **tuyến tính** giữa hai biến (thường dùng sau khi mã hóa $WoE$). | Loại bớt 1 biến nếu $\lvert r_{ij} \rvert \ge 0.5$ (hoặc $\ge 0.6$ tùy khẩu vị rủi ro của ngân hàng). |
 | **Spearman** ($\rho_{ij}$) | $\rho_{ij} = 1 - \frac{6 \sum_{t=1}^{n} d_t^2}{n(n^2 - 1)}$ | Tương quan **đơn điệu** dựa trên thứ hạng (*rank*), không nhạy cảm với giá trị ngoại lai. | Cảnh báo nếu $\lvert \rho_{ij} \rvert \ge 0.5$ trên dữ liệu thô có phân phối lệch. |
 | **VIF** ($VIF_j$) | $VIF_j = \frac{1}{1 - R_j^2}$ | Mức độ **đa cộng tuyến bội** của biến $x_j$ với toàn bộ các biến còn lại. | $< 2.5$: an toàn<br>$2.5 - 5.0$: cần xem xét<br>$\ge 5.0$: bắt buộc loại bỏ |
 
