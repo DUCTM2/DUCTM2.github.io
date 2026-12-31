@@ -118,7 +118,7 @@ Khi áp dụng công thức tuyến tính thuần túy cho dữ liệu KHCN th�
 1. **Giới hạn biên độ điểm (*Score Capping*):** Biên độ điểm của một biến không vượt quá $25\% - 30\%$ tổng biên độ dao động điểm của toàn thẻ điểm.
 2. **Tối ưu hóa có ràng buộc (*Constrained Optimization*):** Phân bổ lại điểm giữa các nhóm thuộc tính sao cho (i) nằm trong dải điểm mục tiêu, (ii) giữ nguyên tính đơn điệu (*monotonicity*) giữa các nhóm, và (iii) sai lệch giữa $PD$ dự báo đã hiệu chuẩn và $PD$ thực tế nằm trong ngưỡng dung sai.
 
-![Quy trình xử lý điểm số ngoại lai (Score Outlier Capping)]({{'/assets/img/hinh-1-xu-ly-diem-ngoai-lai.png'|relative_url}}){: .img-fluid .rounded .shadow-sm}
+![Quy trình xử lý điểm số ngoại lai (Score Outlier Capping)]({{'/assets/img/hinh-1-xu-ly-diem-ngoai-lai.jpg'|relative_url}}){: .img-fluid .rounded .shadow-sm}
 *Hình 1: Quy trình 4 bước xử lý điểm số ngoại lai (Score Outlier Capping) trong mô hình A-score KHCN.*
 
 > **Ví dụ minh họa:** Mô hình A-score gồm 8 biến, tổng biên độ điểm $200$ điểm, nên ngưỡng trần cho một biến là $25\% \times 200 = 50$ điểm. Biến *số lần tra cứu CIC trong 6 tháng qua* có $\beta = -0.85$ và điểm tính theo PDO như sau:
@@ -140,7 +140,7 @@ Khi áp dụng công thức tuyến tính thuần túy cho dữ liệu KHCN th�
 2. **Xác định hệ số nhân quy đổi (*Scaling Multiplier*):** Dùng **cập nhật Bayes** hoặc **tối ưu hóa có ràng buộc** để tìm $\lambda$ sao cho mức đóng góp điểm tỷ lệ thuận với rủi ro thực tế (Bad Rate) và không làm giảm Gini của mô hình gốc.
 3. **Làm tròn và hiệu chỉnh lại điểm neo (*Re-calibration*):** Sau khi cộng điểm biến chuyên gia ($\text{Điểm} = \text{round}(\text{WoE} \times \lambda)$), hiệu chỉnh lại điểm cơ sở để đường cong hiệu chuẩn ($PD$ dự báo so với thực tế) không bị lệch.
 
-![Quy trình 3 bước tích hợp và gán điểm biến chuyên gia]({{'/assets/img/hinh-2-quy-trinh-bien-chuyen-gia.png'|relative_url}}){: .img-fluid .rounded .shadow-sm}
+![Quy trình 3 bước tích hợp và gán điểm biến chuyên gia]({{'/assets/img/hinh-2-quy-trinh-bien-chuyen-gia.jpg'|relative_url}}){: .img-fluid .rounded .shadow-sm}
 *Hình 2: Quy trình 3 bước lượng hóa và tích hợp biến chuyên gia vào thẻ điểm.*
 
 > **Ví dụ minh họa (dữ liệu giả định):** Ngân hàng bổ sung biến chuyên gia *số lượng TCTD phát sinh quan hệ tín dụng mới trong 6 tháng gần nhất*, nhằm kiểm soát rủi ro khách hàng vay dàn trải, với $\text{IV} = 0.15820$ (mức phân biệt trung bình khá). Qua bài toán tối ưu có ràng buộc, được Hội đồng rủi ro phê duyệt, hệ số nhân $\lambda = 9.452000$. Bảng quy đổi điểm:
@@ -151,7 +151,7 @@ Khi áp dụng công thức tuyến tính thuần túy cho dữ liệu KHCN th�
 | Nhóm 1 - 2 ($[1, 3)$) | $48.1\%$ | $4.42\%$ | $-0.058200$ | $9.452000$ | $-0.550106$ | $-1$ |
 | Nhóm $\ge 3$ ($[3, +\infty]$) | $19.5\%$ | $8.95\%$ | $-0.812400$ | $9.452000$ | $-7.678805$ | $-8$ |
 
-![Minh họa lượng hóa và gán điểm biến chuyên gia]({{'/assets/img/hinh-3-minh-hoa-bien-chuyen-gia.png'|relative_url}}){: .img-fluid .rounded .shadow-sm}
+![Minh họa lượng hóa và gán điểm biến chuyên gia]({{'/assets/img/hinh-3-minh-hoa-bien-chuyen-gia.jpg'|relative_url}}){: .img-fluid .rounded .shadow-sm}
 *Hình 3: Phân phối tỷ trọng, tỷ lệ vỡ nợ (Bad Rate) và bảng quy đổi điểm cho biến chuyên gia.*
 
 > **Kết quả:** Khách hàng không mở thêm khoản vay hoặc thẻ mới tại TCTD khác trong 6 tháng qua (nhóm 0) được cộng $+6$ điểm. Nhóm mở thêm 1 - 2 TCTD bị trừ $-1$ điểm, và nhóm từ 3 TCTD trở lên bị trừ $-8$ điểm. Chênh lệch $14$ điểm phản ánh sát mức gia tăng rủi ro thực tế (từ $2.15\%$ lên $8.95\%$) mà vẫn giữ cấu trúc xếp hạng và hiệu chuẩn của mô hình hồi quy chính.
