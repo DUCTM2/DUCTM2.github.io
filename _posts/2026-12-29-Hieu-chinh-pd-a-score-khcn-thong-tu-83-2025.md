@@ -89,53 +89,65 @@ $$
 
 ### Xác định Tỷ lệ vỡ nợ mục tiêu toàn danh mục (Central Tendency — CT)
 
-Trong quy trình hiệu chỉnh PD, tham số quan trọng nhất quyết định mức độ dịch chuyển của đường cong xác suất vỡ nợ là **Khuynh hướng trung tâm ($\text{CT}$ — Central Tendency)**. Đây là tỷ lệ vỡ nợ kỳ vọng dài hạn đại diện cho toàn bộ danh mục mục tiêu thực tế của ngân hàng.
+Trong quy trình hiệu chỉnh PD, tham số cốt lõi quyết định mức độ dịch chuyển của đường cong xác suất vỡ nợ là **Khuynh hướng trung tâm ($\text{CT}$ — Central Tendency)**. Đối với mô hình chấm điểm phê duyệt tín dụng (**Decision PD / A-score**), $\text{CT}$ là tỷ lệ vỡ nợ thực tế kỳ vọng trong 12 tháng tới của tập khách hàng mục tiêu, phản ánh đúng khẩu vị rủi ro và điều kiện kinh doanh hiện hành của ngân hàng.
 
-Theo quy định tại **Thông tư 83/2025/TT-NHNN** (cụ thể tại các Điều 56, 57 về yêu cầu dữ liệu lịch sử và ước lượng tham số PD trong phương pháp xếp hạng nội bộ IRB), việc ước lượng $\text{CT}$ phải dựa trên chuỗi dữ liệu quan sát lịch sử đủ dài để phản ánh đầy đủ các biến động của chu kỳ kinh tế:
+Khác với mô hình tính vốn pháp quy (*Regulatory PD*) bắt buộc phải dùng chuỗi dữ liệu xuyên chu kỳ kinh tế dài hạn theo quy định tại Điều 56, 57 **Thông tư 83/2025/TT-NHNN**, việc xác định $\text{CT}$ cho **Decision PD** linh hoạt và bám sát thực tế vận hành hơn:
 
-* **Thời gian quan sát tối thiểu:** Tối thiểu **5 năm** đối với danh mục bán lẻ (KHCN) tại thời điểm bắt đầu áp dụng phương pháp IRB, tiến tới tích lũy chuỗi dữ liệu dài hơn qua các năm vận hành.
-* **Tính đại diện và nhất quán:** Tập dữ liệu tính $\text{CT}$ phải phản ánh đúng định nghĩa vỡ nợ chuẩn của ngân hàng, đồng nhất về phân khúc khách hàng và đặc điểm sản phẩm với danh mục áp dụng mô hình.
+* **Tính thời điểm (*Point-in-Time* — PIT):** $\text{CT}$ của Decision PD ưu tiên phản ánh mức độ rủi ro hiện tại và dự báo 12 tháng tới thay vì cào bằng với các giai đoạn quá khứ đã lỗi thời.
+* **Tính đại diện cho tập khách hàng mới (*Through-the-Door* / *Approved Population*):** Tập dữ liệu ước lượng $\text{CT}$ phải đại diện cho luồng khách hàng nộp đơn hoặc giải ngân mới ở thời điểm hiện tại, đồng nhất về sản phẩm và định nghĩa vỡ nợ (ví dụ: quá hạn trên 90 ngày hoặc phát sinh nhóm nợ xấu theo quy định ngân hàng).
 
-#### 1. Công thức tính toán $\text{CT}$
+#### 1. Các phương pháp và công thức tính toán $\text{CT}$
 
-Tùy thuộc vào mức độ ổn định của quy mô danh mục qua các năm, bộ phận xây dựng mô hình (Line 1) áp dụng một trong hai phương pháp tính chuẩn sau:
+Tùy thuộc vào đặc điểm tăng trưởng quy mô và tốc độ thay đổi khẩu vị rủi ro của danh mục cho vay mới, bộ phận xây dựng mô hình (Line 1) áp dụng một trong hai công thức tính sau:
 
-* **Trung bình đều theo số lượng khách hàng (Simple Average of ODR):** Phổ biến khi quy mô danh mục qua các năm tương đối ổn định, giúp mỗi năm kinh tế có trọng số ngang nhau trong chu kỳ:
+##### Cách 1: Trung bình theo kỳ quan sát (Simple Average of ODR)
+Phù hợp khi quy mô giải ngân mới qua các kỳ tương đối ổn định, giúp các kỳ quan sát có trọng số đánh giá ngang nhau:
 
-$$\text{CT} = \frac{1}{T} \sum_{t=1}^{T} \text{ODR}_t = \frac{1}{T} \sum_{t=1}^{T} \left( \frac{D_t}{N_t} \right)$$
+$$\text{CT}_{\text{simple}} = \frac{1}{T} \sum_{t=1}^{T} \text{ODR}_t = \frac{1}{T} \sum_{t=1}^{T} \left( \frac{D_t}{N_t} \right)$$
 
-* **Trung bình gộp toàn giai đoạn (Pooled Average):** Phù hợp khi danh mục có sự tăng trưởng nóng về quy mô ở các năm gần đây, tránh việc các năm đầu có cỡ mẫu quá nhỏ làm nhiễu kết quả:
+##### Cách 2: Trung bình gộp toàn giai đoạn (Pooled Average)
+Phù hợp khi danh mục bán lẻ mới triển khai hoặc tăng trưởng nóng qua các kỳ gần đây, giúp tránh việc các kỳ đầu có quy mô quá nhỏ làm sai lệch tỷ lệ chung:
 
 $$\text{CT}_{\text{pooled}} = \frac{\sum_{t=1}^{T} D_t}{\sum_{t=1}^{T} N_t}$$
 
 Trong đó:
-* $T$: Số năm quan sát lịch sử (ví dụ $T = 5$ năm).
-* $\text{ODR}_t$ (*Observed Default Rate*): Tỷ lệ vỡ nợ thực tế quan sát được trong năm $t$.
-* $N_t$: Tổng số khách hàng đang ở trạng thái hoạt động bình thường (*Performing*, chưa vỡ nợ) tại thời điểm đầu năm $t$.
-* $D_t$: Số lượng khách hàng trong tập $N_t$ phát sinh sự kiện vỡ nợ trong cửa sổ quan sát 12 tháng tiếp theo ($t \rightarrow t + 12\text{ tháng}$).
+* $T$: Số kỳ quan sát lịch sử gần nhất (ví dụ $T = 3$ năm gần nhất cho Decision PD, hoặc $T \ge 5$ năm nếu tham chiếu chuẩn dữ liệu tối thiểu của Thông tư 83).
+* $\text{ODR}_t$ (*Observed Default Rate*): Tỷ lệ vỡ nợ thực tế quan sát được trong kỳ $t$.
+* $N_t$: Tổng số lượng khách hàng giải ngân mới (hoặc khách hàng tốt đầu kỳ) trong kỳ $t$.
+* $D_t$: Số lượng khách hàng trong tập $N_t$ phát sinh sự kiện vỡ nợ trong cửa sổ theo dõi 12 tháng tiếp theo ($t \rightarrow t + 12\text{ tháng}$).
 
-#### 2. Quy trình 4 bước xác định $\text{CT}$ trong thực tế
+##### Ví dụ minh họa tính toán theo 2 công thức
+Giả sử bộ phận Line 1 theo dõi danh mục vay tiêu dùng tín chấp giải ngân mới trong 3 năm gần nhất (2023–2025) để thiết lập $\text{CT}$ cho thẻ điểm A-score năm 2026:
 
-1. **Chốt các mốc quan sát (Observation Points):** Lựa chọn các mốc thời điểm đầu kỳ không chồng lấn (thường là ngày 31/12 hàng năm) hoặc các mốc bán niên/quý theo phương pháp cửa sổ trượt (*Overlapping Windows*) để gia tăng độ tin cậy thống kê.
-2. **Lọc tập khách hàng đạt chuẩn (Performing Cohort):** Tại mỗi mốc $t$, chỉ giữ lại các hồ sơ/khách hàng đang ở trạng thái chưa vỡ nợ (nợ nhóm 1, không có dấu hiệu suy giảm chất lượng tín dụng theo định nghĩa vỡ nợ).
-3. **Theo dõi cửa sổ kết quả 12 tháng (12-month Outcome Window):** Giám sát toàn bộ tập $N_t$ trong suốt 12 tháng kế tiếp. Bất kỳ khách hàng nào chạm ngưỡng định nghĩa vỡ nợ (quá hạn trên 90 ngày, cơ cấu lại thời hạn trả nợ do suy giảm khả năng trả nợ, bán nợ xấu...) đều được ghi nhận vào $D_t$.
-4. **Tính trung bình dài hạn và Biên độ thận trọng (MoC):** Tính trung bình chuỗi $\text{ODR}_t$ qua toàn giai đoạn. Trường hợp chuỗi dữ liệu lịch sử chưa bao phủ được giai đoạn suy thoái kinh tế hoặc còn hạn chế về chất lượng dữ liệu, ngân hàng bắt buộc phải cộng thêm **Biên độ thận trọng (*Margin of Conservatism* — MoC)** theo quy định của Thông tư 83 để tránh ước lượng thấp rủi ro.
-
-#### 3. Ví dụ minh họa tính $\text{CT} = 2\%$ cho danh mục vay tiêu dùng KHCN
-
-Giả sử dữ liệu lịch sử toàn danh mục vay tiêu dùng KHCN của ngân hàng trong 5 năm gần nhất (2021–2025) được tổng hợp như sau:
-
-| Năm quan sát ($t$) | Số KH tốt đầu kỳ ($N_t$) | Số KH vỡ nợ trong 12T ($D_t$) | Tỷ lệ vỡ nợ thực tế ($\text{ODR}_t$) | Bối cảnh chu kỳ kinh tế |
+| Kỳ giải ngân ($t$) | Số KH giải ngân mới ($N_t$) | Số KH vỡ nợ sau 12T ($D_t$) | Tỷ lệ vỡ nợ thực tế ($\text{ODR}_t$) | Bối cảnh kinh doanh |
 | :--- | :---: | :---: | :---: | :--- |
-| **2021** | 80.000 | 1.840 | **2,30%** | Giai đoạn chịu tác động dịch bệnh |
-| **2022** | 90.000 | 1.530 | **1,70%** | Kinh tế phục hồi sau mở cửa |
-| **2023** | 100.000 | 2.400 | **2,40%** | Mặt bằng lãi suất cao, áp lực trả nợ tăng |
-| **2024** | 110.000 | 1.980 | **1,80%** | Kinh tế vĩ mô ổn định trở lại |
-| **2025** | 120.000 | 2.160 | **1,80%** | Tăng trưởng tín dụng bình thường |
-| **Tổng / Trung bình** | **500.000** | **9.910** | **2,00%** | $\text{CT} = \frac{2,30\% + 1,70\% + 2,40\% + 1,80\% + 1,80\%}{5} = \mathbf{2,00\%}$ |
+| **2023** | 40.000 | 1.000 | **2,50%** | Giai đoạn đầu mở rộng sản phẩm, lãi suất cao |
+| **2024** | 60.000 | 1.140 | **1,90%** | Siết chặt tiêu chuẩn phê duyệt, quy mô tăng |
+| **2025** | 100.000 | 1.860 | **1,86%** | Danh mục ổn định, chiếm tỷ trọng lớn nhất |
+| **Tổng cộng** | **200.000** | **4.000** | — | — |
 {: .table .table-bordered }
 
-> **Lưu ý vận hành:** Tùy mục đích sử dụng mô hình, $\text{CT}$ sẽ có sự điều chỉnh phù hợp. Đối với **Regulatory PD** (tính vốn theo Thông tư 83), $\text{CT}$ phải mang tính chất xuyên chu kỳ (*Through-the-Cycle* — TTC) như bảng trên. Ngược lại, đối với **Decision PD** (phê duyệt cấp tín dụng hàng ngày), khối Quản trị rủi ro thường sử dụng $\text{CT}$ mang tính thời điểm (*Point-in-Time* — PIT) phản ánh tỷ lệ vỡ nợ kỳ vọng 12 tháng tới của tập khách hàng nộp đơn (*Through-the-Door*), giúp quyết định phê duyệt và định giá lãi suất bám sát khẩu vị rủi ro hiện hành.
+Áp dụng hai công thức trên cho bảng dữ liệu thực tế:
+
+* **Tính theo Trung bình đều ($\text{CT}_{\text{simple}}$):**
+
+$$\text{CT}_{\text{simple}} = \frac{2,50\% + 1,90\% + 1,86\%}{3} = \mathbf{2,09\%}$$
+
+* **Tính theo Trung bình gộp ($\text{CT}_{\text{pooled}}$):**
+
+$$\text{CT}_{\text{pooled}} = \frac{1.000 + 1.140 + 1.860}{40.000 + 60.000 + 100.000} = \frac{4.000}{200.000} = \mathbf{2,00\%}$$
+
+*Nhận xét lựa chọn:* Trong ví dụ này, do quy mô giải ngân năm 2025 (100.000 KH) gấp 2,5 lần năm 2023 (40.000 KH) và phản ánh đúng bộ tiêu chuẩn phê duyệt mới nhất, $\text{CT}_{\text{pooled}} = \mathbf{2,00\%}$ được lựa chọn làm tỷ lệ vỡ nợ mục tiêu để hiệu chỉnh mô hình Decision PD.
+
+#### 2. Quy trình 4 bước xác định $\text{CT}$ và áp dụng Biên độ thận trọng (MoC)
+
+1. **Chốt các mốc quan sát (*Observation Points*):** Lựa chọn các tập khách hàng giải ngân mới theo từng tháng hoặc từng quý (*Vintage Cohorts*) trong giai đoạn 2–3 năm gần nhất để nắm bắt nhanh sự dịch chuyển rủi ro.
+2. **Lọc tập khách hàng đạt chuẩn (*Performing Cohort*):** Loại bỏ các hồ sơ hủy giải ngân, gian lận rõ ràng từ đầu hoặc các khoản vay đặc thù nằm ngoài phạm vi áp dụng của thẻ điểm A-score.
+3. **Theo dõi cửa sổ kết quả 12 tháng (*12-month Outcome Window*):** Giám sát từng khoản vay trong vòng 12 tháng kể từ thời điểm giải ngân. Nếu khách hàng phát sinh sự kiện vỡ nợ (quá hạn trên 90 ngày, cơ cấu nợ do suy giảm khả năng trả nợ...), ghi nhận vào $D_t$.
+4. **Cộng thêm Biên độ thận trọng (*Margin of Conservatism* — MoC):**
+   * **MoC là gì?** *Margin of Conservatism* (Biên độ thận trọng) là một phần tỷ lệ rủi ro cộng thêm vào ước lượng thống kê gốc ($\text{CT}_{\text{raw}}$) nhằm bù đắp cho các sai số không chắc chắn trong dữ liệu lịch sử hoặc sự thay đổi môi trường kinh doanh.
+   * **Cách áp dụng vào Decision PD:** Theo thông lệ quản trị rủi ro và tinh thần thận trọng của **Thông tư 83/2025/TT-NHNN**, nếu tập dữ liệu tính $\text{CT}$ của Decision PD bị thiếu hụt thông tin (ví dụ: các khoản vay mới giải ngân cuối năm 2025 chưa đủ 12 tháng theo dõi nên phải dùng kỹ thuật ngoại suy độ chín *Vintage*, hoặc ngân hàng vừa nới lỏng chính sách tín dụng để mở rộng thị phần), bộ phận mô hình sẽ cộng thêm một mức $\text{MoC}$ phù hợp (ví dụ $+0,15\%$ đến $+0,30\%$) để xác định $\text{CT}_{\text{final}} = \text{CT}_{\text{raw}} + \text{MoC}$, tránh việc phê duyệt quá tay và định giá lãi suất thấp hơn rủi ro thực tế.
+
 
 ## 3. Cập nhật các phương pháp Hiệu chỉnh PD hiện đại (2025–2026)
 
