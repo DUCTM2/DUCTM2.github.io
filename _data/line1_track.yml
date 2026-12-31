@@ -64,9 +64,9 @@
   status: "published"
 
 - step: "14"
-  title: "Hiệu chỉnh PD"
-  url: ""
-  status: "upcoming"
+  title: "Hiệu chỉnh xác suất vỡ nợ (PD Calibration) trong mô hình A-score KHCN theo Thông tư 83 và SR 26-2"
+  url: "/bai-viet/Hieu-chinh-pd-a-score-khcn-thong-tu-83-2025/"
+  status: "published"
 
 - step: "15"
   title: "Xây dựng Thang xếp hạng tổng thể"
