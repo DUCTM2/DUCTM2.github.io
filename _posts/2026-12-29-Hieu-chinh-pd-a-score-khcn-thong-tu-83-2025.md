@@ -70,17 +70,18 @@ $$
 
 **Ví dụ minh họa tính toán:**
 
-Giả sử mẫu phát triển thẻ điểm A-score có tỷ lệ vỡ nợ $10\%$ ($\text{Bad}_{\text{sample}} = 1.000$, $\text{Good}_{\text{sample}} = 9.000 \implies \text{Odds}_{\text{sample}} = 9$). Tuy nhiên, tỷ lệ vỡ nợ thực tế của toàn danh mục vay tiêu dùng KHCN (CT) chỉ là $2\%$.
+Giả sử mẫu phát triển thẻ điểm A-score có tỷ lệ vỡ nợ $$10\%$$ ($$\text{Bad}_{\text{sample}} = 1.000$$, $$\text{Good}_{\text{sample}} = 9.000 \implies \text{Odds}_{\text{sample}} = 9$$). Tuy nhiên, tỷ lệ vỡ nợ thực tế của toàn danh mục vay tiêu dùng KHCN ($$\text{CT}$$) chỉ là $$2\%$$.
 
-- Hệ số hiệu chỉnh: $\kappa = \frac{1 - 0{,}02}{0{,}02} \times \frac{1.000}{9.000} = 49 \times \frac{1}{9} \approx 5{,}4444$.
-- Với một khách hàng có điểm số $\text{Score}_i = 2{,}1972$ (tương ứng $PD_{\text{sample}} = \frac{1}{1 + e^{2{,}1972}} = 10\%$), xác suất vỡ nợ thực tế sau khi hiệu chỉnh về danh mục là:
+- Hệ số hiệu chỉnh: $$\kappa = \frac{1 - 0{,}02}{0{,}02} \times \frac{1.000}{9.000} = 49 \times \frac{1}{9} \approx 5{,}4444$$.
+- Với một khách hàng có điểm số $$\text{Score}_i = 2{,}1972$$ (tương ứng $$\text{PD}_{\text{sample}} = \frac{1}{1 + e^{2{,}1972}} = 10\%$$), xác suất vỡ nợ thực tế sau khi hiệu chỉnh về danh mục là:
 
 $$
-PD_{i,\text{portfolio}}=\frac{1}{1+5{,}4444\times e^{2{,}1972}}=\frac{1}{1+5{,}4444\times 9}=\frac{1}{1+49}=2\%
+\text{PD}_{i,\text{portfolio}} = \frac{1}{1 + 5{,}4444 \times e^{2{,}1972}} = \frac{1}{1 + 5{,}4444 \times 9} = \frac{1}{1 + 49} = 2\%
 $$
 
-> **Ví dụ:** Với $\text{CT}$ mẫu $10\%$ và $\text{CT}$ danh mục $2\%$, khách hàng có điểm số $2{,}1972$ được hiệu chỉnh từ PD $10\%$ xuống còn $2\%$ khi áp dụng $\kappa \approx 5{,}4444$.
+> **Ví dụ:** Với $$\text{CT}$$ mẫu $$10\%$$ và $$\text{CT}$$ danh mục $$2\%$$, khách hàng có điểm số $$2{,}1972$$ được hiệu chỉnh từ $$\text{PD}$$ $$10\%$$ xuống còn $$2\%$$ khi áp dụng $$\kappa \approx 5{,}4444$$.
 {: .prompt-tip }
+
 
 ![Đường cong hiệu chỉnh PD trước và sau khi dịch chuyển hệ số kappa]({{'/assets/img/hieu-chinh-pd-duong-cong-kappa.png'|relative_url}}){: .shadow }
 
