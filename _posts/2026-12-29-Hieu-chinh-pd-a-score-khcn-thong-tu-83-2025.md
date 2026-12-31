@@ -147,7 +147,7 @@ $$\text{CT}_{\text{pooled}} = \frac{1.000 + 1.140 + 1.860}{40.000 + 60.000 + 100
 3. **Theo dõi cửa sổ kết quả 12 tháng (*12-month Outcome Window*):** Giám sát từng khoản vay trong vòng 12 tháng kể từ thời điểm giải ngân. Nếu khách hàng phát sinh sự kiện vỡ nợ (quá hạn trên 90 ngày, cơ cấu nợ do suy giảm khả năng trả nợ...), ghi nhận vào $D_t$.
 4. **Cộng thêm Biên độ thận trọng (*Margin of Conservatism* — MoC):**
    * **MoC là gì?** *Margin of Conservatism* (Biên độ thận trọng) là một phần tỷ lệ rủi ro cộng thêm vào ước lượng thống kê gốc ($\text{CT}_{\text{raw}}$) nhằm bù đắp cho các sai số không chắc chắn trong dữ liệu lịch sử hoặc sự thay đổi môi trường kinh doanh.
-   * **Cách áp dụng vào Decision PD:** Theo thông lệ quản trị rủi ro và tinh thần thận trọng của **Thông tư 83/2025/TT-NHNN**, nếu tập dữ liệu tính $\text{CT}$ của Decision PD bị thiếu hụt thông tin (ví dụ: các khoản vay mới giải ngân cuối năm 2025 chưa đủ 12 tháng theo dõi nên phải dùng kỹ thuật ngoại suy độ chín *Vintage*, hoặc ngân hàng vừa nới lỏng chính sách tín dụng để mở rộng thị phần), bộ phận mô hình sẽ cộng thêm một mức $\text{MoC}$ phù hợp (ví dụ $+0,15\%$ đến $+0,30\%$) để xác định $\text{CT}_{\text{final}} = \text{CT}_{\text{raw}} + \text{MoC}$, tránh việc phê duyệt quá tay và định giá lãi suất thấp hơn rủi ro thực tế.
+   * **Cách áp dụng vào Decision PD:** Theo thông lệ quản trị rủi ro và tinh thần thận trọng của **Thông tư 83/2025/TT-NHNN**, nếu tập dữ liệu tính $\text{CT}$ của Decision PD bị thiếu hụt thông tin (ví dụ: các khoản vay mới giải ngân cuối năm 2025 chưa đủ 12 tháng theo dõi nên phải dùng kỹ thuật ngoại suy độ chín *Vintage*, hoặc ngân hàng vừa nới lỏng chính sách tín dụng để mở rộng thị phần), bộ phận mô hình sẽ cộng thêm một mức $\text{MoC}$ phù hợp (ví dụ $+0,15\%$ đến $+0,30\%$) để xác định $$\text{CT}_{\text{final}} = \text{CT}_{\text{raw}} + \text{MoC}$$, tránh việc phê duyệt quá tay và định giá lãi suất thấp hơn rủi ro thực tế.
 
 
 ## 3. Cập nhật các phương pháp Hiệu chỉnh PD hiện đại (2025–2026)
@@ -191,22 +191,48 @@ Trong vận hành ngân hàng hiện đại, một thẻ điểm A-score có th�
 - **Hiệu chỉnh riêng theo từng phân khúc (Segmented Calibration):** Tách riêng $\text{CT}$ và đường cong Decision PD cho từng nhóm sản phẩm đặc thù (ví dụ: vay tín chấp qua lương so với vay kinh doanh hộ cá thể).
 - **Thiết lập lịch tái hiệu chỉnh định kỳ:** Theo dõi chỉ số O/E Ratio hàng tháng hoặc hàng quý. Nếu tỷ lệ vỡ nợ thực tế vượt ngưỡng cảnh báo (ví dụ lệch quá $\pm 15\%$), Tuyến 1 cần kích hoạt cập nhật $\text{CT}$ và tái hiệu chỉnh ngay mà không cần xây lại toàn bộ thẻ điểm.
 
-## 5. Tuân thủ Thông tư 83/2025/TT-NHNN và chuẩn mực SR 26-2
+## 5. Góc nhìn Line 2 và Line 3
 
-Việc thiết kế, hiệu chỉnh và vận hành đường cong PD phải đáp ứng các yêu cầu giám sát chặt chẽ từ cơ quan quản lý.
+Theo Thông tư 83/2025/TT-NHNN (Điều 56), A-score thuộc nhóm mô hình trọng yếu nên việc hiệu chỉnh PD cần được kiểm soát qua ba tuyến bảo vệ, mỗi tuyến có vai trò riêng.
 
-### Thông tư 83/2025/TT-NHNN (hiệu lực từ 01/07/2026)
+### Line 1: Kinh doanh và Phát triển mô hình
 
-- **Hệ thống xếp hạng tín dụng nội bộ (Điều 27):** Kết quả hiệu chỉnh PD là cơ sở định lượng cốt lõi để phân chia khách hàng vào các hạng tín dụng nội bộ tương ứng với mức độ rủi ro, phục vụ thẩm định cấp tín dụng, thiết lập hạn mức và quản lý chất lượng danh mục.
-- **Quản trị rủi ro mô hình theo 3 tuyến bảo vệ (Điều 56):** Thẻ điểm A-score tác động trực tiếp đến quyết định cấp tín dụng và trích lập dự phòng nên thuộc nhóm mô hình trọng yếu cao. Tuyến 1 chịu trách nhiệm xây dựng giả định xác định $\text{CT}$ và thực hiện hiệu chỉnh; Tuyến 2 (Bộ phận Quản lý rủi ro / Kiểm định mô hình) thẩm định độc lập; Tuyến 3 (Kiểm toán nội bộ) đánh giá tuân thủ quy trình.
-- **Yêu cầu về dữ liệu và tính hợp lý lý thuyết (Điều 57 và Điều 58):**
-  - Dữ liệu dùng để ước lượng $\text{CT}$ phải đảm bảo tính đầy đủ, toàn vẹn, nhất quán và phản ánh đúng định nghĩa vỡ nợ của ngân hàng (thường là quá hạn trên 90 ngày trong vòng 12 tháng kể từ thời điểm giải ngân).
-  - Mọi điều chỉnh thủ công (như cộng thêm biên độ thận trọng MoC hoặc điều chỉnh hệ số $\kappa$ khi thị trường biến động) phải có cơ sở phương pháp luận rõ ràng, được ghi chép đầy đủ trong tài liệu mô hình và phê duyệt đúng thẩm quyền.
+Line 1 chịu trách nhiệm thực hiện hiệu chỉnh:
 
-### Tham chiếu chuẩn mực SR 26-2 (Federal Reserve / OCC / FDIC)
+- Chọn phương pháp hiệu chỉnh, tính $\text{CT}$ và đề xuất hệ số $\kappa$ hoặc $\text{MoC}$.
+- Lập tài liệu đầy đủ: nguồn dữ liệu, cửa sổ quan sát, lý do chọn phương pháp gộp (pooled) hay đơn giản (simple), và thẩm quyền phê duyệt.
+- Theo dõi tỷ lệ $\text{O/E}$ định kỳ và đề xuất tái hiệu chỉnh khi vượt ngưỡng cảnh báo.
 
-Theo hướng dẫn quản trị rủi ro mô hình SR 26-2, việc kiểm định bước hiệu chỉnh PD (Calibration Validation) tập trung vào ba trụ cột:
+### Line 2: Quản lý rủi ro và Kiểm định mô hình độc lập
 
-1. **Tính vững chắc về mặt khái niệm (Conceptual Soundness):** Đánh giá sự phù hợp của phương pháp hiệu chỉnh (Prior Correction, Platt Scaling hoặc QMM), tính hợp lý của cửa sổ thời gian tính $\text{CT}$ và các giả định về tính đại diện của mẫu.
-2. **Phân tích kết quả đầu ra (Outcomes Analysis & Backtesting):** Kiểm định độc lập giữa PD dự báo (Expected) và tỷ lệ vỡ nợ thực tế (Observed) trên từng phân hạng điểm số, thông qua các kiểm định thống kê chuẩn mực như Kiểm định nhị thức (Binomial Test), Kiểm định Hosmer–Lemeshow hoặc Kiểm định Jeffreys. Sự chệch hướng một chiều kéo dài (ví dụ PD dự báo luôn thấp hơn thực tế qua các quý) là dấu hiệu của sai lệch hiệu chỉnh (Miscalibration).
-3. **Giám sát liên tục (Ongoing Monitoring):** Thiết lập các ngưỡng cảnh báo sớm cho chỉ số O/E Ratio (Observed Default Rate / Expected PD). Khi tỷ lệ vỡ nợ thực tế lệch khỏi vùng dung sai do thay đổi khẩu vị rủi ro hoặc biến động vĩ mô, ngân hàng phải kích hoạt quy trình tái hiệu chỉnh (Recalibration) kịp thời.
+Line 2 đóng vai trò thách thức và kiểm định độc lập đối với công việc của Line 1:
+
+- **Thách thức giả định:** $\text{CT}$ có đại diện cho luồng khách hàng hiện tại không? Có bị ảnh hưởng bởi thay đổi chính sách, sản phẩm hoặc định nghĩa vỡ nợ không? Việc lựa chọn pooled hay simple đã được biện minh hợp lý chưa?
+- **Tính toán lại độc lập:** tự tính lại $\kappa$, $\text{CT}$ và $PD_{\text{pf}}$ trên dữ liệu độc lập để đối chiếu với kết quả của Line 1.
+- **Backtesting:** thực hiện kiểm định nhị thức (Binomial Test), Hosmer–Lemeshow hoặc Jeffreys trên từng phân hạng điểm. Sự lệch một chiều kéo dài (PD dự báo luôn thấp hơn tỷ lệ vỡ nợ thực tế qua nhiều quý) là dấu hiệu của miscalibration.
+- **Đánh giá MoC:** kiểm tra mức $\text{MoC}$ có tương xứng với mức thiếu hụt dữ liệu hay không, tránh để $\text{MoC}$ trở thành công cụ điều chỉnh tùy ý.
+- **Giám sát liên tục:** thiết lập ngưỡng cảnh báo cho $\text{O/E}$, yêu cầu Line 1 giải trình khi vượt ngưỡng và theo dõi thời hạn khắc phục.
+- **Đánh giá theo phân khúc:** phát hiện sub-segment miscalibration mà chỉ số tổng thể không thể hiện được.
+
+### Line 3: Kiểm toán nội bộ
+
+Line 3 tập trung vào quy trình, kiểm soát và tuân thủ:
+
+- Kiểm tra quy trình hiệu chỉnh có đúng theo chính sách đã phê duyệt hay không, và các điều chỉnh thủ công ($\kappa$, $\text{MoC}$, override) có đúng thẩm quyền hay không.
+- Kiểm tra chuỗi dữ liệu (data lineage): dữ liệu tính $\text{CT}$ có đầy đủ, toàn vẹn và nhất quán với định nghĩa vỡ nợ hay không.
+- Kiểm tra Line 2 có thực sự thẩm định độc lập hay chỉ ký xác nhận hình thức, và việc khắc phục các phát hiện có được theo dõi đến khi đóng hay không.
+- Đánh giá mức tuân thủ Thông tư 83 và các chuẩn mực quản trị rủi ro mô hình như SR 26-2 (conceptual soundness, outcomes analysis, ongoing monitoring).
+
+### Phân công theo hoạt động
+
+| Hoạt động | Line 1 | Line 2 | Line 3 |
+|---|:---:|:---:|:---:|
+| Chọn phương pháp, tính $\text{CT}$, $\kappa$ | ✔ (thực hiện) | ✔ (thách thức, tính lại) | ✔ (kiểm tra quy trình) |
+| Quyết định $\text{MoC}$ | ✔ (đề xuất) | ✔ (thẩm định) | ✔ (kiểm tra thẩm quyền) |
+| Backtesting, $\text{O/E}$ | ✔ (theo dõi) | ✔ (kiểm định độc lập) | ✔ (đánh giá hiệu quả kiểm soát) |
+| Tài liệu và tuân thủ | ✔ (lập) | ✔ (rà soát) | ✔ (kiểm toán) |
+{: .table .table-bordered }
+
+{: .prompt-tip }
+> **Kết luận:** hiệu chỉnh PD không chỉ là một phép tính đại số. Chất lượng của nó phụ thuộc vào việc chọn đúng $\text{CT}$, kiểm chứng các giả định về lấy mẫu và vận hành cơ chế giám sát liên tục hoạt động độc lập giữa ba tuyến.
+{: .prompt-tip }
