@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Hiệu chỉnh xác suất vỡ nợ (PD Calibration) trong mô hình A-score KHCN theo Thông tư 83 và SR 26-2"
 date: 2026-12-29 15:45:00 +0700
