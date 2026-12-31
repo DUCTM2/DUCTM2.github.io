@@ -180,12 +180,7 @@ Trong vận hành ngân hàng hiện đại, một thẻ điểm A-score có th�
 - Với thẻ điểm truyền thống (Logistic Regression + WOE): kết hợp Prior Correction và Exact Intercept Shift để kéo mặt bằng chung về $\text{CT}$ và triệt tiêu sai số làm tròn của hàm mũ.
 - Với thẻ điểm lai hoặc Machine Learning (XGBoost, LightGBM, thẻ điểm có biến chuyên gia): ưu tiên Platt Scaling trên tập kiểm định độc lập để nắn lại cả độ dốc lẫn điểm chặn của đường cong PD.
 
-**2. Ưu điểm và nhược điểm thực tế:**
-
-- *Ưu điểm:* Tốc độ tính toán rất nhanh (vài mili-giây trên hệ thống LOS) nhờ phép toán đại số đơn giản, đồng thời bảo toàn thứ hạng rủi ro (Gini / AUC) của mô hình gốc.
-- *Nhược điểm:* Tồn tại độ trễ thông tin (Lag Effect) do $\text{CT}$ cần cửa sổ quan sát 12 tháng, và có nguy cơ mất cân bằng theo phân khúc (Sub-segment Miscalibration) nếu gộp chung các nhóm khách hàng có bản chất rủi ro khác biệt lớn.
-
-**3. Ba nguyên tắc kiểm soát cốt lõi:**
+**2. Ba nguyên tắc kiểm soát cốt lõi:**
 
 - **Không nhồi MoC vào Decision PD:** Thổi phồng rủi ro một cách thận trọng sẽ làm giảm sức cạnh tranh, khiến ngân hàng định giá lãi suất quá cao hoặc từ chối oan khách hàng tốt.
 - **Hiệu chỉnh riêng theo từng phân khúc (Segmented Calibration):** Tách riêng $\text{CT}$ và đường cong Decision PD cho từng nhóm sản phẩm đặc thù (ví dụ: vay tín chấp qua lương so với vay kinh doanh hộ cá thể).
