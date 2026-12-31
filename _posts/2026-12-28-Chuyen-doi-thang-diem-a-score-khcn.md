@@ -1,4 +1,4 @@
-﻿---
+---
 layout: post
 title: "Chuyển đổi thang điểm (Scorecard Scaling) cho mô hình A-score KHCN theo Thông tư 83/2025/TT-NHNN và SR 26-2"
 date: 2026-12-28 17:00:00 +0700
@@ -18,8 +18,6 @@ Sau khi ước lượng xong mô hình hồi quy Logistic, bước tiếp theo l
 - **Chuẩn hóa và so sánh đồng nhất:** Cho phép đối chiếu mức độ rủi ro giữa các dòng sản phẩm bán lẻ (vay tiêu dùng, thẻ tín dụng, vay mua nhà) hoặc giữa mô hình nội bộ với điểm tín dụng từ Trung tâm Thông tin Tín dụng Quốc gia (CIC) trên cùng một hệ quy chiếu.
 - **Trực quan hóa cho người sử dụng:** Thay các giá trị xác suất thập phân bằng thang điểm nguyên dễ hiểu, giúp đơn vị kinh doanh, bộ phận thẩm định và hệ thống phê duyệt tự động (LOS) thiết lập ngưỡng cắt điểm (*cut-off*), phân luồng phê duyệt và định giá theo rủi ro (*Risk-Based Pricing*).
 - **Đáp ứng yêu cầu kiểm soát và minh bạch hóa:** Theo **Điều 27 Thông tư 83/2025/TT-NHNN**, hệ thống xếp hạng tín dụng nội bộ phải bảo đảm tính nhất quán trong phân loại khách hàng theo mức độ rủi ro và gắn chặt với quy trình quyết định cấp tín dụng.
-
----
 
 ## 1. Cơ sở toán học và phương pháp chuyển đổi tuyến tính (PDO & Odds)
 
@@ -53,8 +51,6 @@ Từ đó thu được:
 $$
 \gamma_1 = -\frac{\text{PDO}}{\ln(2)}, \qquad \gamma_0 = \text{Điểm neo} - \frac{\text{PDO}}{\ln(2)} \ln(\text{Tỷ lệ Odds neo})
 $$
-
----
 
 ## 2. Phân rã điểm thành phần và chuẩn hóa thang điểm
 
@@ -109,8 +105,6 @@ $$
 > - Thang $300 - 850$: $300 + 550 \times \dfrac{230 - 120}{340 - 120} = 575$ điểm.
 {: .notice--success}
 
----
-
 ## 3. Xử lý điểm ngoại lai và tích hợp biến chuyên gia (*Expert Judgment*)
 
 Khi áp dụng công thức tuyến tính thuần túy cho dữ liệu KHCN thực tế, có hai vấn đề cần xử lý trước khi đưa vào vận hành.
@@ -162,8 +156,6 @@ Khi áp dụng công thức tuyến tính thuần túy cho dữ liệu KHCN th�
 
 > **Kết quả:** Khách hàng không mở thêm khoản vay hoặc thẻ mới tại TCTD khác trong 6 tháng qua (nhóm 0) được cộng $+6$ điểm. Nhóm mở thêm 1 - 2 TCTD bị trừ $-1$ điểm, và nhóm từ 3 TCTD trở lên bị trừ $-8$ điểm. Chênh lệch $14$ điểm phản ánh sát mức gia tăng rủi ro thực tế (từ $2.15\%$ lên $8.95\%$) mà vẫn giữ cấu trúc xếp hạng và hiệu chuẩn của mô hình hồi quy chính.
 {: .notice--success}
-
----
 
 ## 4. Tuân thủ khung quản trị rủi ro mô hình theo Thông tư 83/2025/TT-NHNN và SR 26-2
 
