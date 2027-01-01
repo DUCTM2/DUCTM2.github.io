@@ -90,6 +90,7 @@
   <a href="{{ '/ban-do-3-tuyen/' | relative_url }}" class="{% if p contains '/ban-do-3-tuyen' %}on{% endif %}">Bản đồ 3 Tuyến</a>
   <a href="{{ '/checklist/' | relative_url }}" class="{% if p contains '/checklist' %}on{% endif %}">Checklist kiểm định</a>
   <a href="{{ '/glossary/' | relative_url }}" class="{% if p contains '/glossary' %}on{% endif %}">Thuật ngữ</a>
+  <a href="{{ '/tai-lieu/' | relative_url }}">Tài liệu</a>  
   <a href="{{ '/about/' | relative_url }}" class="{% if p contains '/about' %}on{% endif %}">Tác giả</a>
 </nav>
 <button type="button" class="search-btn" data-open-search aria-label="Tìm nhanh (Ctrl + K)"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sb-label">Tìm nhanh</span><kbd class="kbd-mod">Ctrl K</kbd></button>
@@ -105,7 +106,8 @@
 <p>{{ site.tagline }}. Nội dung mang tính chia sẻ chuyên môn; số liệu là minh họa, không đại diện cho bất kỳ tổ chức nào.</p>
 </div>
 <div class="footer-col"><p class="footer-h">Đọc</p><a href="{{ '/posts/' | relative_url }}">Tất cả bài viết</a><a href="{{ '/ban-do-3-tuyen/' | relative_url }}">Bản đồ 3 tuyến</a><a href="{{ '/topics/' | relative_url }}">Theo chủ đề</a></div>
-<div class="footer-col"><p class="footer-h">Công cụ</p><a href="{{ '/checklist/' | relative_url }}">Checklist kiểm định</a><a href="{{ '/glossary/' | relative_url }}">Từ điển thuật ngữ</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a></div>
+<div class="footer-col"><p class="footer-h">Công cụ</p><a href="{{ '/checklist/' | relative_url }}">Checklist kiểm định</a><a href="{{ '/glossary/' | relative_url }}">Từ điển thuật ngữ</a><a href="{{ '/feed.xml' | relative_url }}">RSS</a><a href="{{ '/tai-lieu/' | relative_url }}">Tài liệu</a>
+</div>
 <div class="footer-col"><p class="footer-h">Theo tuyến</p>{%- for l in site.data.lines -%}<a href="{{ '/posts/' | relative_url }}?line={{ l.id }}"><span class="lb lb-{{ l.id }}">L{{ l.id }}</span> {{ l.en }}</a>{%- endfor -%}</div>
 </div>
 <div class="wrap footer-bottom">© {{ 'now' | date: '%Y' }} · Biên soạn bởi <a href="{{ '/about/' | relative_url }}">Trịnh Minh Đức</a></div>
