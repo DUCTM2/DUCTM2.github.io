@@ -1,1 +1,18 @@
+- category: "Văn bản pháp quy & Chuẩn mực"
+  items:
+    - title: "Thông tư 83/2025/TT-NHNN"
+      desc: "Quy định về quản trị rủi ro mô hình và tỷ lệ an toàn vốn."
+      type: "PDF"
+      url: "/assets/docs/TT-83-2025-TT-NHNN.pdf"
+    - title: "Federal Reserve SR 26-2 / SR 11-7"
+      desc: "Hướng dẫn giám sát về Quản trị rủi ro mô hình (MRM)."
+      type: "PDF"
+      url: "/assets/docs/SR-26-2.pdf"
+
+- category: "Dữ liệu mẫu thực hành (Sample Datasets)"
+  items:
+    - title: "Bộ dữ liệu mẫu A-Score Thẻ tín dụng (KHCN)"
+      desc: "Dữ liệu giả lập 20.000 hồ sơ kèm biến CIC, nhân khẩu học và cờ Good/Bad."
+      type: "XLSX"
+      url: "/assets/data/sample-credit-card-ascore.xlsx"
 
